@@ -5,7 +5,7 @@ Uses the Instagram API with Instagram Login (graph.instagram.com).
 Env:
   IG_ACCESS_TOKEN  long-lived Instagram user access token (GitHub secret)
   MEDIA_BASE_URL   public URL where docs/media is served (GitHub Pages)
-  GRAPH_VERSION    optional, default v23.0
+  GRAPH_VERSION    optional, default v25.0
   DRY_RUN          "1" to only print what would be posted
   MAX_POSTS        optional cap per run, default 1
   FB_PAGE_ID       optional Facebook Page id; with FB_PAGE_TOKEN, also posts to the Page
@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "queue.json")
 LOG = os.path.join(ROOT, "published.json")
-VER = os.environ.get("GRAPH_VERSION", "v23.0")
+VER = os.environ.get("GRAPH_VERSION", "v25.0")
 API = f"https://graph.instagram.com/{VER}"
 FB_API = f"https://graph.facebook.com/{VER}"
 FB_PAGE = os.environ.get("FB_PAGE_ID", "")
@@ -67,6 +67,15 @@ def wait_ready_slow(cid):
 
 
 def publish(ig_id, post):
+    if post.get("format") == "story":
+        # Stories carry no caption; stickers (polls, links) cannot be added via the API.
+        if post.get("video"):
+            params = dict(media_type="STORIES", video_url=f"{BASE}/media/{post['video']}")
+        else:
+            params = dict(media_type="STORIES", image_url=f"{BASE}/media/{post['images'][0]}")
+        cid = call("POST", f"{ig_id}/media", **params)["id"]
+        wait_ready_slow(cid)
+        return call("POST", f"{ig_id}/media_publish", creation_id=cid)["id"]
     if post.get("format") == "reel":
         params = dict(media_type="REELS", video_url=f"{BASE}/media/{post['video']}",
                       caption=post["caption"], share_to_feed="true")
@@ -95,7 +104,12 @@ def fb(method, path, **params):
 
 
 def publish_fb(post):
-    text = post.get("caption_fb") or post["caption"]
+    text = post.get("caption_fb") or post.get("caption", "")
+    if post.get("format") == "story":
+        if post.get("video"):
+            raise RuntimeError("Facebook video Stories are not supported by this job; use an image Story")
+        photo = fb("POST", f"{FB_PAGE}/photos", url=f"{BASE}/media/{post['images'][0]}", published="false")["id"]
+        return fb("POST", f"{FB_PAGE}/photo_stories", photo_id=photo).get("post_id", photo)
     if post.get("format") == "reel":
         return fb("POST", f"{FB_PAGE}/videos", file_url=f"{BASE}/media/{post['video']}",
                   description=text)["id"]

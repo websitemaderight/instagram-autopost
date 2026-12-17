@@ -6,14 +6,16 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 - `docs/media/`: post images (1080x1350 JPEG), served by GitHub Pages so Instagram can fetch them.
 - `scripts/publish.py`: publishes due, approved posts with the Instagram API (Instagram Login) and records them in `published.json`.
 - `.github/workflows/publish.yml`: runs at 08:00 and 19:00 IST. Run it manually with "dry run" to test.
+- `scripts/insights.py` + `.github/workflows/insights.yml`: every Saturday 09:00 IST, saves the last 28 days of post stats to `insights.json` for the weekly content run.
+- Formats in `queue.json`: `carousel`/`image` (images), `reel` (video + cover), `story` (one image or video, no caption; stickers must be added by hand).
 - `.github/workflows/refresh-token.yml`: refreshes the 60-day Instagram token weekly.
 - `generator/`: templates and captions used to make each week's images (`python3 gen.py week1.json`).
 
 ## Secrets (Settings → Secrets and variables → Actions)
 Instagram and Facebook use separate tokens; the accounts do not need to be linked.
 
-- `IG_ACCESS_TOKEN`: long-lived Instagram token from the Meta app.
-- `FB_PAGE_ID` and `FB_PAGE_TOKEN`: the Facebook Page id and a long-lived Page access token (permissions pages_show_list, pages_read_engagement, pages_manage_posts). Page tokens made from a long-lived user token do not expire.
+- `IG_ACCESS_TOKEN`: long-lived Instagram token from the Meta app (permissions: instagram_business_basic, instagram_business_content_publish, instagram_business_manage_insights).
+- `FB_PAGE_ID` and `FB_PAGE_TOKEN`: the Facebook Page id and a long-lived Page access token (permissions pages_show_list, pages_read_engagement, pages_manage_posts, read_insights). Page tokens made from a long-lived user token do not expire.
 - `GH_SECRETS_TOKEN` (optional): fine-grained GitHub token with "Secrets: read and write" on this repo, so the refresh job can save the new token.
 
 ## GitHub Pages
