@@ -1,0 +1,39 @@
+name: Publish to Instagram
+
+on:
+  schedule:
+    - cron: '30 2 * * *'   # 08:00 IST
+    - cron: '30 13 * * *'  # 19:00 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only print what would be posted'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish due posts
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MEDIA_BASE_URL: https://websitemaderight.github.io/instagram-autopost
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+        run: python3 scripts/publish.py
+      - name: Save publish log
+        if: always()
+        run: |
+          git config user.name "instagram-autopost bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add published.json
+          git diff --cached --quiet || (git commit -m "Log published posts" && git push)

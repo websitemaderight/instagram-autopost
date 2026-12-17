@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Render websitemaderight Instagram slides (1080x1350 JPEG) from templates."""
+import json, os, subprocess, sys
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(ROOT, "out")
+BUILD = os.path.join(ROOT, "build")
+os.makedirs(OUT, exist_ok=True); os.makedirs(BUILD, exist_ok=True)
+
+GREEN = "#006B54"; INK = "#10231F"; NAVY = "#0A2033"; CREAM = "#F9F8F3"; MINT = "#E7F1E9"; WA = "#25D366"
+
+LOGO = f"""<svg viewBox="0 0 48 40" width="58" height="48"><rect x="2" y="2" width="44" height="36" rx="7" fill="#fff" stroke="{NAVY}" stroke-width="3.5"/>
+<rect x="2" y="2" width="44" height="9" rx="6" fill="{NAVY}"/><circle cx="9" cy="6.5" r="1.6" fill="#fff"/><circle cx="14" cy="6.5" r="1.6" fill="#fff"/><circle cx="19" cy="6.5" r="1.6" fill="#fff"/>
+<path d="M13 24 l7 7 l14 -15" fill="none" stroke="{GREEN}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>"""
+
+def brand(dark=False):
+    f = "brand/horizontal-dark.svg" if dark else "brand/horizontal.svg"
+    return f'<div class="brand"><img src="{f}" style="height:58px;display:block" alt="WebsiteMadeRight"></div>'
+
+CSS = f"""
+@import url('fonts/local.css');
+*{{box-sizing:border-box;margin:0;padding:0}}
+html,body{{width:1080px;height:1350px;overflow:hidden}}
+body{{font-family:'DM Sans',sans-serif;color:{INK};background:{CREAM};position:relative}}
+.serif{{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-1px;line-height:.98}}
+.brand{{display:flex;align-items:center;gap:14px;font-weight:700;font-size:34px;letter-spacing:-.5px}}
+.top{{position:absolute;top:64px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}}
+.pill{{background:{MINT};color:{GREEN};font-weight:700;font-size:24px;padding:12px 22px;border-radius:40px;text-transform:uppercase;letter-spacing:2px}}
+.foot{{position:absolute;left:72px;right:72px;bottom:60px;display:flex;justify-content:space-between;align-items:center;font-size:27px;font-weight:500}}
+.wa{{display:inline-flex;align-items:center;gap:12px;background:{GREEN};color:#fff;font-weight:700;padding:20px 30px;border-radius:16px;font-size:28px}}
+.phone{{position:absolute;border:16px solid {INK};border-radius:58px;overflow:hidden;background:#fff;box-shadow:0 40px 80px rgba(16,35,31,.25)}}
+.phone img{{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}}
+.num{{font-family:'Instrument Serif',serif;font-size:220px;color:{GREEN};line-height:.8}}
+ul.ticks{{list-style:none}} ul.ticks li{{font-size:36px;padding:16px 0 16px 64px;position:relative;border-bottom:2px solid #dfe7e1;line-height:1.25}}
+ul.ticks li:before{{content:'✓';position:absolute;left:0;top:14px;width:44px;height:44px;border-radius:50%;background:{GREEN};color:#fff;font-size:26px;display:flex;align-items:center;justify-content:center;font-weight:700}}
+.swipe{{font-weight:700;color:{GREEN}}}
+"""
+
+WA_ICON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>'
+
+def cta(text="Get your free website preview"):
+    return f'<span class="wa">{WA_ICON}{text}</span>'
+
+def shot(name): return f"shots/{name}.jpg"
+
+# ---------- templates ----------
+def t_showcase(s):
+    return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
+<div style="position:absolute;left:72px;top:190px;width:500px">
+ <div class="serif" style="font-size:96px">{s['title']}</div>
+ <div class="serif" style="font-size:96px;color:{GREEN};font-style:italic;margin-top:6px">{s.get('accent','')}</div>
+ <p style="font-size:32px;line-height:1.4;margin-top:36px;color:#3b4a46">{s['body']}</p>
+ <div style="margin-top:36px;font-size:26px;color:#5c6b66">Sample website<br><b style="color:{INK};font-size:30px">{s['site']}</b></div>
+</div>
+<div style="position:absolute;right:-40px;top:150px;width:520px;height:1010px;background:{MINT};border-radius:60px 0 0 60px"></div>
+<div class="phone" style="right:70px;top:190px;width:440px;height:880px"><img src="{shot(s['shot'])}"></div>
+<div class="foot">{cta()}<span>websitemaderight.com</span></div>"""
+
+def t_cover(s):  # dark green carousel/statement cover
+    return f"""<body style="background:{GREEN};color:#fff">
+<div class="top">{brand(True)}<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">{s.get('tag','Tips')}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:330px">
+ <div class="serif" style="font-size:132px">{s['title']}</div>
+ <div class="serif" style="font-size:132px;font-style:italic;color:#9FEBD0">{s.get('accent','')}</div>
+ <p style="font-size:36px;line-height:1.4;margin-top:48px;opacity:.9;max-width:820px">{s.get('body','')}</p>
+</div>
+<div class="foot" style="color:#fff"><span>{s.get('footl','Swipe to read →')}</span><span style="opacity:.8">@websitemaderight</span></div></body>"""
+
+def t_point(s):  # numbered carousel slide
+    return f"""<div class="top">{brand()}<span style="font-size:26px;color:#5c6b66">{s['page']}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:260px">
+ <div class="num">{s['n']}</div>
+ <div class="serif" style="font-size:92px;margin-top:40px">{s['title']}</div>
+ <p style="font-size:38px;line-height:1.45;margin-top:40px;color:#3b4a46">{s['body']}</p>
+</div>
+<div style="position:absolute;left:72px;right:72px;bottom:150px;background:{MINT};border-radius:24px;padding:30px 36px;font-size:30px;line-height:1.4"><b style="color:{GREEN}">The fix:</b> {s['fix']}</div>
+<div class="foot" style="bottom:52px;font-size:24px;color:#5c6b66"><span>websitemaderight.com</span><span class="swipe">{s.get('next','Swipe →')}</span></div>"""
+
+def t_end(s):  # carousel last slide CTA
+    return f"""<body style="background:{MINT}">
+<div class="top">{brand()}</div>
+<div style="position:absolute;left:72px;right:72px;top:300px;text-align:center">
+ <div class="serif" style="font-size:118px">{s['title']}</div>
+ <div class="serif" style="font-size:118px;color:{GREEN};font-style:italic">{s.get('accent','')}</div>
+ <p style="font-size:36px;line-height:1.45;margin:48px auto 0;max-width:820px;color:#3b4a46">{s['body']}</p>
+ <div style="margin-top:64px">{cta(s.get('cta','Message us on WhatsApp'))}</div>
+ <p style="font-size:30px;margin-top:36px;font-weight:700">+91 94672 80004 · websitemaderight.com</p>
+</div></body>"""
+
+def t_list(s):
+    items = "".join(f"<li>{i}</li>" for i in s['items'])
+    return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:200px">
+ <div class="serif" style="font-size:104px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
+ <ul class="ticks" style="margin-top:50px">{items}</ul>
+</div>
+<div class="foot">{cta(s.get('cta','Get your free website preview'))}<span>websitemaderight.com</span></div>"""
+
+def t_steps(s):
+    rows = "".join(f"""<div style="display:flex;gap:36px;align-items:flex-start;padding:30px 0;border-bottom:2px solid #dfe7e1">
+<div style="font-family:'Instrument Serif';font-size:88px;color:{GREEN};line-height:.9;width:110px">0{i+1}</div>
+<div><div style="font-size:40px;font-weight:700">{t}</div><div style="font-size:30px;color:#4b5b56;margin-top:8px;line-height:1.35">{d}</div></div></div>"""
+        for i, (t, d) in enumerate(s['steps']))
+    return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:190px">
+ <div class="serif" style="font-size:100px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
+ <div style="margin-top:30px">{rows}</div></div>
+<div class="foot">{cta()}<span>websitemaderight.com</span></div>"""
+
+def t_price(s):
+    cards = "".join(f"""<div style="background:#fff;border:2px solid #dfe7e1;border-radius:28px;padding:34px 40px;display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+<div><div style="font-size:40px;font-weight:700">{n}</div><div style="font-size:28px;color:#4b5b56;margin-top:6px">{d}</div></div>
+<div style="text-align:right"><div style="font-size:22px;color:#5c6b66">First year from</div><div style="font-size:56px;font-weight:700;color:{GREEN}">{p}</div></div></div>"""
+        for n, d, p in s['plans'])
+    return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:190px">
+ <div class="serif" style="font-size:100px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
+ <p style="font-size:32px;color:#3b4a46;margin:24px 0 44px">{s['body']}</p>{cards}
+ <p style="font-size:24px;color:#5c6b66;margin-top:12px">{s.get('note','')}</p></div>
+<div class="foot">{cta('Ask us which plan fits')}<span>websitemaderight.com</span></div>"""
+
+def t_big(s):  # big statement on cream
+    return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:270px">
+ <div style="font-size:34px;font-weight:700;color:{GREEN};text-transform:uppercase;letter-spacing:3px">{s.get('kicker','')}</div>
+ <div class="serif" style="font-size:150px;margin-top:24px">{s['title']}</div>
+ <div class="serif" style="font-size:150px;color:{GREEN};font-style:italic">{s.get('accent','')}</div>
+ <p style="font-size:38px;line-height:1.45;margin-top:44px;color:#3b4a46;max-width:880px">{s['body']}</p></div>
+<div class="foot">{cta()}<span>websitemaderight.com</span></div>"""
+
+def t_grid(s):
+    ph = "".join(f'<div style="text-align:center"><div class="phone" style="position:relative;width:290px;height:580px;border-width:11px;border-radius:40px"><img src="{shot(k)}"></div><div style="font-size:26px;font-weight:700;margin-top:18px">{n}</div></div>' for k, n in s['sites'])
+    return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:180px"><div class="serif" style="font-size:96px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div></div>
+<div style="position:absolute;left:40px;right:40px;top:440px;display:flex;justify-content:space-around">{ph}</div>
+<div class="foot">{cta()}<span>{s.get('footr','Swipe →')}</span></div>"""
+
+T = dict(showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid)
+
+def render(slide, path_jpg):
+    inner = T[slide['t']](slide)
+    body = inner if inner.lstrip().startswith("<body") else f"<body>{inner}</body>"
+    html = f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head>{body}</html>"
+    hp = os.path.join(ROOT, "_render.html")
+    open(hp, "w").write(html)
+    png = os.path.join(BUILD, "tmp.png")
+    subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                    "--force-device-scale-factor=1", "--window-size=1080,1350", "--virtual-time-budget=3000",
+                    f"--screenshot={png}", "file://" + hp], check=True, capture_output=True)
+    Image.open(png).convert("RGB").crop((0, 0, 1080, 1350)).save(path_jpg, "JPEG", quality=92)
+
+if __name__ == "__main__":
+    posts = json.load(open(sys.argv[1]))
+    only = set(sys.argv[2:])
+    for p in posts:
+        if only and p['id'] not in only: continue
+        p['images'] = []
+        for i, s in enumerate(p['slides']):
+            fn = f"{p['id']}-{i+1}.jpg"
+            render(s, os.path.join(OUT, fn)); p['images'].append(fn)
+        print("rendered", p['id'], len(p['slides']))
+    if not only:
+        json.dump(posts, open(os.path.join(OUT, "queue.json"), "w"), indent=1, ensure_ascii=False)

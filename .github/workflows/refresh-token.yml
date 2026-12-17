@@ -1,0 +1,29 @@
+name: Refresh Instagram token
+
+# Long-lived Instagram tokens last 60 days. This refreshes it weekly and
+# stores the new one, using a fine-grained GitHub token (GH_SECRETS_TOKEN)
+# that can write this repo's Actions secrets.
+on:
+  schedule:
+    - cron: '0 3 * * 1'   # Mondays 08:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh and store token
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          set -eu
+          resp=$(curl -fsS "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_ACCESS_TOKEN}")
+          new=$(echo "$resp" | python3 -c 'import sys,json;print(json.load(sys.stdin)["access_token"])')
+          echo "::add-mask::$new"
+          if [ -z "${GH_TOKEN:-}" ]; then echo "::warning::GH_SECRETS_TOKEN not set; token refreshed but not saved. Update IG_ACCESS_TOKEN manually before it expires."; exit 0; fi
+          gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$new"
+          echo "Token refreshed and saved."
