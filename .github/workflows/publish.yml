@@ -1,4 +1,4 @@
-name: Publish to Instagram
+name: Publish to Instagram and Facebook
 
 on:
   schedule:
@@ -27,6 +27,8 @@ jobs:
       - name: Publish due posts
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           MEDIA_BASE_URL: https://websitemaderight.github.io/instagram-autopost
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
         run: python3 scripts/publish.py

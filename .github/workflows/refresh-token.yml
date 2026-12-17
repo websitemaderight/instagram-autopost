@@ -21,6 +21,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: |
           set -eu
+          if [ -z "${IG_ACCESS_TOKEN:-}" ]; then echo "No IG_ACCESS_TOKEN (using the Facebook Page token, which does not expire). Nothing to refresh."; exit 0; fi
           resp=$(curl -fsS "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_ACCESS_TOKEN}")
           new=$(echo "$resp" | python3 -c 'import sys,json;print(json.load(sys.stdin)["access_token"])')
           echo "::add-mask::$new"

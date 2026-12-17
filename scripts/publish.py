@@ -8,6 +8,8 @@ Env:
   GRAPH_VERSION    optional, default v23.0
   DRY_RUN          "1" to only print what would be posted
   MAX_POSTS        optional cap per run, default 1
+  FB_PAGE_ID       optional Facebook Page id; with FB_PAGE_TOKEN, also posts to the Page
+  FB_PAGE_TOKEN    long-lived Page access token (GitHub secret)
 """
 import json, os, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timezone
@@ -17,16 +19,27 @@ QUEUE = os.path.join(ROOT, "queue.json")
 LOG = os.path.join(ROOT, "published.json")
 VER = os.environ.get("GRAPH_VERSION", "v23.0")
 API = f"https://graph.instagram.com/{VER}"
+FB_API = f"https://graph.facebook.com/{VER}"
+FB_PAGE = os.environ.get("FB_PAGE_ID", "")
+FB_TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
 BASE = os.environ.get("MEDIA_BASE_URL", "").rstrip("/")
 DRY = os.environ.get("DRY_RUN") == "1"
 MAX = int(os.environ.get("MAX_POSTS", "1"))
 
 
-def call(method, path, **params):
-    params["access_token"] = TOKEN
+# Instagram goes through graph.instagram.com with IG_ACCESS_TOKEN (Instagram Login),
+# or, when only a Page token is set, through graph.facebook.com (Facebook Login,
+# Instagram account linked to the Page). One Page token then covers both platforms.
+IG_VIA_FB = not TOKEN and bool(FB_PAGE and FB_TOKEN)
+
+
+def call(method, path, _api=None, _token=None, **params):
+    if _api is None and IG_VIA_FB:
+        _api, _token = FB_API, FB_TOKEN
+    params["access_token"] = _token or TOKEN
     data = urllib.parse.urlencode(params).encode()
-    url = f"{API}/{path}"
+    url = f"{_api or API}/{path}"
     if method == "GET":
         req = urllib.request.Request(url + "?" + data.decode())
     else:
@@ -66,34 +79,63 @@ def publish(ig_id, post):
     return call("POST", f"{ig_id}/media_publish", creation_id=cid)["id"]
 
 
+def fb(method, path, **params):
+    return call(method, path, _api=FB_API, _token=FB_TOKEN, **params)
+
+
+def publish_fb(post):
+    urls = [f"{BASE}/media/{img}" for img in post["images"]]
+    if len(urls) == 1:
+        r = fb("POST", f"{FB_PAGE}/photos", url=urls[0], message=post["caption"])
+        return r.get("post_id") or r["id"]
+    ids = [fb("POST", f"{FB_PAGE}/photos", url=u, published="false")["id"] for u in urls]
+    params = {f"attached_media[{i}]": json.dumps({"media_fbid": m}) for i, m in enumerate(ids)}
+    return fb("POST", f"{FB_PAGE}/feed", message=post["caption"], **params)["id"]
+
+
 def main():
     queue = json.load(open(QUEUE))
     log = json.load(open(LOG))
-    done = {e["id"] for e in log}
+    done = {(e["id"], e.get("platform", "instagram")) for e in log}
+    platforms = []
+    if TOKEN or IG_VIA_FB:
+        platforms.append("instagram")
+    if FB_PAGE and FB_TOKEN:
+        platforms.append("facebook")
+    if DRY and not platforms:
+        platforms = ["instagram", "facebook"]
+    if not platforms or not BASE:
+        print("No platform configured (need IG_ACCESS_TOKEN and/or FB_PAGE_ID+FB_PAGE_TOKEN) or MEDIA_BASE_URL missing", file=sys.stderr)
+        return 1
     now = datetime.now(timezone.utc)
-    due = [p for p in queue if p.get("approved") and p["id"] not in done
-           and datetime.fromisoformat(p["publish_at"]) <= now]
+    due = [p for p in queue if p.get("approved") and datetime.fromisoformat(p["publish_at"]) <= now
+           and any((p["id"], pl) not in done for pl in platforms)]
     due.sort(key=lambda p: p["publish_at"])
     if not due:
         print("Nothing due.")
         return 0
     if DRY:
         for p in due[:MAX]:
-            print("[dry run] would publish", p["id"], p["publish_at"], [f"{BASE}/media/{i}" for i in p["images"]])
+            print("[dry run] would publish", p["id"], p["publish_at"], "to", platforms, [f"{BASE}/media/{i}" for i in p["images"]])
         return 0
-    if not TOKEN or not BASE:
-        print("IG_ACCESS_TOKEN and MEDIA_BASE_URL are required", file=sys.stderr)
-        return 1
-    ig_id = call("GET", "me", fields="user_id,username")["user_id"]
+    ig_id = None
+    if "instagram" in platforms:
+        if IG_VIA_FB:
+            ig_id = fb("GET", FB_PAGE, fields="instagram_business_account")["instagram_business_account"]["id"]
+        else:
+            ig_id = call("GET", "me", fields="user_id,username")["user_id"]
     failed = False
     for p in due[:MAX]:
-        try:
-            media_id = publish(ig_id, p)
-            log.append(dict(id=p["id"], media_id=media_id, published_at=datetime.now(timezone.utc).isoformat()))
-            print("published", p["id"], media_id)
-        except Exception as e:  # keep going, report failure at the end
-            print("FAILED", p["id"], e, file=sys.stderr)
-            failed = True
+        for pl in platforms:
+            if (p["id"], pl) in done:
+                continue
+            try:
+                media_id = publish(ig_id, p) if pl == "instagram" else publish_fb(p)
+                log.append(dict(id=p["id"], platform=pl, media_id=media_id, published_at=datetime.now(timezone.utc).isoformat()))
+                print("published", p["id"], "to", pl, media_id)
+            except Exception as e:  # keep going, report failure at the end
+                print("FAILED", p["id"], pl, e, file=sys.stderr)
+                failed = True
     json.dump(log, open(LOG, "w"), indent=1)
     return 1 if failed else 0
 
