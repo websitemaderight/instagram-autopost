@@ -28,10 +28,9 @@ DRY = os.environ.get("DRY_RUN") == "1"
 MAX = int(os.environ.get("MAX_POSTS", "1"))
 
 
-# Instagram goes through graph.instagram.com with IG_ACCESS_TOKEN (Instagram Login),
-# or, when only a Page token is set, through graph.facebook.com (Facebook Login,
-# Instagram account linked to the Page). One Page token then covers both platforms.
-IG_VIA_FB = not TOKEN and bool(FB_PAGE and FB_TOKEN)
+# Instagram and Facebook use separate tokens: Instagram via graph.instagram.com
+# (Instagram Login), the Page via graph.facebook.com. The accounts are not linked.
+IG_VIA_FB = False
 
 
 def call(method, path, _api=None, _token=None, **params):
