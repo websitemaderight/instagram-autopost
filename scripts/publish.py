@@ -62,7 +62,19 @@ def wait_ready(container_id, tries=30):
     raise RuntimeError(f"container {container_id} not ready in time")
 
 
+def wait_ready_slow(cid):
+    wait_ready(cid, tries=60)  # videos take longer to process
+
+
 def publish(ig_id, post):
+    if post.get("format") == "reel":
+        params = dict(media_type="REELS", video_url=f"{BASE}/media/{post['video']}",
+                      caption=post["caption"], share_to_feed="true")
+        if post.get("cover"):
+            params["cover_url"] = f"{BASE}/media/{post['cover']}"
+        cid = call("POST", f"{ig_id}/media", **params)["id"]
+        wait_ready_slow(cid)
+        return call("POST", f"{ig_id}/media_publish", creation_id=cid)["id"]
     urls = [f"{BASE}/media/{img}" for img in post["images"]]
     if len(urls) == 1:
         cid = call("POST", f"{ig_id}/media", image_url=urls[0], caption=post["caption"])["id"]
@@ -83,13 +95,17 @@ def fb(method, path, **params):
 
 
 def publish_fb(post):
+    text = post.get("caption_fb") or post["caption"]
+    if post.get("format") == "reel":
+        return fb("POST", f"{FB_PAGE}/videos", file_url=f"{BASE}/media/{post['video']}",
+                  description=text)["id"]
     urls = [f"{BASE}/media/{img}" for img in post["images"]]
     if len(urls) == 1:
-        r = fb("POST", f"{FB_PAGE}/photos", url=urls[0], message=post["caption"])
+        r = fb("POST", f"{FB_PAGE}/photos", url=urls[0], message=text)
         return r.get("post_id") or r["id"]
     ids = [fb("POST", f"{FB_PAGE}/photos", url=u, published="false")["id"] for u in urls]
     params = {f"attached_media[{i}]": json.dumps({"media_fbid": m}) for i, m in enumerate(ids)}
-    return fb("POST", f"{FB_PAGE}/feed", message=post["caption"], **params)["id"]
+    return fb("POST", f"{FB_PAGE}/feed", message=text, **params)["id"]
 
 
 def main():
@@ -108,14 +124,14 @@ def main():
         return 1
     now = datetime.now(timezone.utc)
     due = [p for p in queue if p.get("approved") and datetime.fromisoformat(p["publish_at"]) <= now
-           and any((p["id"], pl) not in done for pl in platforms)]
+           and any((p["id"], pl) not in done and pl in p.get("platforms", ["instagram", "facebook"]) for pl in platforms)]
     due.sort(key=lambda p: p["publish_at"])
     if not due:
         print("Nothing due.")
         return 0
     if DRY:
         for p in due[:MAX]:
-            print("[dry run] would publish", p["id"], p["publish_at"], "to", platforms, [f"{BASE}/media/{i}" for i in p["images"]])
+            print("[dry run] would publish", p["id"], p["publish_at"], "to", platforms, [f"{BASE}/media/{i}" for i in (p.get("images") or [p.get("video")])])
         return 0
     ig_id = None
     if "instagram" in platforms:
@@ -126,7 +142,7 @@ def main():
     failed = False
     for p in due[:MAX]:
         for pl in platforms:
-            if (p["id"], pl) in done:
+            if (p["id"], pl) in done or pl not in p.get("platforms", ["instagram", "facebook"]):
                 continue
             try:
                 media_id = publish(ig_id, p) if pl == "instagram" else publish_fb(p)
