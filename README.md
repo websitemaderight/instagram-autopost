@@ -11,7 +11,7 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 - `.github/workflows/refresh-token.yml`: manual only; needed just for an Instagram Login token (IG_API_HOST=instagram).
 - `generator/`: templates and captions used to make each week's images (`python3 gen.py week1.json`).
 
-- `scripts/voiceover.py` + `.github/workflows/voiceover.yml`: Hinglish Reel voiceovers with Google Text-to-Speech (Chirp 3 HD, hi-IN voices Zephyr, Despina, Puck, Orus). Add a request file in `voiceovers/requests/` (list of `{id, voice, text}`) and push; MP3s land in `voiceovers/audio/`. Every call, retries included, is logged in `tts_usage.json`. Opens a GitHub issue at 50% of the 1M free characters a month and stops at 80%.
+- `scripts/voiceover.py` + `.github/workflows/voiceover.yml`: Hinglish Reel voiceovers with Google Text-to-Speech (Chirp 3 HD, hi-IN voices Zephyr, Despina, Puck, Orus). Add a request file in `voiceovers/requests/` (list of `{id, voice, text}`) and push; MP3s land in `voiceovers/audio/`. Every call, retries included, is logged in `tts_usage.json`. Opens a GitHub issue at 50% of the 1M free characters a month and stops at 90%.
 
 ## Secrets (Settings → Secrets and variables → Actions)
 Instagram and Facebook use separate tokens; the accounts do not need to be linked.

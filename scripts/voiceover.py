@@ -6,14 +6,14 @@ already has an mp3 in voiceovers/audio/ is skipped unless "redo": true.
 
 Every call is logged in tts_usage.json (month, id, voice, characters, try #).
 Free tier: 1,000,000 characters a month. Warns at 50% (opens a GitHub issue),
-and stops making voiceovers at 80%.
+and stops making voiceovers at 90%.
 Env: GOOGLE_TTS_API_KEY, GITHUB_TOKEN + GITHUB_REPOSITORY (for the warning issue).
 """
 import base64, glob, json, os, sys, urllib.request
 from datetime import datetime, timezone, timedelta
 
 FREE = 1_000_000
-WARN_AT, STOP_AT = 0.5, 0.8
+WARN_AT, STOP_AT = 0.5, 0.9
 VOICES = {"Zephyr", "Despina", "Puck", "Orus"}
 LANG = "hi-IN"
 USAGE = "tts_usage.json"
