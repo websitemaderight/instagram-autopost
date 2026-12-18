@@ -136,7 +136,51 @@ def get_ig_id():
     return accounts[0]["id"]
 
 
+def check():
+    """Verify tokens and media hosting without posting anything."""
+    ok = True
+    if TOKEN:
+        try:
+            ig = get_ig_id()
+            info = call("GET", ig, fields="username,media_count")
+            print(f"Instagram OK: @{info.get('username')} (id {ig}, {info.get('media_count')} posts)")
+            try:
+                lim = call("GET", f"{ig}/content_publishing_limit", fields="quota_usage,config")
+                print("Instagram publishing limit:", json.dumps(lim.get("data", lim)))
+            except Exception as e:
+                print("Instagram publishing-limit check failed (publish permission?):", e)
+                ok = False
+        except Exception as e:
+            print("Instagram FAILED:", e); ok = False
+    else:
+        print("Instagram: IG_ACCESS_TOKEN not set")
+    if FB_PAGE and FB_TOKEN:
+        try:
+            pg = fb("GET", FB_PAGE, fields="name,tasks")
+            print(f"Facebook OK: page '{pg.get('name')}' (id {FB_PAGE})", "tasks:", pg.get("tasks"))
+        except Exception as e:
+            try:
+                pg = fb("GET", FB_PAGE, fields="name")
+                print(f"Facebook OK: page '{pg.get('name')}' (id {FB_PAGE})")
+            except Exception as e2:
+                print("Facebook FAILED:", e2); ok = False
+    else:
+        print("Facebook: FB_PAGE_ID / FB_PAGE_TOKEN not set")
+    queue = json.load(open(QUEUE))
+    if queue and BASE:
+        first = queue[0].get("images") or [queue[0].get("video")]
+        url = f"{BASE}/media/{first[0]}"
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
+                print("Media hosting OK:", url, r.status, r.headers.get("Content-Type"))
+        except Exception as e:
+            print("Media hosting FAILED:", url, e); ok = False
+    return 0 if ok else 1
+
+
 def main():
+    if os.environ.get("CHECK") == "1":
+        return check()
     queue = json.load(open(QUEUE))
     log = json.load(open(LOG))
     done = {(e["id"], e.get("platform", "instagram")) for e in log}

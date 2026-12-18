@@ -10,6 +10,10 @@ on:
         description: 'Only print what would be posted'
         type: boolean
         default: true
+      check:
+        description: 'Only check tokens and media hosting (posts nothing)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,6 +37,7 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           MEDIA_BASE_URL: https://websitemaderight.github.io/instagram-autopost
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+          CHECK: ${{ github.event_name == 'workflow_dispatch' && inputs.check && '1' || '0' }}
         run: python3 scripts/publish.py
       - name: Save publish log
         if: always()
