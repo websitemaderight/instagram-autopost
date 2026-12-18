@@ -87,17 +87,17 @@ Comment your score out of 5. Bonus points if you heard all five before lunch. �
 "#shopownerlife #smallbusinessowner #retaillife #businesshumour"),
 
 P("w0-05","2026-12-20T19:00:00+05:30","Myth buster","PRICE",
-[dict(t="big",tag="Myth vs fact",kicker="\u201cA website will cost me lakhs\u201d",title="From \u20B97,999",accent="for year one.",body="Our Business Website plan includes design, hosting, SSL and support for the first year. And you see a free preview before you pay anything.",hook="Comment PRICE for all 3 plans")],
+[dict(t="big",tag="Myth vs fact",kicker="\u201cA website will cost me lakhs\u201d",title="From \u20B97,999",accent="not lakhs.",body="Our Business Website plan includes design, hosting, SSL and support. And you see a free preview before you pay anything.",hook="Comment PRICE for all 3 plans")],
 """Myth: "A proper website will cost me lakhs." ❌
 
-Fact: our Business Website plan starts at ₹7,999 for the first year, with design, hosting, SSL and support included.
+Fact: our Business Website plan starts at ₹7,999, with design, hosting, SSL and support included.
 
 You also see a free personalised preview before paying anything, pay 50% to start and the rest only after you approve. And the website is yours.
 
 Comment PRICE and we'll DM you all three plans with what each one includes. 👇""",
 """Myth: "A proper website will cost me lakhs." ❌
 
-Fact: our Business Website plan starts at ₹7,999 for the first year, with design, hosting, SSL and support included.
+Fact: our Business Website plan starts at ₹7,999, with design, hosting, SSL and support included.
 
 You also see a free personalised preview before paying anything, pay 50% to start and the rest only after you approve. And the website is yours.
 

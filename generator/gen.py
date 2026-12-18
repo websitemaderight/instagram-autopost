@@ -120,7 +120,7 @@ def t_steps(s):
 def t_price(s):
     cards = "".join(f"""<div style="background:#fff;border:2px solid #dfe7e1;border-radius:28px;padding:34px 40px;display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
 <div><div style="font-size:40px;font-weight:700">{n}</div><div style="font-size:28px;color:#4b5b56;margin-top:6px">{d}</div></div>
-<div style="text-align:right"><div style="font-size:22px;color:#5c6b66">First year from</div><div style="font-size:56px;font-weight:700;color:{GREEN}">{p}</div></div></div>"""
+<div style="text-align:right"><div style="font-size:22px;color:#5c6b66">From</div><div style="font-size:56px;font-weight:700;color:{GREEN}">{p}</div></div></div>"""
         for n, d, p in s['plans'])
     return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
 <div style="position:absolute;left:72px;right:72px;top:190px">
