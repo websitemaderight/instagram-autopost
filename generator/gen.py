@@ -60,7 +60,7 @@ def t_showcase(s):
  <div class="serif" style="font-size:96px">{s['title']}</div>
  <div class="serif" style="font-size:96px;color:{GREEN};font-style:italic;margin-top:6px">{s.get('accent','')}</div>
  <p style="font-size:32px;line-height:1.4;margin-top:36px;color:#3b4a46">{s['body']}</p>
- <div style="margin-top:36px;font-size:26px;color:#5c6b66">Sample website<br><b style="color:{INK};font-size:30px">{s['site']}</b></div>
+ <div style="margin-top:36px;font-size:26px;color:#5c6b66">Template website<br><b style="color:{INK};font-size:30px">{s['site']}</b></div>
 </div>
 <div style="position:absolute;right:-40px;top:150px;width:520px;height:1010px;background:{MINT};border-radius:60px 0 0 60px"></div>
 <div class="phone" style="right:70px;top:190px;width:440px;height:880px"><img src="{shot(s['shot'])}"></div>

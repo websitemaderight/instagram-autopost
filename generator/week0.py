@@ -5,12 +5,13 @@ def P(id, publish_at, pillar, keyword, slides, caption, caption_fb, tags):
     return dict(id=id, publish_at=publish_at, pillar=pillar, keyword=keyword, slides=slides, caption=caption.strip()+t, caption_fb=caption_fb.strip()+t)
 posts = [
 P("w0-01","2026-12-19T08:00:00+05:30","Hello (non-selling)","SALON, CLOTHING, JEWELLERY, FOOD, EYEWEAR, CATALOGUE, PREVIEW",
-[dict(t="big",tag="Hello",kicker="Nice to meet you",title="Websites for",accent="small businesses.",body="We're websitemaderight. We design websites for boutiques, jewellers, salons, sweet shops and more. Follow along for tips, a few laughs and the sites we build.",hook="Comment your business type 👇")],
+[dict(t="big",tag="Hello",kicker="Nice to meet you",title="Websites for",accent="small businesses.",body="We're websitemaderight. We design websites for boutiques, jewellers, salons, sweet shops and more. Follow along for tips, a few laughs and the sites we build.",hook="Swipe to see one we built →"),
+ dict(t="showcase",tag="Template site",title="Like this,",accent="made for you.",body="One of our template websites. Customers browse by style, pick a size and check out with online payment, all from their phone.",site="The Drape Room, Jaipur",shot="drape",hook="Comment your business type 👇")],
 """Hello, Instagram! 👋
 
 We're websitemaderight, a small studio that builds websites for small businesses: boutiques, jewellers, salons, sweet shops, eyewear stores and more.
 
-This page won't be all sales. Expect quick tips, shop-owner humour you'll relate to, and a look at the websites we design.
+This page won't be all sales. Expect quick tips, shop-owner humour you'll relate to, and a look at the websites we design. Swipe to see one of them, The Drape Room. 👉
 
 What kind of business do you run? Comment SALON, CLOTHING, JEWELLERY, FOOD or EYEWEAR and we'll DM you a sample website made for that kind of business. Selling to shops or dealers? Comment CATALOGUE for a product catalogue site.
 
