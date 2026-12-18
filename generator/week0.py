@@ -11,7 +11,7 @@ P("w0-01","2026-12-19T08:00:00+05:30","Hello (non-selling)","SALON, CLOTHING, JE
 
 We're websitemaderight, a small studio that builds websites for small businesses: boutiques, jewellers, salons, sweet shops, eyewear stores and more.
 
-This page won't be all sales. Expect quick tips, shop-owner humour you'll relate to, and a look at the websites we design. Swipe to see one of them, The Drape Room. 👉
+This page won't be all sales. Expect quick tips, business-owner humour you'll relate to, and a look at the websites we design. Swipe to see one of them, The Drape Room. 👉
 
 What kind of business do you run? Comment SALON, CLOTHING, JEWELLERY, FOOD or EYEWEAR and we'll DM you a sample website made for that kind of business. Selling to shops or dealers? Comment CATALOGUE for a product catalogue site.
 
@@ -20,30 +20,30 @@ Something else? Comment PREVIEW and we'll tell you how to see a free preview for
 
 We're websitemaderight, a small studio that builds websites for small businesses: boutiques, jewellers, salons, sweet shops, eyewear stores and more.
 
-This page won't be all sales. Expect quick tips, shop-owner humour you'll relate to, and a look at the websites we design.
+This page won't be all sales. Expect quick tips, business-owner humour you'll relate to, and a look at the websites we design.
 
 Have a look at the sample websites we've built for each kind of business: https://websitemaderight.com
 
 What kind of business do you run? Tell us in the comments. 👇""",
-"#smallbusiness #shopowner #indianbusiness #entrepreneurindia"),
+"#smallbusiness #businessowner #indianbusiness #entrepreneurindia"),
 
 P("w0-02","2026-12-19T19:00:00+05:30","Funny (non-selling)","PRICE",
-[dict(t="chat",tag="Relatable",title="Every shop owner's",accent="DMs, every day.",msgs=[("in","Hi"),("in","Price?"),("in","Price pls"),("in","pp"),("out","It's in the caption 🙂"),("in","Available in red?")],body="Somewhere, a shop owner is typing the price for the 100th time today.",hook="Go on, comment PRICE 😄")],
-"""Yeh chat har shop owner ke phone mein hai. 😅
+[dict(t="chat",tag="Relatable",title="Every business owner's",accent="DMs, every day.",msgs=[("in","Hi"),("in","Price?"),("in","Price pls"),("in","pp"),("out","It's in the caption 🙂"),("in","Available in red?")],body="Somewhere, a business owner is typing the price for the 100th time today.",hook="Go on, comment PRICE 😄")],
+"""क्या आपका WhatsApp chat भी कुछ इस तरह का दिखता है? 😅
 
-"Price?" "Price pls" "pp"… aur jab aap batate ho, toh "red mein milega?"
+"Price?" "Price pls" "pp"… और जब आप बता दो, तो "red में मिलेगा?"
 
-Tag that one friend who runs a shop and replies to this all day.
+Tag that one friend who runs a business and replies to this all day.
 
-P.S. Haan, aap bhi pooch sakte ho. Comment PRICE and our website prices land in your DMs. No typing it 100 times for us. 😄""",
-"""Yeh chat har shop owner ke phone mein hai. 😅
+P.S. हाँ, आप भी पूछ सकते हो। Comment PRICE and our website prices land in your DMs. No typing it 100 times for us. 😄""",
+"""क्या आपका WhatsApp chat भी कुछ इस तरह का दिखता है? 😅
 
-"Price?" "Price pls" "pp"… aur jab aap batate ho, toh "red mein milega?"
+"Price?" "Price pls" "pp"… और जब आप बता दो, तो "red में मिलेगा?"
 
-Tag that one friend who runs a shop and replies to this all day.
+Tag that one friend who runs a business and replies to this all day.
 
 P.S. Before you ask us "price?": it's all here 👉 https://websitemaderight.com""",
-"#shopownerlife #smallbusinesslife #relatable #businesshumour"),
+"#businessownerlife #smallbusinesslife #relatable #businesshumour"),
 
 P("w0-03","2026-12-20T08:00:00+05:30","Showcase","CLOTHING",
 [dict(t="showcase",tag="Boutique",title="Pick a size,",accent="check out.",body="Customers browse suits by style, choose a ready size or made to measure, and check out from the bag. No DMs needed.",site="The Drape Room, Jaipur",shot="drape",hook="Comment CLOTHING to try it")],
@@ -66,8 +66,8 @@ Want your boutique like this? We'll design a free homepage preview first. WhatsA
 "#boutique #boutiqueowner #ethnicwear #boutiquewebsite #onlinestore"),
 
 P("w0-04","2026-12-20T13:00:00+05:30","Engagement (non-selling)","SALON, FOOD, CLOTHING, JEWELLERY, EYEWEAR",
-[dict(t="list",tag="Shop owner bingo",title="How many have",accent="you heard?",items=["\u201cLast price?\u201d","\u201cIs this available?\u201d on a SOLD post","\u201cSend more pics\u201d, then silence","\u201cI'll come tomorrow\u201d","\u201cWhy is it cheaper online?\u201d"],hook="Comment score + shop type")],
-"""Shop owner bingo! 🎯 How many of these have you heard this week?
+[dict(t="list",tag="Business owner bingo",title="How many have",accent="you heard?",items=["\u201cLast price?\u201d","\u201cIs this available?\u201d on a SOLD post","\u201cSend more pics\u201d, then silence","\u201cI'll come tomorrow\u201d","\u201cWhy is it cheaper online?\u201d"],hook="Comment score + business type")],
+"""Business owner bingo! 🎯 How many of these have you heard this week?
 
 1. "Last price?"
 2. "Is this available?" on a post that says SOLD
@@ -75,10 +75,10 @@ P("w0-04","2026-12-20T13:00:00+05:30","Engagement (non-selling)","SALON, FOOD, C
 4. "I'll come tomorrow"
 5. "Why is it cheaper online?"
 
-Comment your score and your shop type, like "4 SALON" or "5 FOOD". Every score gets a little something in the DMs for that kind of shop. 😄
+Comment your score and your business type, like "4 SALON" or "5 FOOD". Every score gets a little something in the DMs for that kind of business. 😄
 
 (We have one each for SALON, FOOD, CLOTHING, JEWELLERY and EYEWEAR.)""",
-"""Shop owner bingo! 🎯 How many of these have you heard this week?
+"""Business owner bingo! 🎯 How many of these have you heard this week?
 
 1. "Last price?"
 2. "Is this available?" on a post that says SOLD
@@ -87,7 +87,7 @@ Comment your score and your shop type, like "4 SALON" or "5 FOOD". Every score g
 5. "Why is it cheaper online?"
 
 Comment your score out of 5. Bonus points if you heard all five before lunch. 😄""",
-"#shopownerlife #smallbusinessowner #retaillife #businesshumour"),
+"#businessownerlife #smallbusinessowner #retaillife #businesshumour"),
 
 P("w0-05","2026-12-20T19:00:00+05:30","Myth buster","PRICE",
 [dict(t="big",tag="Myth vs fact",kicker="\u201cA website will cost me lakhs\u201d",title="From \u20B97,999",accent="not lakhs.",body="Our Business Website plan includes design, hosting, SSL and support. And you see a free preview before you pay anything.",hook="Comment PRICE for all 3 plans")],
