@@ -11,6 +11,8 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 - `.github/workflows/refresh-token.yml`: manual only; needed just for an Instagram Login token (IG_API_HOST=instagram).
 - `generator/`: templates and captions used to make each week's images (`python3 gen.py week1.json`).
 
+- `scripts/voiceover.py` + `.github/workflows/voiceover.yml`: Hinglish Reel voiceovers with Google Text-to-Speech (Chirp 3 HD, hi-IN voices Zephyr, Despina, Puck, Orus). Add a request file in `voiceovers/requests/` (list of `{id, voice, text}`) and push; MP3s land in `voiceovers/audio/`. Every call, retries included, is logged in `tts_usage.json`. Opens a GitHub issue at 50% of the 1M free characters a month and stops at 80%.
+
 ## Secrets (Settings → Secrets and variables → Actions)
 Instagram and Facebook use separate tokens; the accounts do not need to be linked.
 
@@ -18,6 +20,8 @@ Instagram and Facebook use separate tokens; the accounts do not need to be linke
 - `IG_USER_ID` (optional): the Instagram account id. If missing, the job looks it up with `me/assigned_instagram_accounts`.
 - `FB_PAGE_ID` and `FB_PAGE_TOKEN`: the Facebook Page id and a long-lived Page access token (permissions pages_show_list, pages_read_engagement, pages_manage_posts, read_insights). Page tokens made from a long-lived user token do not expire.
 - `GH_SECRETS_TOKEN` (optional, Instagram Login tokens only): fine-grained GitHub token with "Secrets: read and write" so the refresh job can save a new token.
+
+- `GOOGLE_TTS_API_KEY`: Google Cloud API key (websitemaderight Google account, key `instagram-autopost-tts`) restricted to the Cloud Text-to-Speech API.
 
 ## GitHub Pages
 Settings → Pages → Deploy from a branch → `main` / `/docs`.

@@ -1,0 +1,34 @@
+name: Make voiceovers
+
+on:
+  push:
+    branches: [main]
+    paths: ['voiceovers/requests/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: voiceover
+  cancel-in-progress: false
+
+jobs:
+  voiceover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make new voiceovers
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/voiceover.py
+      - name: Save audio and usage log
+        if: always()
+        run: |
+          git config user.name "instagram-autopost bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add voiceovers/audio tts_usage.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Add voiceovers and usage log" && git pull --rebase && git push)
