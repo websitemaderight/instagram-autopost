@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish due, approved posts from queue.json to Instagram.
 
-Uses the Instagram API with Instagram Login (graph.instagram.com).
+Instagram: Unified Login system-user token on graph.facebook.com (default) or Instagram Login on graph.instagram.com.
 Env:
   IG_ACCESS_TOKEN  long-lived Instagram user access token (GitHub secret)
   MEDIA_BASE_URL   public URL where docs/media is served (GitHub Pages)
