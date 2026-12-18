@@ -39,7 +39,11 @@ ul.ticks li:before{{content:'✓';position:absolute;left:0;top:14px;width:44px;h
 
 WA_ICON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>'
 
+CHAT_ICON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>'
+
 def foot(s, default_cta="Get your free website preview", right="websitemaderight.com"):
+    if s.get("hook"):
+        return f'<div class="foot"><span class="wa">{CHAT_ICON}{s["hook"]}</span><span>@websitemaderight</span></div>'
     if s.get("soft"):
         return f'<div class="foot"><span style="color:{GREEN};font-weight:700">{s["soft"]}</span><span>@websitemaderight</span></div>'
     return f'<div class="foot">{cta(s.get("cta", default_cta))}<span>{right}</span></div>'
@@ -60,7 +64,7 @@ def t_showcase(s):
 </div>
 <div style="position:absolute;right:-40px;top:150px;width:520px;height:1010px;background:{MINT};border-radius:60px 0 0 60px"></div>
 <div class="phone" style="right:70px;top:190px;width:440px;height:880px"><img src="{shot(s['shot'])}"></div>
-<div class="foot">{cta()}<span>websitemaderight.com</span></div>"""
+{foot(s)}"""
 
 def t_cover(s):  # dark green carousel/statement cover
     return f"""<body style="background:{GREEN};color:#fff">

@@ -3,6 +3,7 @@ name: Publish to Instagram and Facebook
 on:
   schedule:
     - cron: '30 2 * * *'   # 08:00 IST
+    - cron: '30 7 * * *'   # 13:00 IST (only posts if something is due)
     - cron: '30 13 * * *'  # 19:00 IST
   workflow_dispatch:
     inputs:
