@@ -82,6 +82,12 @@ def publish(ig_id, post):
     if post.get("format") == "reel":
         params = dict(media_type="REELS", video_url=f"{BASE}/media/{post['video']}",
                       caption=post["caption"], share_to_feed="true")
+        if post.get("trial"):
+            # Trial Reel: shown to non-followers first. SS_PERFORMANCE graduates it to followers if it does well.
+            params.pop("share_to_feed")
+            params["trial_params"] = json.dumps({"graduation_strategy": post.get("graduation", "SS_PERFORMANCE")})
+        if post.get("audio_name"):
+            params["audio_name"] = post["audio_name"]
         if post.get("cover"):
             params["cover_url"] = f"{BASE}/media/{post['cover']}"
         cid = call("POST", f"{ig_id}/media", **params)["id"]
