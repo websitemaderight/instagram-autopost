@@ -4,24 +4,26 @@ def P(id, publish_at, pillar, keyword, slides, caption, caption_fb, tags):
     t = "\n\n"+tags+" "+HT_CORE
     return dict(id=id, publish_at=publish_at, pillar=pillar, keyword=keyword, slides=slides, caption=caption.strip()+t, caption_fb=caption_fb.strip()+t)
 posts = [
-P("w0-01","2026-12-19T08:00:00+05:30","Hello (non-selling)","SALON, CLOTHING, JEWELLERY, FOOD, EYEWEAR",
-[dict(t="big",tag="Hello",kicker="Nice to meet you",title="Websites for",accent="India's small shops.",body="We're websitemaderight. We design websites for boutiques, jewellers, salons, sweet shops and more. Follow along for tips, a few laughs and the sites we build.",hook="Comment your shop type 👇")],
+P("w0-01","2026-12-19T08:00:00+05:30","Hello (non-selling)","SALON, CLOTHING, JEWELLERY, FOOD, EYEWEAR, PREVIEW",
+[dict(t="big",tag="Hello",kicker="Nice to meet you",title="Websites for",accent="small businesses.",body="We're websitemaderight. We design websites for boutiques, jewellers, salons, sweet shops and more. Follow along for tips, a few laughs and the sites we build.",hook="Comment your business type 👇")],
 """Hello, Instagram! 👋
 
-We're websitemaderight, a small studio that builds websites for Indian small businesses: boutiques, jewellers, salons, sweet shops, eyewear stores and more.
+We're websitemaderight, a small studio that builds websites for small businesses: boutiques, jewellers, salons, sweet shops, eyewear stores and more.
 
 This page won't be all sales. Expect quick tips, shop-owner humour you'll relate to, and a look at the websites we design.
 
-So, what do you run? Comment SALON, CLOTHING, JEWELLERY, FOOD or EYEWEAR and we'll DM you a sample website made for that kind of shop. 👇""",
+What kind of business do you run? Comment SALON, CLOTHING, JEWELLERY, FOOD or EYEWEAR and we'll DM you a sample website made for that kind of business.
+
+Something else? Comment PREVIEW and we'll tell you how to see a free preview for yours. 👇""",
 """Hello, Facebook! 👋
 
-We're websitemaderight, a small studio that builds websites for Indian small businesses: boutiques, jewellers, salons, sweet shops, eyewear stores and more.
+We're websitemaderight, a small studio that builds websites for small businesses: boutiques, jewellers, salons, sweet shops, eyewear stores and more.
 
 This page won't be all sales. Expect quick tips, shop-owner humour you'll relate to, and a look at the websites we design.
 
-Have a look at the sample websites we've built for each kind of shop: https://websitemaderight.com
+Have a look at the sample websites we've built for each kind of business: https://websitemaderight.com
 
-And tell us in the comments what kind of business you run. 👇""",
+What kind of business do you run? Tell us in the comments. 👇""",
 "#smallbusiness #shopowner #indianbusiness #entrepreneurindia"),
 
 P("w0-02","2026-12-19T19:00:00+05:30","Funny (non-selling)","PRICE",
