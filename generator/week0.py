@@ -35,7 +35,7 @@ P("w0-02","2026-12-19T19:00:00+05:30","Funny (non-selling)","PRICE",
 
 Tag that one friend who runs a business and replies to this all day.
 
-P.S. हाँ, आप भी पूछ सकते हो। बस Comment में PRICE लिखो, और website बनवाने के हमारे prices हम आपको DM में भेज देंगे। (और हमें 100 बार type भी नहीं करना पड़ेगा 😄)""",
+P.S. हाँ, आप भी पूछ सकते हो। बस Comment में PRICE लिखो, और website बनवाने के हमारे prices हम आपको DM में भेज देंगे। 😄""",
 """क्या आपका WhatsApp chat भी कुछ इस तरह का दिखता है? 😅
 
 "Price?" "Price pls" "pp"… और जब आप बता दो, तो "red में मिलेगा?"
