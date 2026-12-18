@@ -4,7 +4,7 @@ def P(id, publish_at, pillar, keyword, slides, caption, caption_fb, tags):
     t = "\n\n"+tags+" "+HT_CORE
     return dict(id=id, publish_at=publish_at, pillar=pillar, keyword=keyword, slides=slides, caption=caption.strip()+t, caption_fb=caption_fb.strip()+t)
 posts = [
-P("w0-01","2026-12-19T08:00:00+05:30","Hello (non-selling)","SALON, CLOTHING, JEWELLERY, FOOD, EYEWEAR, PREVIEW",
+P("w0-01","2026-12-19T08:00:00+05:30","Hello (non-selling)","SALON, CLOTHING, JEWELLERY, FOOD, EYEWEAR, CATALOGUE, PREVIEW",
 [dict(t="big",tag="Hello",kicker="Nice to meet you",title="Websites for",accent="small businesses.",body="We're websitemaderight. We design websites for boutiques, jewellers, salons, sweet shops and more. Follow along for tips, a few laughs and the sites we build.",hook="Comment your business type 👇")],
 """Hello, Instagram! 👋
 
@@ -12,7 +12,7 @@ We're websitemaderight, a small studio that builds websites for small businesses
 
 This page won't be all sales. Expect quick tips, shop-owner humour you'll relate to, and a look at the websites we design.
 
-What kind of business do you run? Comment SALON, CLOTHING, JEWELLERY, FOOD or EYEWEAR and we'll DM you a sample website made for that kind of business.
+What kind of business do you run? Comment SALON, CLOTHING, JEWELLERY, FOOD or EYEWEAR and we'll DM you a sample website made for that kind of business. Selling to shops or dealers? Comment CATALOGUE for a product catalogue site.
 
 Something else? Comment PREVIEW and we'll tell you how to see a free preview for yours. 👇""",
 """Hello, Facebook! 👋
