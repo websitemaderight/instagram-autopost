@@ -3,9 +3,9 @@ name: Refresh Instagram token
 # Long-lived Instagram tokens last 60 days. This refreshes it weekly and
 # stores the new one, using a fine-grained GitHub token (GH_SECRETS_TOKEN)
 # that can write this repo's Actions secrets.
+# Not scheduled: the Unified Login system-user token never expires.
+# Run by hand only if you switch to an Instagram Login token (IG_API_HOST=instagram).
 on:
-  schedule:
-    - cron: '0 3 * * 1'   # Mondays 08:30 IST
   workflow_dispatch:
 
 permissions:

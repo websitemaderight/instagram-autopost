@@ -18,7 +18,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "queue.json")
 LOG = os.path.join(ROOT, "published.json")
 VER = os.environ.get("GRAPH_VERSION", "v25.0")
-API = f"https://graph.instagram.com/{VER}"
+# IG_API_HOST: "facebook" (default) for Unified Login system-user tokens on graph.facebook.com,
+# or "instagram" for Instagram Login user tokens on graph.instagram.com.
+IG_HOST = os.environ.get("IG_API_HOST", "facebook")
+API = f"https://graph.{'instagram' if IG_HOST == 'instagram' else 'facebook'}.com/{VER}"
+IG_USER_ID = os.environ.get("IG_USER_ID", "")
 FB_API = f"https://graph.facebook.com/{VER}"
 FB_PAGE = os.environ.get("FB_PAGE_ID", "")
 FB_TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
@@ -28,8 +32,7 @@ DRY = os.environ.get("DRY_RUN") == "1"
 MAX = int(os.environ.get("MAX_POSTS", "1"))
 
 
-# Instagram and Facebook use separate tokens: Instagram via graph.instagram.com
-# (Instagram Login), the Page via graph.facebook.com. The accounts are not linked.
+# Instagram and Facebook use separate tokens and are not linked to each other.
 IG_VIA_FB = False
 
 
@@ -122,6 +125,17 @@ def publish_fb(post):
     return fb("POST", f"{FB_PAGE}/feed", message=text, **params)["id"]
 
 
+def get_ig_id():
+    if IG_USER_ID:
+        return IG_USER_ID
+    if IG_HOST == "instagram":
+        return call("GET", "me", fields="user_id,username")["user_id"]
+    accounts = call("GET", "me/assigned_instagram_accounts").get("data", [])
+    if not accounts:
+        raise RuntimeError("No Instagram account is assigned to this system user token")
+    return accounts[0]["id"]
+
+
 def main():
     queue = json.load(open(QUEUE))
     log = json.load(open(LOG))
@@ -152,7 +166,7 @@ def main():
         if IG_VIA_FB:
             ig_id = fb("GET", FB_PAGE, fields="instagram_business_account")["instagram_business_account"]["id"]
         else:
-            ig_id = call("GET", "me", fields="user_id,username")["user_id"]
+            ig_id = get_ig_id()
     failed = False
     for p in due[:MAX]:
         for pl in platforms:

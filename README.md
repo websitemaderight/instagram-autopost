@@ -8,15 +8,16 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 - `.github/workflows/publish.yml`: runs at 08:00 and 19:00 IST. Run it manually with "dry run" to test.
 - `scripts/insights.py` + `.github/workflows/insights.yml`: every Saturday 09:00 IST, saves the last 28 days of post stats to `insights.json` for the weekly content run.
 - Formats in `queue.json`: `carousel`/`image` (images), `reel` (video + cover), `story` (one image or video, no caption; stickers must be added by hand).
-- `.github/workflows/refresh-token.yml`: refreshes the 60-day Instagram token weekly.
+- `.github/workflows/refresh-token.yml`: manual only; needed just for an Instagram Login token (IG_API_HOST=instagram).
 - `generator/`: templates and captions used to make each week's images (`python3 gen.py week1.json`).
 
 ## Secrets (Settings → Secrets and variables → Actions)
 Instagram and Facebook use separate tokens; the accounts do not need to be linked.
 
-- `IG_ACCESS_TOKEN`: long-lived Instagram token from the Meta app (permissions: instagram_business_basic, instagram_business_content_publish, instagram_business_manage_insights).
+- `IG_ACCESS_TOKEN`: system-user access token from the Meta app's Instagram "API setup with Unified login" (Facebook Login for Business configuration). Never expires. Permissions: instagram_basic, instagram_content_publish, instagram_manage_insights. Calls go to graph.facebook.com; the Instagram account is not linked to the Facebook Page.
+- `IG_USER_ID` (optional): the Instagram account id. If missing, the job looks it up with `me/assigned_instagram_accounts`.
 - `FB_PAGE_ID` and `FB_PAGE_TOKEN`: the Facebook Page id and a long-lived Page access token (permissions pages_show_list, pages_read_engagement, pages_manage_posts, read_insights). Page tokens made from a long-lived user token do not expire.
-- `GH_SECRETS_TOKEN` (optional): fine-grained GitHub token with "Secrets: read and write" on this repo, so the refresh job can save the new token.
+- `GH_SECRETS_TOKEN` (optional, Instagram Login tokens only): fine-grained GitHub token with "Secrets: read and write" so the refresh job can save a new token.
 
 ## GitHub Pages
 Settings → Pages → Deploy from a branch → `main` / `/docs`.
