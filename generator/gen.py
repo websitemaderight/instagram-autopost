@@ -39,6 +39,11 @@ ul.ticks li:before{{content:'✓';position:absolute;left:0;top:14px;width:44px;h
 
 WA_ICON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>'
 
+def foot(s, default_cta="Get your free website preview", right="websitemaderight.com"):
+    if s.get("soft"):
+        return f'<div class="foot"><span style="color:{GREEN};font-weight:700">{s["soft"]}</span><span>@websitemaderight</span></div>'
+    return f'<div class="foot">{cta(s.get("cta", default_cta))}<span>{right}</span></div>'
+
 def cta(text="Get your free website preview"):
     return f'<span class="wa">{WA_ICON}{text}</span>'
 
@@ -95,7 +100,7 @@ def t_list(s):
  <div class="serif" style="font-size:104px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
  <ul class="ticks" style="margin-top:50px">{items}</ul>
 </div>
-<div class="foot">{cta(s.get('cta','Get your free website preview'))}<span>websitemaderight.com</span></div>"""
+{foot(s)}"""
 
 def t_steps(s):
     rows = "".join(f"""<div style="display:flex;gap:36px;align-items:flex-start;padding:30px 0;border-bottom:2px solid #dfe7e1">
@@ -127,7 +132,7 @@ def t_big(s):  # big statement on cream
  <div class="serif" style="font-size:150px;margin-top:24px">{s['title']}</div>
  <div class="serif" style="font-size:150px;color:{GREEN};font-style:italic">{s.get('accent','')}</div>
  <p style="font-size:38px;line-height:1.45;margin-top:44px;color:#3b4a46;max-width:880px">{s['body']}</p></div>
-<div class="foot">{cta()}<span>websitemaderight.com</span></div>"""
+{foot(s)}"""
 
 def t_grid(s):
     ph = "".join(f'<div style="text-align:center"><div class="phone" style="position:relative;width:290px;height:580px;border-width:11px;border-radius:40px"><img src="{shot(k)}"></div><div style="font-size:26px;font-weight:700;margin-top:18px">{n}</div></div>' for k, n in s['sites'])
@@ -136,7 +141,21 @@ def t_grid(s):
 <div style="position:absolute;left:40px;right:40px;top:440px;display:flex;justify-content:space-around">{ph}</div>
 <div class="foot">{cta()}<span>{s.get('footr','Swipe →')}</span></div>"""
 
-T = dict(showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid)
+def t_chat(s):  # chat-screen joke
+    rows = ""
+    for side, text in s['msgs']:
+        if side == "in":
+            rows += f'<div style="display:flex;margin:14px 0"><div style="background:#fff;border-radius:6px 26px 26px 26px;padding:20px 28px;font-size:36px;box-shadow:0 2px 0 #dfe7e1;max-width:720px">{text}</div></div>'
+        else:
+            rows += f'<div style="display:flex;justify-content:flex-end;margin:14px 0"><div style="background:#D9FDD3;border-radius:26px 6px 26px 26px;padding:20px 28px;font-size:36px;max-width:720px">{text}</div></div>'
+    return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:180px">
+ <div class="serif" style="font-size:92px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
+ <div style="background:{MINT};border-radius:34px;padding:30px 34px;margin-top:40px">{rows}</div>
+ <p style="font-size:34px;line-height:1.4;margin-top:34px;color:#3b4a46">{s.get('body','')}</p></div>
+{foot(s)}"""
+
+T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid)
 
 def render(slide, path_jpg):
     inner = T[slide['t']](slide)
