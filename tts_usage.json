@@ -1,0 +1,42 @@
+{
+  "free_chars_per_month": 1000000,
+  "warn_at": 0.5,
+  "stop_at": 0.8,
+  "months": {
+    "2026-12": {
+      "chars": 1980,
+      "warned": false,
+      "stopped": false,
+      "calls": [
+        {
+          "at": "2026-12-18T22:03:59+05:30",
+          "id": "sample-zephyr",
+          "voice": "Zephyr",
+          "chars": 495,
+          "try": 1
+        },
+        {
+          "at": "2026-12-18T22:04:04+05:30",
+          "id": "sample-despina",
+          "voice": "Despina",
+          "chars": 495,
+          "try": 1
+        },
+        {
+          "at": "2026-12-18T22:04:09+05:30",
+          "id": "sample-puck",
+          "voice": "Puck",
+          "chars": 495,
+          "try": 1
+        },
+        {
+          "at": "2026-12-18T22:04:14+05:30",
+          "id": "sample-orus",
+          "voice": "Orus",
+          "chars": 495,
+          "try": 1
+        }
+      ]
+    }
+  }
+}
