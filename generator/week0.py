@@ -90,15 +90,15 @@ Comment your score out of 5. Bonus points if you heard all five before lunch. �
 "#businessownerlife #smallbusinessowner #retaillife #businesshumour"),
 
 P("w0-05","2026-12-20T19:00:00+05:30","Myth buster","PRICE",
-[dict(t="big",tag="Myth vs fact",kicker="Myth: \u201cA website will cost me a lot\u201d",title="From \u20B97,999.",accent="Not a fortune.",body="Our Business Website plan includes design, hosting, SSL and support. And you see a free preview before you pay anything.",hook="Comment PRICE for all 3 plans")],
-"""Myth: "A website will cost me a lot." ❌
+[dict(t="big",tag="Myth vs fact",kicker="Myth: \u201cGetting a website built is very expensive\u201d",title="From \u20B97,999.",accent="Not a fortune.",body="Our Business Website plan includes design, hosting, SSL and support. And you see a free preview before you pay anything.",hook="Comment PRICE for all 3 plans")],
+"""Myth: "Getting a website built is very expensive." ❌
 
 Fact: our Business Website plan starts at ₹7,999, with design, hosting, SSL and support included.
 
 You also see a free personalised preview before paying anything, pay 50% to start and the rest only after you approve. And the website is yours.
 
 Comment PRICE and we'll DM you all three plans with what each one includes. 👇""",
-"""Myth: "A website will cost me a lot." ❌
+"""Myth: "Getting a website built is very expensive." ❌
 
 Fact: our Business Website plan starts at ₹7,999, with design, hosting, SSL and support included.
 
