@@ -3,7 +3,7 @@
 
 Writes insights.json: one record per post and platform, with the queue's title,
 type, format and publish time, so the weekly content run can plan from results.
-Instagram needs instagram_business_manage_insights on IG_ACCESS_TOKEN.
+Instagram needs instagram_manage_insights on IG_ACCESS_TOKEN.
 """
 import json, os, sys
 from datetime import datetime, timedelta, timezone
@@ -25,7 +25,15 @@ def ig_insights(media_id, fmt):
 
 
 def fb_stats(post_id):
-    r = P.fb("GET", post_id, fields="shares,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)")
+    """Reactions + shares need only pages_read_engagement. The comment count also
+    needs pages_read_user_content, so it is skipped when the Page token lacks it."""
+    base = "shares,reactions.summary(total_count).limit(0)"
+    try:
+        r = P.fb("GET", post_id, fields=base + ",comments.summary(total_count).limit(0)")
+    except RuntimeError as ex:
+        if "pages_read_user_content" not in str(ex):
+            raise
+        r = P.fb("GET", post_id, fields=base)
     return {"reactions": r.get("reactions", {}).get("summary", {}).get("total_count"),
             "comments": r.get("comments", {}).get("summary", {}).get("total_count"),
             "shares": (r.get("shares") or {}).get("count", 0)}
