@@ -24,19 +24,40 @@ def ig_insights(media_id, fmt):
     return {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value")) for d in data}
 
 
+FB_POST_METRICS = ["post_reactions_by_type_total", "post_clicks", "post_media_view",
+                   "post_total_media_view_unique"]
+
+
+def fb_post_insights(post_id):
+    """Page post insights need only read_insights. Each metric is asked for on its
+    own, so one retired metric doesn't lose the rest."""
+    out = {}
+    for m in FB_POST_METRICS:
+        try:
+            data = P.fb("GET", f"{post_id}/insights", metric=m)["data"]
+        except RuntimeError:
+            continue
+        for d in data:
+            v = (d.get("values") or [{}])[0].get("value")
+            out[d["name"]] = sum(v.values()) if m == "post_reactions_by_type_total" and isinstance(v, dict) else v
+    return out
+
+
 def fb_stats(post_id):
-    """Reactions + shares need only pages_read_engagement. The comment count also
-    needs pages_read_user_content, so it is skipped when the Page token lacks it."""
-    base = "shares,reactions.summary(total_count).limit(0)"
+    """Reading the post itself (reactions, comments, shares) needs
+    pages_read_user_content; without it, fall back to post insights."""
     try:
-        r = P.fb("GET", post_id, fields=base + ",comments.summary(total_count).limit(0)")
+        r = P.fb("GET", post_id, fields="shares,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)")
+        return {"reactions": r.get("reactions", {}).get("summary", {}).get("total_count"),
+                "comments": r.get("comments", {}).get("summary", {}).get("total_count"),
+                "shares": (r.get("shares") or {}).get("count", 0), **fb_post_insights(post_id)}
     except RuntimeError as ex:
         if "pages_read_user_content" not in str(ex):
             raise
-        r = P.fb("GET", post_id, fields=base)
-    return {"reactions": r.get("reactions", {}).get("summary", {}).get("total_count"),
-            "comments": r.get("comments", {}).get("summary", {}).get("total_count"),
-            "shares": (r.get("shares") or {}).get("count", 0)}
+    stats = fb_post_insights(post_id)
+    if not stats:
+        raise RuntimeError("Page token lacks pages_read_user_content and no post insights were returned")
+    return stats
 
 
 def main():
