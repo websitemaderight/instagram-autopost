@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-19T04:59:46.203652+00:00",
+ "collected_at": "2026-12-19T05:01:20.058469+00:00",
  "days": 28,
  "posts": [
   {
@@ -9,7 +9,7 @@
    "type": "Hello (non-selling)",
    "format": "carousel",
    "publish_at": "2026-12-19T08:00:00+05:30",
-   "error": "GET 18123987415770318/insights -> HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A40rCgm7v2vK86BZl8ChgcF\"}}"
+   "error": "GET 18123987415770318/insights -> HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3wwcATO6WH3wKA6DAh_tZK\"}}"
   },
   {
    "id": "w0-01",
@@ -18,7 +18,12 @@
    "type": "Hello (non-selling)",
    "format": "carousel",
    "publish_at": "2026-12-19T08:00:00+05:30",
-   "error": "GET 1533765239817259_122098590657590354 -> HTTP 400: {\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers"
+   "metrics": {
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 4,
+    "post_total_media_view_unique": 0
+   }
   }
  ]
 }
