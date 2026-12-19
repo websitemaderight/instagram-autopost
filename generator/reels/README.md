@@ -8,3 +8,16 @@ Each Reel is one HTML page with `window.setT(t)` that draws the frame at time t 
 
 Sounds (message pops, whooshes, chime) are synthesised with numpy, so there are no licensing issues.
 `example-price-please/` is the approved example (Anu, 18 Dec 2026): chat joke, problem screen, solution screen with template-site phone, end card with price and Comment PRICE.
+
+## Config-driven engine (week 1 onward)
+
+`generator/reels/week1/` builds several Reels from one config instead of hand-written HTML:
+
+    python3 reelgen.py reels.json   # writes <id>.html per Reel + meta.json (durations)
+    node render.js                  # frames into fr_<id>/ and <id>-cover.jpg
+    python3 sfx.py                  # synthesised pops/whooshes/chime -> <id>.wav
+    ffmpeg -framerate 30 -i fr_<id>/%04d.jpg -i <id>.wav -c:v libx264 -pix_fmt yuv420p -crf 20 -c:a aac -shortest -movflags +faststart <id>.mp4
+
+Each `reels.json` entry has `id`, `mode` (`chat` or lock-screen notifications), `caption`, `hook_end`, `msgs`, `problem`, `solution`, `sites`, `hook`, `hook_sub`, `cover` (optional `contact`, `date`). Needs `gfl.css`, logos and site screenshots beside it (see `example-price-please/`).
+
+The beats after the hook (problem, site solution, price end card) are built in, which suits the selling short Reel. Funny (non-selling) short Reels end on the punchline and an end card with logo, signature and comment hook only, no price: add a mode for that when first needed.
