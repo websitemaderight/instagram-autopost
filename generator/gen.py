@@ -20,9 +20,10 @@ def brand(dark=False):
 
 CSS = f"""
 @import url('fonts/local.css');
+@import url('fonts/noto.css');
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{width:1080px;height:1350px;overflow:hidden}}
-body{{font-family:'DM Sans',sans-serif;color:{INK};background:{CREAM};position:relative}}
+body{{font-family:'DM Sans','Noto Sans Devanagari','Noto Color Emoji',sans-serif;color:{INK};background:{CREAM};position:relative}}
 .serif{{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-1px;line-height:.98}}
 .brand{{display:flex;align-items:center;gap:14px;font-weight:700;font-size:34px;letter-spacing:-.5px}}
 .top{{position:absolute;top:64px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}}
@@ -115,7 +116,7 @@ def t_steps(s):
 <div style="position:absolute;left:72px;right:72px;top:190px">
  <div class="serif" style="font-size:100px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
  <div style="margin-top:30px">{rows}</div></div>
-<div class="foot">{cta()}<span>websitemaderight.com</span></div>"""
+{foot(s)}"""
 
 def t_price(s):
     cards = "".join(f"""<div style="background:#fff;border:2px solid #dfe7e1;border-radius:28px;padding:34px 40px;display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
@@ -159,7 +160,39 @@ def t_chat(s):  # chat-screen joke
  <p style="font-size:34px;line-height:1.4;margin-top:34px;color:#3b4a46">{s.get('body','')}</p></div>
 {foot(s)}"""
 
-T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid)
+def t_bold(s):  # feed-native: bright colour, one big line, emoji
+    bg=s.get('bg','#FFD84D'); fg=s.get('fg',INK)
+    return f"""<body style="background:{bg};color:{fg}">
+<div style="position:absolute;left:80px;right:80px;top:150px;font-size:40px;font-weight:700;opacity:.8">{s.get('kicker','')}</div>
+<div style="position:absolute;left:80px;right:80px;top:250px;bottom:250px;display:flex;flex-direction:column;justify-content:center">
+ <div style="font-size:{s.get('size',96)}px;font-weight:800;line-height:1.12;letter-spacing:-1px">{s['title']}</div>
+ <div style="font-size:46px;line-height:1.35;margin-top:40px;font-weight:500">{s.get('body','')}</div></div>
+<div style="position:absolute;right:80px;top:120px;font-size:150px;transform:rotate(12deg)">{s.get('emoji','')}</div>
+<div class="foot" style="color:{fg}"><span style="background:{fg};color:{bg};font-weight:700;padding:18px 28px;border-radius:16px">{s.get('hook','')}</span><span style="font-weight:700">@websitemaderight</span></div></body>"""
+
+def t_notes(s):  # feed-native: phone Notes app screenshot
+    items="".join(f'<div style="display:flex;gap:22px;margin:22px 0"><span style="color:#E0A500;font-weight:700">{i+1}.</span><span>{t}</span></div>' for i,t in enumerate(s['items']))
+    return f"""<body style="background:#FFFDF6">
+<div style="position:absolute;top:0;left:0;right:0;height:120px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;color:#E0A500;font-size:38px;font-weight:600"><span>‹ Notes</span><span>⋯</span></div>
+<div style="position:absolute;left:80px;right:80px;top:170px">
+ <div style="font-size:30px;color:#8a8576">{s.get('date','')}</div>
+ <div style="font-size:66px;font-weight:800;line-height:1.15;margin-top:16px">{s['title']}</div>
+ <div style="font-size:44px;line-height:1.35;margin-top:34px">{items}</div>
+ <div style="font-size:40px;line-height:1.4;margin-top:20px;color:#5c574b">{s.get('body','')}</div></div>
+<div class="foot"><span class="wa" style="background:#E0A500">{CHAT_ICON}{s.get('hook','')}</span><span>@websitemaderight</span></div></body>"""
+
+def t_fact(s):  # sourced fact, big number
+    return f"""<body style="background:{NAVY};color:#fff">
+<div class="top">{brand(True)}<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">{s.get('tag','Did you know?')}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:300px">
+ <div style="font-size:44px;font-weight:600;opacity:.85">{s.get('kicker','')}</div>
+ <div class="serif" style="font-size:300px;color:#9FEBD0;line-height:.9;margin-top:20px">{s['big']}</div>
+ <div class="serif" style="font-size:92px;margin-top:20px">{s['title']}</div>
+ <p style="font-size:36px;line-height:1.45;margin-top:40px;opacity:.9">{s.get('body','')}</p>
+ <p style="font-size:24px;margin-top:40px;opacity:.6">{s.get('source','')}</p></div>
+<div class="foot" style="color:#fff"><span class="wa">{CHAT_ICON}{s.get('hook','')}</span><span style="opacity:.8">@websitemaderight</span></div></body>"""
+
+T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid, bold=t_bold, notes=t_notes, fact=t_fact)
 
 def render(slide, path_jpg):
     inner = T[slide['t']](slide)

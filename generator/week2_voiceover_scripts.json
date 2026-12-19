@@ -1,0 +1,71 @@
+[
+ {
+  "id": "w2-v1",
+  "day": "Tue 29 Dec, 1 PM IST",
+  "voice": "Despina (female)",
+  "site": "Local food store (sweet shop) template",
+  "keyword": "FOOD",
+  "title": "Orders while you sleep",
+  "text": "रात के 11 बजे हैं। आपकी दुकान बंद है, पर किसी को कल सुबह के लिए मिठाई चाहिए। अब वो किसे call करे? हमारी sweet shop website पर customer तब भी order कर सकता है। Website साफ़ बताती है कि दुकान अभी बंद है, और order सुबह 8 बजे दुकान खुलते ही तैयार होगा। यानी आप सो रहे हो, और orders आ रहे हैं। ₹999 से ऊपर free delivery का offer भी वहीं दिखता है। अपने business के लिए ऐसी website बनवानी है? Comment में FOOD लिखो।",
+  "shots": [
+   "Phone at night, sweet shop homepage with the 'We're closed now' banner",
+   "Scroll to 'Fresh mithai and chaat', tap Order now",
+   "Add two items to the cart, show the cart",
+   "'Free delivery over ₹999' banner",
+   "End card: logo, 'Websites starting from ₹7,999', Comment FOOD"
+  ],
+  "captions": [
+   "दुकान बंद, orders चालू",
+   "सुबह 8 बजे तैयार",
+   "Free delivery ₹999+",
+   "Comment FOOD"
+  ],
+  "chars": 408
+ },
+ {
+  "id": "w2-v2",
+  "day": "Thu 31 Dec, 1 PM IST",
+  "voice": "Orus (male)",
+  "site": "Salon Appointments template",
+  "keyword": "SALON",
+  "title": "The call you never have to take",
+  "text": "Salon में सबसे ज़्यादा calls किस बात के आते हैं? आज कोई slot free है? हमारी salon website पर सबसे ऊपर लिखा होता है: Next free slot, आज सुबह 9 बजे, Priya के साथ। Customer एक tap में वो slot book करता है, और payment salon में visit के बाद। Monday से Saturday की timings भी वहीं दिखती हैं। तो आप customer के haircut पर ध्यान दो, booking website संभाल लेगी। अपने salon के लिए ऐसी website बनवानी है? Comment में SALON लिखो।",
+  "shots": [
+   "Stylist busy with a haircut while a phone rings (stock-style shot, no real person's face needed)",
+   "Salon homepage: the 'Next free slot · Today 9:00 AM' card",
+   "Tap 'Book this slot', show the booking step",
+   "Opening hours on the homepage",
+   "End card: logo, 'Websites starting from ₹7,999', Comment SALON"
+  ],
+  "captions": [
+   "Slot free है?",
+   "Next free slot",
+   "एक tap में booking",
+   "Comment SALON"
+  ],
+  "chars": 418
+ },
+ {
+  "id": "w2-v3",
+  "day": "Sat 2 Jan, 1 PM IST",
+  "voice": "Zephyr (female)",
+  "site": "mynewframes eyewear template",
+  "keyword": "EYEWEAR",
+  "title": "Try before you buy",
+  "text": "Online चश्मा खरीदने में सबसे बड़ा डर? मेरे face पर कैसा लगेगा? हमारी eyewear website में virtual try-on है, तो customer अपने phone पर ही frames try कर लेता है। Women, men और kids, तीनों के collections हैं। फिर Find my frames से अपनी पसंद छाँट लेता है। Stock live check होता है, तो जो दिख रहा है, वही मिलेगा। और ₹1,000 से कम में complete glasses का section भी है। Optical store चलाते हो और ऐसी website बनवानी है? Comment में EYEWEAR लिखो।",
+  "shots": [
+   "Eyewear homepage, 'Great style. Clear vision.'",
+   "Virtual Try-On section",
+   "'Find my frames' and the Women / Men / Kids collections",
+   "'Complete glasses under ₹1,000' with live stock check",
+   "End card: logo, 'Websites starting from ₹7,999', Comment EYEWEAR"
+  ],
+  "captions": [
+   "कैसा लगेगा?",
+   "Virtual try-on",
+   "Live stock",
+   "Comment EYEWEAR"
+  ],
+  "chars": 437
+ }
+]
