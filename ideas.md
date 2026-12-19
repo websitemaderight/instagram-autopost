@@ -4,6 +4,8 @@ Anu adds ideas here, one line each, under the right heading. The weekly content 
 
 ## Posts
 
+- Fill in the blank (interactive series, Notes-app or bold card). Top label "Small business owners, fill this in 👇", then one big sentence with a blank, signature. Rotate: "Today I answered "price?" ___ times." / "Count of photos I sent on WhatsApp today: ___" / "Last night I replied to a customer at ___ PM." Caption ends: "Tired of counting? Comment PREVIEW to see your future website." No price.
+
 ## Reels
 
 - Unpopular opinion (animated text Reel, about 8 s, no voiceover). "Unpopular opinion:" types in, "Your Instagram page / isn't your website." slams in with "isn't" in green, then the supporting line fades in phrase by phrase: "Instagram shows your latest posts. A website shows your whole collection, prices and how to reach you." End card: logo, signature, "Comment PREVIEW to see your future website." Sound effects only, no price.
