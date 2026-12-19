@@ -42,9 +42,15 @@ WA_ICON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="
 
 CHAT_ICON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>'
 
+def sig(s, default="@websitemaderight"):
+    # brand signature: says what we do, not just the handle
+    if s.get("sig"):
+        return '<span style="text-align:right;line-height:1.25"><b>WebsiteMadeRight</b><br><span style="font-size:22px;opacity:.8">We build websites for small businesses</span></span>'
+    return f'<span>{default}</span>'
+
 def foot(s, default_cta="Get your free website preview", right="websitemaderight.com"):
     if s.get("hook"):
-        return f'<div class="foot"><span class="wa">{CHAT_ICON}{s["hook"]}</span><span>@websitemaderight</span></div>'
+        return f'<div class="foot"><span class="wa">{CHAT_ICON}{s["hook"]}</span>{sig(s)}</div>'
     if s.get("soft"):
         return f'<div class="foot"><span style="color:{GREEN};font-weight:700">{s["soft"]}</span><span>@websitemaderight</span></div>'
     return f'<div class="foot">{cta(s.get("cta", default_cta))}<span>{right}</span></div>'
@@ -168,7 +174,7 @@ def t_bold(s):  # feed-native: bright colour, one big line, emoji
  <div style="font-size:{s.get('size',96)}px;font-weight:800;line-height:1.12;letter-spacing:-1px">{s['title']}</div>
  <div style="font-size:46px;line-height:1.35;margin-top:40px;font-weight:500">{s.get('body','')}</div></div>
 <div style="position:absolute;right:80px;top:120px;font-size:150px;transform:rotate(12deg)">{s.get('emoji','')}</div>
-<div class="foot" style="color:{fg}"><span style="background:{fg};color:{bg};font-weight:700;padding:18px 28px;border-radius:16px">{s.get('hook','')}</span><span style="font-weight:700">@websitemaderight</span></div></body>"""
+<div class="foot" style="color:{fg}"><span style="background:{fg};color:{bg};font-weight:700;padding:18px 28px;border-radius:16px">{s.get('hook','')}</span>{sig(s) if s.get('sig') else '<span style="font-weight:700">@websitemaderight</span>'}</div></body>"""
 
 def t_notes(s):  # feed-native: phone Notes app screenshot
     items="".join(f'<div style="display:flex;gap:22px;margin:22px 0"><span style="color:#E0A500;font-weight:700">{i+1}.</span><span>{t}</span></div>' for i,t in enumerate(s['items']))
