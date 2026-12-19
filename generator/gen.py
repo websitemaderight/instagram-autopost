@@ -134,7 +134,7 @@ def t_price(s):
  <div class="serif" style="font-size:100px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
  <p style="font-size:32px;color:#3b4a46;margin:24px 0 44px">{s['body']}</p>{cards}
  <p style="font-size:24px;color:#5c6b66;margin-top:12px">{s.get('note','')}</p></div>
-<div class="foot">{cta('Ask us which plan fits')}<span>websitemaderight.com</span></div>"""
+{foot(s) if s.get('hook') else '<div class="foot">'+cta('Ask us which plan fits')+'<span>websitemaderight.com</span></div>'}"""
 
 def t_big(s):  # big statement on cream
     return f"""<div class="top">{brand()}<span class="pill">{s['tag']}</span></div>
@@ -185,7 +185,7 @@ def t_notes(s):  # feed-native: phone Notes app screenshot
  <div style="font-size:66px;font-weight:800;line-height:1.15;margin-top:16px">{s['title']}</div>
  <div style="font-size:44px;line-height:1.35;margin-top:34px">{items}</div>
  <div style="font-size:40px;line-height:1.4;margin-top:20px;color:#5c574b">{s.get('body','')}</div></div>
-<div class="foot"><span class="wa" style="background:#E0A500">{CHAT_ICON}{s.get('hook','')}</span><span>@websitemaderight</span></div></body>"""
+<div class="foot"><span class="wa" style="background:#E0A500">{CHAT_ICON}{s.get('hook','')}</span>{sig(s)}</div></body>"""
 
 def t_fact(s):  # sourced fact, big number
     return f"""<body style="background:{NAVY};color:#fff">
@@ -196,7 +196,7 @@ def t_fact(s):  # sourced fact, big number
  <div class="serif" style="font-size:92px;margin-top:20px">{s['title']}</div>
  <p style="font-size:36px;line-height:1.45;margin-top:40px;opacity:.9">{s.get('body','')}</p>
  <p style="font-size:24px;margin-top:40px;opacity:.6">{s.get('source','')}</p></div>
-<div class="foot" style="color:#fff"><span class="wa">{CHAT_ICON}{s.get('hook','')}</span><span style="opacity:.8">@websitemaderight</span></div></body>"""
+<div class="foot" style="color:#fff"><span class="wa">{CHAT_ICON}{s.get('hook','')}</span>{sig(s,'<span style="opacity:.8">@websitemaderight</span>') if not s.get('sig') else sig(s)}</div></body>"""
 
 T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid, bold=t_bold, notes=t_notes, fact=t_fact)
 
