@@ -1,0 +1,154 @@
+[
+ {
+  "id": "w1-r1",
+  "mode": "chat",
+  "caption": "जब rate list<br>पुरानी निकले 😅",
+  "hook_end": 10.0,
+  "msgs": [
+   [
+    0.8,
+    "in",
+    "Rate list भेजो",
+    "11:02"
+   ],
+   [
+    1.9,
+    "out",
+    "<span class=\"ph\">📄 Rate list.jpg</span>",
+    "11:02"
+   ],
+   [
+    3.2,
+    "in",
+    "ये नई वाली है?",
+    "11:03"
+   ],
+   [
+    4.3,
+    "out",
+    "हाँ जी, latest",
+    "11:03"
+   ],
+   [
+    5.7,
+    "in",
+    "इसमें तो Diwali offer लिखा है",
+    "11:04"
+   ],
+   [
+    7.1,
+    "out",
+    "…",
+    "11:05"
+   ],
+   [
+    8.4,
+    "out",
+    "वो offer भी latest है 😇",
+    "11:05"
+   ]
+  ],
+  "problem": [
+   "हर बार नई rate list,",
+   "हर बार नई photo 😮‍💨"
+  ],
+  "solution": [
+   "तो अपनी website<br>बनवा लो।",
+   "Price एक बार update करो,<br>सबको सही दिखेगा।"
+  ],
+  "sites": [
+   [
+    "drape",
+    "Boutique"
+   ],
+   [
+    "frames",
+    "Eyewear"
+   ],
+   [
+    "drape",
+    "Boutique"
+   ],
+   [
+    "frames",
+    "Eyewear"
+   ]
+  ],
+  "hook": "Comment PRICE 👇",
+  "hook_sub": "We'll DM you our plans and a free preview.",
+  "cover": [
+   "📄",
+   "Rate list<br>फिर से भेजो"
+  ]
+ },
+ {
+  "id": "w1-r2",
+  "mode": "notif",
+  "caption": "Year-end sale का<br>पहला दिन 📱",
+  "hook_end": 9.6,
+  "msgs": [
+   [
+    0.9,
+    "Customer",
+    "Sale कब तक है?"
+   ],
+   [
+    2.2,
+    "Neha",
+    "Sale वाले items कौन से हैं?"
+   ],
+   [
+    3.5,
+    "Unknown",
+    "ये वाला भी sale में है?"
+   ],
+   [
+    4.8,
+    "Rahul bhaiya",
+    "Photo भेजो sale वाली"
+   ],
+   [
+    6.1,
+    "Customer",
+    "Hello?? 😅"
+   ],
+   [
+    7.4,
+    "Didi",
+    "मुझे भी discount मिलेगा ना? 😇"
+   ]
+  ],
+  "problem": [
+   "वही सवाल,",
+   "50 बार 😮‍💨"
+  ],
+  "solution": [
+   "तो अपनी website<br>बनवा लो।",
+   "सारे products,<br>सबके लिए एक link पर।"
+  ],
+  "sites": [
+   [
+    "drape",
+    "Boutique"
+   ],
+   [
+    "frames",
+    "Eyewear"
+   ],
+   [
+    "mithai",
+    "Sweet shop"
+   ],
+   [
+    "aurelle",
+    "Jeweller"
+   ]
+  ],
+  "hook": "Comment PREVIEW 👇",
+  "hook_sub": "We'll DM you how to get your free preview.",
+  "cover": [
+   "📱",
+   "Sale का<br>पहला दिन"
+  ]
+ }
+]
