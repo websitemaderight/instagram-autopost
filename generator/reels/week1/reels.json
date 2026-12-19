@@ -1,130 +1,179 @@
 [
  {
   "id": "w1-r1",
+  "kind": "funny",
   "mode": "chat",
-  "caption": "जब rate list<br>पुरानी निकले 😅",
-  "hook_end": 10.0,
+  "contact": "+91 98•• ••• •47",
+  "caption": "जब discount का जवाब<br>type करना हो 😅",
+  "hook_end": 11.2,
+  "pause": 1.6,
   "msgs": [
    [
-    0.8,
+    0.6,
     "in",
-    "Rate list भेजो",
-    "11:02"
+    "ये suit कितने का है?",
+    "10:14"
    ],
    [
-    1.9,
+    1.7,
     "out",
-    "<span class=\"ph\">📄 Rate list.jpg</span>",
-    "11:02"
+    "₹4,800 जी",
+    "10:14"
    ],
    [
-    3.2,
+    2.9,
     "in",
-    "ये नई वाली है?",
-    "11:03"
+    "Discount मिलेगा?",
+    "10:15"
    ],
    [
-    4.3,
+    3.6,
+    "draft",
+    "Fixed price है जी",
+    1.9
+   ],
+   [
+    5.6,
+    "draft",
+    "आपके लिए special…",
+    1.9
+   ],
+   [
+    7.6,
+    "draft",
+    "देखते हैं",
+    1.5
+   ],
+   [
+    9.2,
     "out",
-    "हाँ जी, latest",
-    "11:03"
+    "<span style=\"font-size:110px;line-height:1.1\">🙂</span>",
+    "10:17"
    ],
    [
-    5.7,
+    10.4,
     "in",
-    "इसमें तो Diwali offer लिखा है",
-    "11:04"
-   ],
-   [
-    7.1,
-    "out",
-    "…",
-    "11:05"
-   ],
-   [
-    8.4,
-    "out",
-    "वो offer भी latest है 😇",
-    "11:05"
+    "Thank you! 20% done then 👍",
+    "10:17"
    ]
   ],
   "problem": [
-   "हर बार नई rate list,",
-   "हर बार नई photo 😮‍💨"
+   "",
+   ""
   ],
   "solution": [
-   "तो अपनी website<br>बनवा लो।",
-   "Price एक बार update करो,<br>सबको सही दिखेगा।"
+   "",
+   ""
   ],
-  "sites": [
-   [
-    "drape",
-    "Boutique"
-   ],
-   [
-    "frames",
-    "Eyewear"
-   ],
-   [
-    "drape",
-    "Boutique"
-   ],
-   [
-    "frames",
-    "Eyewear"
-   ]
-  ],
-  "hook": "Comment PRICE 👇",
-  "hook_sub": "We'll DM you our plans and a free preview.",
+  "sites": [],
+  "hook": "Comment BOUTIQUE 👇",
+  "hook_sub": "We'll DM you our boutique template website.",
   "cover": [
-   "📄",
-   "Rate list<br>फिर से भेजो"
+   "🙂",
+   "“Discount<br>मिलेगा?”"
   ]
  },
  {
   "id": "w1-r2",
+  "kind": "funny",
   "mode": "notif",
-  "caption": "Year-end sale का<br>पहला दिन 📱",
+  "date": "Thursday, 24 December",
+  "caption": "हर साल, Christmas Eve 📱",
   "hook_end": 9.6,
+  "pause": 1.8,
   "msgs": [
    [
-    0.9,
-    "Customer",
-    "Sale कब तक है?"
+    0.6,
+    "+91 98•• ••• •12",
+    "25 को खुला है?"
    ],
    [
-    2.2,
-    "Neha",
-    "Sale वाले items कौन से हैं?"
+    1.8,
+    "+91 70•• ••• •88",
+    "Bhaiya 25 को open है?"
    ],
    [
-    3.5,
-    "Unknown",
-    "ये वाला भी sale में है?"
+    3.0,
+    "+91 99•• ••• •05",
+    "Christmas पे खुला है?"
    ],
    [
-    4.8,
-    "Rahul bhaiya",
-    "Photo भेजो sale वाली"
+    4.2,
+    "+91 81•• ••• •63",
+    "25 को कितने बजे तक?"
    ],
    [
-    6.1,
-    "Customer",
-    "Hello?? 😅"
+    5.4,
+    "+91 98•• ••• •30",
+    "और 1 January को?"
    ],
    [
     7.4,
-    "Didi",
-    "मुझे भी discount मिलेगा ना? 😇"
+    "Mummy ❤️",
+    "तू घर कब आएगा?"
    ]
   ],
   "problem": [
-   "वही सवाल,",
-   "50 बार 😮‍💨"
+   "",
+   ""
   ],
   "solution": [
-   "तो अपनी website<br>बनवा लो।",
-   "सारे products,<br>सबके लिए एक link पर।"
+   "",
+   ""
+  ],
+  "sites": [],
+  "hook": "Comment PREVIEW 👇",
+  "hook_sub": "We'll DM you how to get a free website preview.",
+  "cover": [
+   "📱",
+   "“25 को<br>खुला है?”"
+  ]
+ },
+ {
+  "id": "w1-r3",
+  "mode": "chat",
+  "contact": "+91 99•• ••• •18",
+  "caption": "Catalogue भेजना<br>इतना मुश्किल क्यों है 😅",
+  "hook_end": 8.6,
+  "msgs": [
+   [
+    0.6,
+    "in",
+    "Catalogue भेजो",
+    "4:02 PM"
+   ],
+   [
+    1.6,
+    "out",
+    "<span class=\"ph\">📄 Catalogue_FINAL_new.pdf · 52 MB</span>",
+    "4:02 PM"
+   ],
+   [
+    3.0,
+    "in",
+    "Open नहीं हो रहा",
+    "4:09 PM"
+   ],
+   [
+    4.2,
+    "out",
+    "<span class=\"ph\">📄 Catalogue_FINAL_new(1).pdf · 52 MB</span>",
+    "4:10 PM"
+   ],
+   [
+    6.0,
+    "in",
+    "Data ख़त्म हो गया 🙃",
+    "4:31 PM"
+   ]
+  ],
+  "problem": [
+   "52 MB का catalogue,",
+   "हर customer को, बार-बार 😮‍💨"
+  ],
+  "solution": [
+   "Get your website<br>built by us.",
+   "One link. पूरी collection,<br>हर phone पर।"
   ],
   "sites": [
    [
@@ -132,23 +181,23 @@
     "Boutique"
    ],
    [
-    "frames",
-    "Eyewear"
-   ],
-   [
-    "mithai",
-    "Sweet shop"
-   ],
-   [
     "aurelle",
-    "Jeweller"
+    "Jewellery"
+   ],
+   [
+    "ski",
+    "Car accessories"
+   ],
+   [
+    "food",
+    "Mithai & food"
    ]
   ],
   "hook": "Comment PREVIEW 👇",
   "hook_sub": "We'll DM you how to get your free preview.",
   "cover": [
-   "📱",
-   "Sale का<br>पहला दिन"
+   "📄",
+   "“Catalogue<br>भेजो”"
   ]
  }
 ]

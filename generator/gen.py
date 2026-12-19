@@ -51,6 +51,8 @@ def sig(s, default="@websitemaderight"):
 def foot(s, default_cta="Get your free website preview", right="websitemaderight.com"):
     if s.get("hook"):
         return f'<div class="foot"><span class="wa">{CHAT_ICON}{s["hook"]}</span>{sig(s)}</div>'
+    if s.get("swipe"):
+        return f'<div class="foot"><span class="swipe" style="font-size:30px">{s["swipe"]}</span>{sig(s)}</div>'
     if s.get("soft"):
         return f'<div class="foot"><span style="color:{GREEN};font-weight:700">{s["soft"]}</span><span>@websitemaderight</span></div>'
     return f'<div class="foot">{cta(s.get("cta", default_cta))}<span>{right}</span></div>'
@@ -77,11 +79,11 @@ def t_cover(s):  # dark green carousel/statement cover
     return f"""<body style="background:{GREEN};color:#fff">
 <div class="top">{brand(True)}<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">{s.get('tag','Tips')}</span></div>
 <div style="position:absolute;left:72px;right:72px;top:330px">
- <div class="serif" style="font-size:132px">{s['title']}</div>
- <div class="serif" style="font-size:132px;font-style:italic;color:#9FEBD0">{s.get('accent','')}</div>
+ <div class="serif" style="font-size:{s.get('size',132)}px">{s['title']}</div>
+ <div class="serif" style="font-size:{s.get('size',132)}px;font-style:italic;color:#9FEBD0">{s.get('accent','')}</div>
  <p style="font-size:36px;line-height:1.4;margin-top:48px;opacity:.9;max-width:820px">{s.get('body','')}</p>
 </div>
-<div class="foot" style="color:#fff"><span>{s.get('footl','Swipe to read →')}</span><span style="opacity:.8">@websitemaderight</span></div></body>"""
+<div class="foot" style="color:#fff"><span style="font-weight:700">{s.get('footl','Swipe to read →')}</span>{sig(s) if s.get('sig') else '<span style="opacity:.8">@websitemaderight</span>'}</div></body>"""
 
 def t_point(s):  # numbered carousel slide
     return f"""<div class="top">{brand()}<span style="font-size:26px;color:#5c6b66">{s['page']}</span></div>
@@ -110,6 +112,7 @@ def t_list(s):
 <div style="position:absolute;left:72px;right:72px;top:200px">
  <div class="serif" style="font-size:104px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
  <ul class="ticks" style="margin-top:50px">{items}</ul>
+ <p style="font-size:26px;color:#5c6b66;margin-top:28px">{s.get('note','')}</p>
 </div>
 {foot(s)}"""
 
@@ -142,7 +145,8 @@ def t_big(s):  # big statement on cream
  <div style="font-size:34px;font-weight:700;color:{GREEN};text-transform:uppercase;letter-spacing:3px">{s.get('kicker','')}</div>
  <div class="serif" style="font-size:150px;margin-top:24px">{s['title']}</div>
  <div class="serif" style="font-size:150px;color:{GREEN};font-style:italic">{s.get('accent','')}</div>
- <p style="font-size:38px;line-height:1.45;margin-top:44px;color:#3b4a46;max-width:880px">{s['body']}</p></div>
+ <p style="font-size:38px;line-height:1.45;margin-top:44px;color:#3b4a46;max-width:880px">{s['body']}</p>
+ <p style="font-size:24px;color:#5c6b66;margin-top:30px">{s.get('source','')}</p></div>
 {foot(s)}"""
 
 def t_grid(s):
@@ -182,9 +186,9 @@ def t_notes(s):  # feed-native: phone Notes app screenshot
 <div style="position:absolute;top:0;left:0;right:0;height:120px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;color:#E0A500;font-size:38px;font-weight:600"><span>‹ Notes</span><span>⋯</span></div>
 <div style="position:absolute;left:80px;right:80px;top:170px">
  <div style="font-size:30px;color:#8a8576">{s.get('date','')}</div>
- <div style="font-size:66px;font-weight:800;line-height:1.15;margin-top:16px">{s['title']}</div>
- <div style="font-size:44px;line-height:1.35;margin-top:34px">{items}</div>
- <div style="font-size:40px;line-height:1.4;margin-top:20px;color:#5c574b">{s.get('body','')}</div></div>
+ <div style="font-size:{s.get('tsize',66)}px;font-weight:800;line-height:1.15;margin-top:16px">{s['title']}</div>
+ <div style="font-size:{s.get('isize',44)}px;line-height:1.35;margin-top:34px">{items}</div>
+ <div style="font-size:{s.get('bsize',40)}px;line-height:1.3;margin-top:{s.get('bgap',20)}px;color:#5c574b">{s.get('body','')}</div></div>
 <div class="foot"><span class="wa" style="background:#E0A500">{CHAT_ICON}{s.get('hook','')}</span>{sig(s)}</div></body>"""
 
 def t_fact(s):  # sourced fact, big number
@@ -198,7 +202,72 @@ def t_fact(s):  # sourced fact, big number
  <p style="font-size:24px;margin-top:40px;opacity:.6">{s.get('source','')}</p></div>
 <div class="foot" style="color:#fff"><span class="wa">{CHAT_ICON}{s.get('hook','')}</span>{sig(s,'<span style="opacity:.8">@websitemaderight</span>') if not s.get('sig') else sig(s)}</div></body>"""
 
-T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid, bold=t_bold, notes=t_notes, fact=t_fact)
+def t_tip(s):  # carousel inner slide: number, one point, signature on every slide
+    bg = s.get('bg', CREAM)
+    return f"""<body style="background:{bg}">
+<div class="top">{brand()}<span style="font-size:28px;color:#5c6b66;font-weight:600">{s.get('page','')}</span></div>
+<div style="position:absolute;left:80px;right:80px;top:180px;bottom:190px;display:flex;flex-direction:column;justify-content:center">
+ <div class="num" style="font-size:300px">{s.get('n','')}</div>
+ <div class="serif" style="font-size:124px;margin-top:60px">{s['title']}</div>
+ <p style="font-size:50px;line-height:1.4;margin-top:50px;color:#3b4a46">{s.get('body','')}</p>
+</div>
+{foot(s)}</body>"""
+
+def t_shutter(s):  # feed-native: half-down shop shutter, late-night customer joke
+    ribs = "".join(f'<div style="height:34px;border-bottom:4px solid #8f979b;background:linear-gradient(#c9cfd2,#aab2b6)"></div>' for _ in range(14))
+    return f"""<body style="background:#1d2430;color:#fff">
+<div style="position:absolute;top:0;left:0;right:0;height:520px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.5)">{ribs}
+ <div style="position:absolute;bottom:0;left:0;right:0;height:46px;background:#6f777b"></div>
+ <div style="position:absolute;bottom:8px;left:50%;width:120px;margin-left:-60px;height:26px;border-radius:6px;background:#3c4346"></div></div>
+<div style="position:absolute;top:520px;left:0;right:0;height:120px;background:linear-gradient(rgba(255,214,120,.55),rgba(255,214,120,0))"></div>
+<div style="position:absolute;left:80px;right:80px;top:600px">
+ <div style="font-size:40px;font-weight:700;color:#FFD66E">{s.get('kicker','')}</div>
+ <div style="font-size:86px;font-weight:800;line-height:1.15;margin-top:26px">{s['title']}</div>
+ <div style="font-size:58px;font-weight:700;line-height:1.3;margin-top:60px;color:#9FEBD0">{s.get('punch','')}</div></div>
+<div class="foot" style="color:#fff"><span style="background:#fff;color:#1d2430;font-weight:700;padding:16px 26px;border-radius:16px;font-size:26px">{s.get('hook','')}</span>{sig(s)}</div></body>"""
+
+def t_receipt(s):  # feed-native: shop bill with a stamp punchline
+    rows = "".join(f'<div style="display:flex;justify-content:space-between;padding:12px 0"><span>{a}</span><span style="{"font-family:DM Sans,Noto Sans Devanagari;font-weight:600" if not b.startswith("₹") else ""}">{b}</span></div>' for a, b in s['rows'])
+    return f"""<body style="background:{s.get('bg','#FFB4A2')}">
+<div style="position:absolute;left:80px;right:80px;top:90px;font-size:56px;font-weight:800;line-height:1.2">{s.get('kicker','')}</div>
+<div style="position:absolute;left:140px;right:140px;top:270px;background:#fffdf7;padding:56px 60px 80px;font-family:'Courier New','Noto Sans Devanagari',monospace;font-size:34px;color:#222;transform:rotate(-2deg);box-shadow:0 30px 60px rgba(0,0,0,.18)">
+ <div style="text-align:center;font-weight:700;font-size:40px">{s['shop']}</div>
+ <div style="text-align:center;font-size:26px;margin-top:6px;color:#555">{s.get('sub','')}</div>
+ <div style="border-top:3px dashed #999;margin:26px 0 10px"></div>{rows}
+ <div style="border-top:3px dashed #999;margin:10px 0"></div>
+ <div style="display:flex;justify-content:space-between;font-weight:700;font-size:40px;padding:10px 0"><span>TOTAL</span><span>{s['total']}</span></div>
+ <div style="margin:40px auto 0;width:fit-content;border:6px solid #C0392B;color:#C0392B;font-family:'DM Sans','Noto Sans Devanagari';font-weight:800;font-size:58px;padding:10px 34px;border-radius:14px;transform:rotate(-7deg)">{s['stamp']}</div>
+</div>
+<div class="foot"><span style="background:{INK};color:#fff;font-weight:700;padding:16px 26px;border-radius:16px;font-size:26px">{s.get('hook','')}</span>{sig(s)}</div></body>"""
+
+def t_roll(s):  # feed-native: phone camera roll of near-identical shots
+    import random
+    random.seed(7)
+    tiles = ""
+    for i in range(s.get('count', 28)):
+        dx, dy = random.randint(-10, 10), random.randint(-10, 10)
+        sc = random.choice([1.1, 1.2, 1.3, 1.4]); br = random.choice([.8, .88, .95, 1.0]); rot = random.choice([-4, -2, 0, 2, 4])
+        sel = 'outline:8px solid #0A84FF;outline-offset:-8px;' if i == 0 else ''
+        tiles += f'<div style="width:100%;height:212px;overflow:hidden;position:relative;{sel}"><img src="{s["img"]}" style="position:absolute;width:100%;height:100%;object-fit:cover;transform:translate({dx}px,{dy}px) scale({sc}) rotate({rot}deg);filter:brightness({br})">{"<div style=&quot;position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#0A84FF;color:#fff;font-size:26px;display:flex;align-items:center;justify-content:center;font-weight:700&quot;>✓</div>" if i==0 else ""}</div>'
+    return f"""<body style="background:#fff">
+<div style="position:absolute;top:0;left:0;right:0;height:300px;padding:70px 80px 0">
+ <div style="font-size:30px;color:#8e8e93;font-weight:600">{s.get('kicker','')}</div>
+ <div style="font-size:74px;font-weight:800;line-height:1.1;margin-top:14px">{s['title']}</div></div>
+<div style="position:absolute;top:300px;left:0;right:0;height:660px;overflow:hidden;display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:212px;gap:4px">{tiles}</div>
+<div style="position:absolute;top:960px;left:0;right:0;height:120px;background:linear-gradient(rgba(255,255,255,0),#fff);margin-top:-120px"></div>
+<div style="position:absolute;left:80px;right:80px;top:990px;font-size:72px;font-weight:800;line-height:1.15;color:#0A84FF">{s['punch']}</div>
+<div class="foot"><span style="background:{INK};color:#fff;font-weight:700;padding:16px 26px;border-radius:16px;font-size:26px">{s.get('hook','')}</span>{sig(s)}</div></body>"""
+
+def t_poll(s):  # feed-native: four options, comment a letter
+    bg = s.get('bg', '#C9B8FF')
+    opts = "".join(f'<div style="display:flex;gap:30px;align-items:center;background:#fff;border-radius:28px;padding:30px 36px;margin-bottom:24px;box-shadow:0 6px 0 rgba(16,35,31,.15)"><span style="flex:none;width:84px;height:84px;border-radius:50%;background:{INK};color:#fff;font-size:44px;font-weight:800;display:flex;align-items:center;justify-content:center">{"ABCD"[i]}</span><span style="font-size:42px;font-weight:600;line-height:1.25">{o}</span></div>' for i, o in enumerate(s['opts']))
+    return f"""<body style="background:{bg}">
+<div style="position:absolute;left:80px;right:80px;top:110px">
+ <div style="font-size:40px;font-weight:700;opacity:.75">{s.get('kicker','')}</div>
+ <div style="font-size:100px;font-weight:800;line-height:1.1;margin:16px 0 50px">{s['title']}</div>{opts}</div>
+<div class="foot"><span style="background:{INK};color:#fff;font-weight:700;padding:16px 26px;border-radius:16px;font-size:26px">{s.get('hook','')}</span>{sig(s)}</div></body>"""
+
+T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid, bold=t_bold, notes=t_notes, fact=t_fact, tip=t_tip, shutter=t_shutter, receipt=t_receipt, roll=t_roll, poll=t_poll)
 
 def render(slide, path_jpg):
     inner = T[slide['t']](slide)

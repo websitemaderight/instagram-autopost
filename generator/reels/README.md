@@ -20,4 +20,4 @@ Sounds (message pops, whooshes, chime) are synthesised with numpy, so there are 
 
 Each `reels.json` entry has `id`, `mode` (`chat` or lock-screen notifications), `caption`, `hook_end`, `msgs`, `problem`, `solution`, `sites`, `hook`, `hook_sub`, `cover` (optional `contact`, `date`). Needs `gfl.css`, logos and site screenshots beside it (see `example-price-please/`).
 
-The beats after the hook (problem, site solution, price end card) are built in, which suits the selling short Reel. Funny (non-selling) short Reels end on the punchline and an end card with logo, signature and comment hook only, no price: add a mode for that when first needed.
+The beats after the hook (problem, site solution, price end card) are built in for the selling short Reel. Set `"kind": "funny"` for a funny (non-selling) Reel: it skips the problem and site screens, holds the punchline for `pause` seconds and ends on logo, "We build websites for small businesses" and the comment hook, with no price. In chat mode a message `[t, "draft", text, seconds]` types and deletes text in the message bar instead of sending a bubble. The signature line sits under the top caption on every frame.
