@@ -104,8 +104,8 @@ def t_end(s):  # carousel last slide CTA
  <div class="serif" style="font-size:118px">{s['title']}</div>
  <div class="serif" style="font-size:118px;color:{GREEN};font-style:italic">{s.get('accent','')}</div>
  <p style="font-size:36px;line-height:1.45;margin:48px auto 0;max-width:820px;color:#3b4a46">{s['body']}</p>
- <div style="margin-top:64px">{cta(s.get('cta','Message us on WhatsApp'))}</div>
- <p style="font-size:30px;margin-top:36px;font-weight:700">+91 94672 80004 · websitemaderight.com</p>
+ <div style="margin-top:64px">{f'<span class="wa" style="font-size:36px;padding:24px 38px">{CHAT_ICON}{s["hook"]}</span>' if s.get('hook') else cta(s.get('cta','Message us on WhatsApp'))}</div>
+ <p style="font-size:30px;margin-top:36px;font-weight:700">{s.get('sub','+91 94672 80004 · websitemaderight.com')}</p>
 </div></body>"""
 
 def t_list(s):

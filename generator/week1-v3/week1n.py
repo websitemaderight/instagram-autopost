@@ -219,9 +219,11 @@ dict(audience="Jewellers and anyone who shoots their own products", message="47 
   concerns="Photo is the free Unsplash image our Aurelle template already uses.")),
 
 # ---------------- Sat 26 ----------------
-P("w1-11", 26, 19, "Website demo (selling)", "CLOTHING",
+P("w1-11", 26, 19, "Website demo (selling)", "PREVIEW",
 [dict(t="showcase", tag="Template site", title="XS to XXL.", accent="Or made to measure.",
-  body="Customers pick a ready size or Made to measure, right on the product page.", site="The Drape Room", shot="drape-measure", hook="Comment CLOTHING", sig=S)],
+  body="Customers pick a ready size or Made to measure, right on the product page.", site="The Drape Room", shot="drape-measure", swipe="Swipe →", sig=S),
+ dict(t="end", title="Small details.", accent="Thought through.", body="Sizing like this is built into our boutique websites. Want yours full of useful features? See a free preview first.",
+  hook="Comment PREVIEW", sub="WebsiteMadeRight · We build websites for small businesses")],
 """“Size chart भेजो… मेरा size M और L के बीच में है।”
 
 On our boutique template website, The Drape Room, every product page has ready sizes and a Made to measure option, with the timing written right there: ready sizes leave in 2 days, made to measure takes 10 to 14 days. Customers add it to the bag and check out on their own.
@@ -236,7 +238,7 @@ See it: https://clothingstore.websitemaderight.com
 "#boutique #boutiquebusiness #madetomeasure #ethnicwear",
 dict(audience="Boutiques that stitch to measure", message="Ready sizes and made-to-measure, chosen on the product page.",
   words="XS to XXL. Or made to measure. (7)", link="Shown on our boutique template", feature="Size picker with Made to measure (+₹400), delivery times, add to bag (checked 19 Dec)",
-  dm="CLOTHING: boutique template link", why="Most boutique sites stop at sizes; tailoring is what these owners actually sell.", concerns="")),
+  dm="PREVIEW: how to get a free preview", why="Most boutique sites stop at sizes; tailoring is what these owners actually sell.", concerns="")),
 
 P("w1-12", 26, 8, "Educational (non-selling)", "PREVIEW",
 [dict(t="cover", tag="Worth knowing", title="Basic SEO,", accent="in plain words.", size=150, body="What it actually means for a small business website.", footl="Swipe →", sig=S),
