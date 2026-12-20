@@ -7,6 +7,7 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 - `scripts/publish.py`: publishes due, approved posts with the Instagram API (Instagram Login) and records them in `published.json`.
 - `.github/workflows/publish.yml`: runs at 08:00 and 19:00 IST. Run it manually with "dry run" to test.
 - `scripts/insights.py` + `.github/workflows/insights.yml`: every Saturday 09:00 IST, saves the last 28 days of post stats to `insights.json` for the weekly content run.
+- `ai_label: true` on a Reel sets Instagram's AI disclosure (`is_ai_generated`) when it is created; used for AI-voiced Reels. If Meta rejects the flag the Reel still posts and the log prints a warning. Facebook has no such flag on this endpoint, so the Facebook caption says the voiceover is AI-made.
 - Formats in `queue.json`: `carousel`/`image` (images), `reel` (video + cover), `story` (one image or video, no caption; stickers must be added by hand).
 - `.github/workflows/refresh-token.yml`: manual only; needed just for an Instagram Login token (IG_API_HOST=instagram).
 - `generator/`: source that rebuilds every post and Reel, one folder per week named by its Monday. See `generator/README.md`.

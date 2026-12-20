@@ -90,7 +90,15 @@ def publish(ig_id, post):
             params["audio_name"] = post["audio_name"]
         if post.get("cover"):
             params["cover_url"] = f"{BASE}/media/{post['cover']}"
-        cid = call("POST", f"{ig_id}/media", **params)["id"]
+        if post.get("ai_label"):
+            # Meta's self-disclosure flag ("AI info" label). Can only be set here, not after publishing.
+            try:
+                cid = call("POST", f"{ig_id}/media", is_ai_generated="true", **params)["id"]
+            except RuntimeError as e:
+                print(f"WARNING: {post['id']}: AI label rejected, posting without it; add the label by hand in the app. {e}")
+                cid = call("POST", f"{ig_id}/media", **params)["id"]
+        else:
+            cid = call("POST", f"{ig_id}/media", **params)["id"]
         wait_ready_slow(cid)
         return call("POST", f"{ig_id}/media_publish", creation_id=cid)["id"]
     urls = [f"{BASE}/media/{img}" for img in post["images"]]
