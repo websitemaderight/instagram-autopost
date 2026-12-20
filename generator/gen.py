@@ -268,21 +268,34 @@ def t_poll(s):  # feed-native: four options, comment a letter
  <div style="font-size:100px;font-weight:800;line-height:1.1;margin:16px 0 50px">{s['title']}</div>{opts}</div>
 <div class="foot"><span style="background:{INK};color:#fff;font-weight:700;padding:16px 26px;border-radius:16px;font-size:26px">{s.get('hook','')}</span>{sig(s)}</div></body>"""
 
-def t_listing(s):  # shutter down, but the search listing says "Open now"
-    ribs = "".join('<div style="height:40px;border-bottom:4px solid #8f979b;background:linear-gradient(#c9cfd2,#aab2b6)"></div>' for _ in range(19))
-    return f"""<body style="background:#1d2430;color:#fff">
-<div style="position:absolute;top:0;left:0;right:0;height:780px;overflow:hidden">{ribs}
- <div style="position:absolute;bottom:0;left:0;right:0;height:50px;background:#6f777b"></div>
- <div style="position:absolute;left:640px;top:300px;width:300px;padding:26px 20px;background:#fffdf3;color:#222;font:700 44px/1.15 'DM Sans','Noto Sans Devanagari';text-align:center;transform:rotate(4deg);box-shadow:0 10px 20px rgba(0,0,0,.3)">{s.get('sign','CLOSED<br>TODAY')}</div></div>
-<div style="position:absolute;left:80px;top:150px;width:520px;background:#fff;color:#202124;border-radius:28px;padding:34px 36px;box-shadow:0 24px 50px rgba(0,0,0,.35);transform:rotate(-2deg)">
- <div style="font-size:40px;font-weight:700">{s.get('biz','Your business')}</div>
- <div style="font-size:28px;color:#5f6368;margin-top:8px">★ 4.6 · {s.get('cat','Boutique')}</div>
- <div style="font-size:32px;margin-top:20px"><b style="color:#188038">Open now</b> · Closes 9 PM</div>
- <div style="display:flex;gap:12px;margin-top:24px">{''.join(f'<span style="border:2px solid #dadce0;border-radius:40px;padding:10px 20px;font-size:24px;color:#1a73e8;font-weight:600">{x}</span>' for x in ['Directions','Call','Share'])}</div></div>
-<div style="position:absolute;left:80px;right:80px;top:830px">
- <div class="serif" style="font-size:108px;line-height:1">{s['title']}</div>
- <div class="serif" style="font-size:108px;line-height:1;font-style:italic;color:#9FEBD0;margin-top:6px">{s.get('accent','')}</div></div>
-<div class="foot" style="color:#fff"><span class="swipe" style="font-size:30px;color:#9FEBD0">{s.get('swipe','Swipe →')}</span>{sig(s)}</div></body>"""
+def t_listing(s):  # split: Google listing says open | shop door is closed
+    ribs = "".join('<div style="height:30px;border-bottom:3px solid #8f979b;background:linear-gradient(#cfd5d8,#aab2b6)"></div>' for _ in range(13))
+    pill = lambda t, c: f'<div style="display:inline-block;background:{c};color:#fff;font-weight:700;font-size:28px;padding:10px 22px;border-radius:40px;margin-bottom:22px">{t}</div>'
+    left = f"""<div style="position:absolute;left:70px;top:120px;width:440px">{pill('On Google', '#1a73e8')}
+ <div style="background:#fff;border-radius:34px;height:560px;box-shadow:0 20px 40px rgba(16,35,31,.14);padding:26px;color:#202124">
+  <div style="border:2px solid #dadce0;border-radius:40px;padding:14px 22px;font-size:24px;color:#5f6368">🔍 boutique near me</div>
+  <div style="font-size:36px;font-weight:700;margin-top:34px">{s.get('biz','Your business')}</div>
+  <div style="font-size:24px;color:#5f6368;margin-top:6px">★ 4.6 · {s.get('cat','Boutique')}</div>
+  <div style="font-size:52px;font-weight:800;color:#188038;margin-top:40px">Open now</div>
+  <div style="font-size:28px;color:#3c4043;margin-top:6px">Closes 9 PM</div>
+  <div style="display:flex;gap:10px;margin-top:40px">{''.join(f'<span style="border:2px solid #dadce0;border-radius:40px;padding:10px 16px;font-size:22px;color:#1a73e8;font-weight:600">{x}</span>' for x in ['Directions','Call'])}</div>
+ </div></div>"""
+    right = f"""<div style="position:absolute;left:570px;top:120px;width:440px">{pill('At your shop', '#C0392B')}
+ <div style="background:#3b2f2a;border-radius:34px;height:560px;overflow:hidden;position:relative;box-shadow:0 20px 40px rgba(16,35,31,.14)">
+  <div style="height:96px;background:#006B54;color:#fff;font-size:34px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:1px">{s.get('board','YOUR BUSINESS')}</div>
+  <div style="position:absolute;left:24px;right:24px;top:116px;bottom:0;overflow:hidden">{ribs}</div>
+  <div style="position:absolute;left:50%;top:200px;width:2px;height:60px;background:#222;transform:translateX(-90px) rotate(-20deg);transform-origin:top"></div>
+  <div style="position:absolute;left:50%;top:200px;width:2px;height:60px;background:#222;transform:translateX(90px) rotate(20deg);transform-origin:top"></div>
+  <div style="position:absolute;left:50%;top:250px;transform:translateX(-50%) rotate(-3deg);background:#fffdf3;color:#C0392B;border:5px solid #C0392B;border-radius:14px;padding:16px 24px;text-align:center;width:300px;box-shadow:0 10px 20px rgba(0,0,0,.35)">
+   <div style="font-size:40px;font-weight:800;line-height:1.1">Sorry,<br>we're closed</div><div style="font-size:30px;font-weight:700;margin-top:8px;color:#222">आज बंद है</div></div>
+  <div style="position:absolute;left:50%;bottom:26px;transform:translateX(-50%);width:54px;height:60px;border-radius:10px;background:#c9a227;box-shadow:inset 0 -6px 0 rgba(0,0,0,.2)"></div>
+ </div></div>"""
+    return f"""<body style="background:{CREAM}">{left}{right}
+<div style="position:absolute;left:0;right:0;top:830px;text-align:center;font-size:30px;font-weight:700;color:#5c6b66">{s.get('when','Same day. Same time.')}</div>
+<div style="position:absolute;left:80px;right:80px;top:900px">
+ <div class="serif" style="font-size:104px;line-height:1">{s['title']}</div>
+ <div class="serif" style="font-size:104px;line-height:1;font-style:italic;color:{GREEN};margin-top:6px">{s.get('accent','')}</div></div>
+{foot(s)}</body>"""
 
 def t_howto(s):  # numbered steps, big and saveable
     rows = "".join(f'<div style="display:flex;gap:34px;align-items:flex-start;padding:24px 0;border-bottom:2px solid #dfe7e1"><div style="flex:none;width:84px;height:84px;border-radius:50%;background:{GREEN};color:#fff;font-size:44px;font-weight:700;display:flex;align-items:center;justify-content:center">{i+1}</div><div style="font-size:42px;line-height:1.3;padding-top:14px">{t}</div></div>' for i, t in enumerate(s['steps']))

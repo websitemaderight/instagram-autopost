@@ -16,7 +16,7 @@ S = 1
 posts = [
 # ---------------- Mon 21 ----------------
 P("w1-01", 21, 8, "Educational (non-selling)", "PREVIEW",
-[dict(t="listing", biz="Your business", cat="Boutique", sign="आज बंद", title="Google says open.", accent="Your shutter says closed.", swipe="Swipe for the 2-minute fix →", sig=S),
+[dict(t="listing", biz="Your business", cat="Boutique", when="Same day. Same time. 11 AM.", title="Google says open.", accent="Your shutter says closed.", swipe="Swipe for the 2-minute fix →", sig=S),
  dict(t="howto", tag="Save this", title="The 2-minute", accent="fix.",
   steps=["Search <b>my business</b> on Google", "Tap <b>Edit profile</b>, then <b>Business information</b>, then <b>Hours</b>", "Next to <b>Special hours</b>, tap Edit and add the date", "Keep <b>Closed</b> ticked, or set that day's hours. Save."],
   note="For 1 January, a family wedding, a festival or a day off.",
