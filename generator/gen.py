@@ -354,13 +354,13 @@ def t_wa(s):  # feed-native: WhatsApp-style chat answered with one website link
 T['wa']=t_wa
 
 def t_team(s):  # feed-native: "meet the team" where every role is the owner
-    cards="".join(f'<div style="background:#fff;border-radius:28px;padding:26px 10px 24px;text-align:center;box-shadow:0 8px 0 rgba(16,35,31,.12)"><div style="width:120px;height:120px;border-radius:50%;background:#FFE9A8;margin:0 auto;font-size:76px;line-height:120px">{s.get("face","🙋")}</div><div style="font-size:30px;font-weight:800;margin-top:16px">{r}</div><div style="font-size:27px;color:#5c6b66;margin-top:4px">{s.get("name","You")}</div></div>' for r in s['roles'])
+    cards="".join(f'<div style="background:#fff;border-radius:28px;padding:26px 10px 24px;text-align:center;box-shadow:0 8px 0 rgba(16,35,31,.12)"><div style="width:120px;height:120px;border-radius:50%;background:#FFE9A8;margin:0 auto;font-size:76px;line-height:120px">{f}</div><div style="font-size:30px;font-weight:800;margin-top:16px">{r}</div><div style="font-size:27px;color:#5c6b66;margin-top:4px">{s.get("name","You")}</div></div>' for f,r in s['roles'])
     return f"""<body style="background:{s.get('bg','#FFD84D')}">
 <div style="position:absolute;left:72px;right:72px;top:90px">
  <div style="font-size:36px;font-weight:700;opacity:.75">{s.get('kicker','')}</div>
  <div style="font-size:112px;font-weight:800;letter-spacing:-2px;line-height:1.05;margin-top:8px">{s['title']}</div>
  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px">{cards}</div>
- <div style="font-size:60px;font-weight:800;line-height:1.2;margin-top:50px">{s['punch']}</div></div>
+ <div style="font-size:{s.get('psize',60)}px;font-weight:800;line-height:1.2;margin-top:50px">{s['punch']}</div></div>
 <div class="foot"><span style="background:{INK};color:#fff;font-weight:700;padding:18px 28px;border-radius:16px">{s.get('hook','')}</span>{sig(s)}</div></body>"""
 T['team']=t_team
 
