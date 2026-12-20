@@ -306,5 +306,5 @@ dict(audience="Owners ready to choose", message="Choose your plan by what your c
 ]
 
 if __name__ == "__main__":
-    json.dump(posts, open("week1n.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(posts, open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "posts.json"), "w"), indent=1, ensure_ascii=False)
     print(len(posts), "posts")

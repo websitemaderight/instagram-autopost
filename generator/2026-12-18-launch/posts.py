@@ -109,5 +109,5 @@ All three plans and what each includes 👉 https://websitemaderight.com
 📲 WhatsApp +91 94672 80004 for your free preview""",
 "#websiteforbusiness #affordablewebsite #smallbusinessindia #digitalindia"),
 ]
-json.dump(posts, open("/home/user/ig/week0.json","w"), indent=1, ensure_ascii=False)
+json.dump(posts, open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "posts.json"), "w"), indent=1, ensure_ascii=False)
 print(len(posts))

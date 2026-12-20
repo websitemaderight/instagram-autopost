@@ -11,7 +11,7 @@ Sounds (message pops, whooshes, chime) are synthesised with numpy, so there are 
 
 ## Config-driven engine (week 1 onward)
 
-`generator/reels/week1/` builds several Reels from one config instead of hand-written HTML:
+`generator/<week>/reels/` (first used in `generator/2026-12-21/reels/`) builds several Reels from one config instead of hand-written HTML:
 
     python3 reelgen.py reels.json   # writes <id>.html per Reel + meta.json (durations)
     node render.js                  # frames into fr_<id>/ and <id>-cover.jpg
