@@ -143,14 +143,14 @@ dict(audience="Owners pricing a website", message="₹7,999 gets a full Business
 
 # ---------------- Thu 24 ----------------
 P("w1-07", 24, 8, "Relatable (non-selling)", "",
-[dict(t="team", kicker="To every small business owner", title="One owner.<br>So many hats.", name="You",
+[dict(t="team", kicker="To every small business owner", title="One owner.<br>So many jobs.", name="You",
   roles=[("👑", "Founder"), ("📸", "Photographer"), ("🎧", "Customer support"), ("🧮", "Accounts"), ("📦", "Packing"), ("🛵", "Delivery")],
   punch="We see you. Salute. 🫡", psize=68, hook="Tag an owner who does it all", sig=S)],
 """Founder, photographer, support, accounts, packing, delivery. All before dinner. Salute to every small business owner. 🫡""",
 """Founder, photographer, support, accounts, packing, delivery. All before dinner. Salute to every small business owner. 🫡""",
 "#businessowner #smallbusinesslife #smallbusinessowner",
 dict(audience="Every owner who does everything themselves", message="A salute to small business owners for wearing so many hats.",
-  words="One owner. So many hats. (5)", link="Signature", feature="None", dm="None (no keyword; asks for a tag)",
+  words="One owner. So many jobs. (5)", link="Signature", feature="None", dm="None (no keyword; asks for a tag)",
   why="Recognition posts get shared and tagged; every role card is the same person. Idea from Anu.",
   experiment="Tag ask instead of a keyword", concerns="")),
 
