@@ -86,7 +86,7 @@ P("w1-04", 25, 19, "Website demo (selling)", "BOUTIQUE",
         ("in", "और designs दिखाओ 🙂", "9:10 PM")],
   title="Photo. Price.", accent="Repeat.", swipe="There's an easier way →", sig=S),
  dict(t="bio", tag="The easier way", title="One link", accent="in your bio.", name="Your Boutique", bio="Occasion wear · New designs every week",
-  link="yourboutique.com/new-arrivals", ct=350, swipe="Tap →", sig=S),
+  link="yourboutique.com", ct=350, swipe="Tap →", sig=S),
  dict(t="showcase", tag="Template site", title="New arrivals.", accent="All in one place.",
   body="Every new piece with its photo, price and sizes.", site="The Drape Room", shot="drape-new", hook="Comment BOUTIQUE", sig=S)],
 """“New arrivals की photos भेजो” used to mean 30 photos, one by one. Now it's one link. 🔗

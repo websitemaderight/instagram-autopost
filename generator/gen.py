@@ -363,10 +363,12 @@ def t_bio(s):  # generic social profile with the website link in the bio, tapped
 <div style="position:absolute;left:110px;right:110px;top:{s.get('ct',440)}px;background:#fff;border-radius:40px;box-shadow:0 30px 60px rgba(16,35,31,.16);padding:40px 44px 0;overflow:hidden;height:660px">
  <div style="display:flex;align-items:center;gap:36px"><div style="width:150px;height:150px;border-radius:50%;background:linear-gradient(135deg,#f6c66a,#d9567b);padding:6px;flex:none"><img src="img/na1.jpg" style="width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:top;border:5px solid #fff"></div>
   <div style="display:flex;gap:44px;font-size:26px;text-align:center;color:#444"><div><b style="font-size:36px;color:#111;display:block">248</b>posts</div><div><b style="font-size:36px;color:#111;display:block">5.2K</b>followers</div><div><b style="font-size:36px;color:#111;display:block">310</b>following</div></div></div>
- <div style="font-size:32px;font-weight:700;margin-top:22px">{s['name']}</div>
- <div style="font-size:28px;color:#333;line-height:1.35;margin-top:4px">{s['bio']}</div>
- <div style="display:inline-flex;align-items:center;gap:12px;margin-top:14px;font-size:32px;font-weight:700;color:#00376b;background:#FFF1BF;border:5px solid #FFB800;border-radius:16px;padding:8px 18px">🔗 {s['link']}<span style="font-size:44px;margin-left:8px">👆</span></div>
- <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:28px -44px 0">{tiles}</div></div>
+ <div style="font-size:31px;font-weight:700;margin-top:20px">{s['name']}</div>
+ <div style="font-size:26px;color:#737373">{s.get('cat','Clothing (Brand)')}</div>
+ <div style="font-size:28px;color:#111;line-height:1.35">{s['bio']}</div>
+ <div style="display:flex;align-items:center;gap:10px;margin-top:4px;font-size:29px;font-weight:600;color:#00376b"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00376b" stroke-width="2.4" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>{s['link']}<span style="font-size:48px;margin-left:14px">👈</span></div>
+ <div style="display:flex;gap:12px;margin-top:18px;font-size:27px;font-weight:700;text-align:center"><div style="flex:1;background:#0095F6;color:#fff;border-radius:14px;padding:14px 0">Follow</div><div style="flex:1;background:#EFEFEF;border-radius:14px;padding:14px 0">Message</div><div style="flex:1;background:#EFEFEF;border-radius:14px;padding:14px 0">Contact</div></div>
+ <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:22px -44px 0">{tiles}</div></div>
 {foot(s)}"""
 T['bio']=t_bio
 T['wa']=t_wa
