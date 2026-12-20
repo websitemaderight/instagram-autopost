@@ -1,0 +1,22 @@
+[{"id":"w1-v1","dur":28.0,"t_end":18.8,"t_hook":22.9,
+ "end":["ऐसी website चाहिए?","WebsiteMadeRight से बनवाइए।<br>Free preview before you pay."],"hook":"Comment FOOD 👇","hook_sub":"हम link भेज देंगे।","cover":["🌙","Shop बंद।<br>Order चालू।"],
+ "shots":[
+  {"clock":"11:00","date":"Friday, 25 December","note":"सुबह 10 बजे मेहमान आ रहे हैं 😳","t0":0,"t1":3.0,"cap":"रात के 11 बजे"},
+  {"img":"f1","t0":3.0,"t1":5.6,"cap":"रात के 11 बजे"},
+  {"img":"f2","t0":5.6,"t1":6.7,"cap":"लड्डू add किए"},
+  {"img":"f3","t0":6.7,"t1":7.7,"cap":"लड्डू add किए","ring":[136,894,350,54],"rd":0.2},
+  {"img":"f4","t0":7.7,"t1":8.7,"cap":"लड्डू add किए"},
+  {"img":"f1","t0":8.7,"t1":12.5,"cap":"Shop बंद, order चालू","ring":[4,98,492,66]},
+  {"img":"f5","t0":12.5,"t1":16.3,"cap":"सुबह का slot चुनिए","ring":[30,400,440,118],"rd":0.9},
+  {"img":"f6","t0":16.3,"t1":18.8,"cap":"Time पर घर"}]},
+ {"id":"w1-v2","dur":33.0,"t_end":23.7,"t_hook":27.7,
+ "end":["ऐसी website चाहिए?","अपनी eyewear shop के लिए<br>WebsiteMadeRight से बनवाइए।"],"hook":"Comment FRAMES 👇","hook_sub":"हम link भेज देंगे।","cover":["👓","Frame पहन के<br>देखो। Phone पर।"],
+ "shots":[
+  {"img":"g1","t0":0,"t1":4.5,"cap":"कैसे लगेंगे?"},
+  {"img":"gA","t0":4.5,"t1":8.2,"cap":"Try frames virtually","ring":[14,388,472,50],"rd":1.6},
+  {"img":"gB","t0":8.2,"t1":10.7,"cap":"Camera या selfie","ring":[14,630,226,56]},
+  {"img":"gA","t0":10.7,"t1":12.9,"cap":"Frame चेहरे पर","zoom":[200,290,1.7]},
+  {"img":"gC","t0":12.9,"t1":14.4,"cap":"अगला frame"},
+  {"img":"gE","t0":14.4,"t1":15.9,"cap":"अगला frame"},
+  {"img":"gE","t0":15.9,"t1":19.6,"cap":"Phone पर ही","ring":[14,806,472,50],"rd":0.6},
+  {"img":"gC","t0":19.6,"t1":23.7,"cap":"फ़ैसला आसान"}]}]
