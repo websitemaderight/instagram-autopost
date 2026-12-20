@@ -62,11 +62,12 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:'Noto Sans','Noto S
 <div class="sc" id="s2"><div class="a" id="s2a">{c['problem'][0]}</div><div class="b2" id="s2b">{c['problem'][1]}</div></div>
 <div class="sc" id="s3"><div class="a">{c['solution'][0]}</div><div class="b2">{c['solution'][1]}</div>
 <div id="ph" style="{'width:%dpx;height:%dpx' % tuple(c['ph']) if c.get('ph') else ''}"><div class="scr">{''.join(f'<img src="{s[0]}.jpg">' for s in c['sites'])}</div><div id="chip"></div></div></div>
+<div id="ov" style="position:absolute;left:0;right:0;top:730px;text-align:center;opacity:0"><span style="display:inline-block;background:#10231F;color:#fff;font-size:76px;font-weight:700;padding:30px 60px;border-radius:40px;box-shadow:0 20px 50px rgba(0,0,0,.3)"></span></div>
 <div id="end"><img src="logo.svg">{(c.get('end_html') or '<div class="p">We build websites<br>for small businesses.</div>') if c.get('kind')=='funny' else '<div class="p">Websites starting<br>from ₹7,999</div><div class="s">Free preview before you pay.</div>'}
 <div class="k">{c['hook']}</div><div class="tag">{c['hook_sub']}</div></div>
 <div id="cover"><div class="e">{c['cover'][0]}</div><div class="h">{c['cover'][1]}</div><div class="w">WebsiteMadeRight</div></div>
 <script>
-const STEP={STEP}, SCR={SCR}, MODE="{c['mode']}", S={msgs}, SITES={sites}, T2={t2}, T3={t3}, T4={t4};
+const TL={c.get("typ_lead",0.7)}, OV={json.dumps(c.get("overlay") or [999,0,""], ensure_ascii=False)}, STEP={STEP}, SCR={SCR}, MODE="{c['mode']}", S={msgs}, SITES={sites}, T2={t2}, T3={t3}, T4={t4};
 const box=document.getElementById('msgs');
 const typing=document.createElement('div');typing.id='typing';typing.innerHTML='<div class="b"><span class="d"></span><span class="d"></span><span class="d"></span></div>';
 const DR=S.filter(m=>m[1]=='draft');const S2=S.filter(m=>m[1]!='draft');
@@ -81,7 +82,7 @@ window.setT=function(t){{
  let ty=false;
  S2.forEach(([st,s],i)=>{{const e=els[i];const p=ease((t-st)/0.25);e.style.display=t>=st?'flex':'none';e.style.opacity=p;
   e.style.transform=MODE=='chat'?`translateY(${{24*(1-p)}}px) scale(${{0.96+0.04*p}})`:`translateY(${{-40*(1-p)}}px)`;
-  if(MODE=='chat'&&s=='in'&&t>=st-0.7&&t<st&&(i==0||S2[i-1][1]=='out'||st-S2[i-1][0]>0.8))ty=true;}});
+  if(MODE=='chat'&&s=='in'&&t>=st-TL&&t<st&&(i==0||S2[i-1][1]=='out'||st-S2[i-1][0]>0.8))ty=true;}});
  if(MODE=='chat'){{const bar=document.querySelector('#bar .in2');let txt='';DR.forEach(([st,s,x,d])=>{{if(t>=st&&t<st+d){{const p=(t-st)/d;const n=Math.floor(x.length*Math.min(1,p/0.55));const k=p<0.75?n:Math.floor(x.length*Math.max(0,1-(p-0.75)/0.2));txt=x.slice(0,k)+(Math.floor(t*3)%2?'|':'');}}}});bar.textContent=txt||'Message';bar.style.color=txt?'#111b21':'#8696a0';}}
  if(MODE=='chat'){{typing.style.display=ty?'flex':'none';box.appendChild(typing);
   typing.querySelectorAll('.d').forEach((d,j)=>d.style.transform=`translateY(${{-8*Math.max(0,Math.sin(t*6-j*0.9))}}px)`);
@@ -93,6 +94,7 @@ window.setT=function(t){{
  const imgs=document.querySelectorAll('#ph img');const k=Math.max(0,Math.min(SITES.length-1,Math.floor((t-T3-0.6)/STEP)));
  imgs.forEach((im,i)=>{{im.style.opacity=i==k?1:0;const lt=t-T3-0.6-i*STEP;im.style.transform=`translateY(${{-Math.max(0,Math.min(STEP,lt))*SCR}}px)`}});
  if(SITES.length)document.getElementById('chip').textContent=SITES[k][1];
+ const ov=document.getElementById('ov');ov.firstChild.textContent=OV[2];const op=ease((t-OV[0])/0.25)*(1-ease((t-OV[0]-OV[1])/0.25));ov.style.opacity=op;ov.style.transform=`scale(${{0.8+0.2*op}})`;
  document.getElementById('end').style.opacity=ease((t-T4)/0.4);
 }};
 setT(0);
