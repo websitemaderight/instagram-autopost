@@ -272,13 +272,20 @@ def t_listing(s):  # split: Google listing says open | shop door is closed
     ribs = "".join('<div style="height:30px;border-bottom:3px solid #8f979b;background:linear-gradient(#cfd5d8,#aab2b6)"></div>' for _ in range(13))
     pill = lambda t, c: f'<div style="display:inline-block;background:{c};color:#fff;font-weight:700;font-size:28px;padding:10px 22px;border-radius:40px;margin-bottom:22px">{t}</div>'
     left = f"""<div style="position:absolute;left:70px;top:120px;width:440px">{pill('On Google', '#1a73e8')}
- <div style="background:#fff;border-radius:34px;height:560px;box-shadow:0 20px 40px rgba(16,35,31,.14);padding:26px;color:#202124">
-  <div style="border:2px solid #dadce0;border-radius:40px;padding:14px 22px;font-size:24px;color:#5f6368">🔍 boutique near me</div>
-  <div style="font-size:36px;font-weight:700;margin-top:34px">{s.get('biz','Your business')}</div>
-  <div style="font-size:24px;color:#5f6368;margin-top:6px">★ 4.6 · {s.get('cat','Boutique')}</div>
-  <div style="font-size:52px;font-weight:800;color:#188038;margin-top:40px">Open now</div>
-  <div style="font-size:28px;color:#3c4043;margin-top:6px">Closes 9 PM</div>
-  <div style="display:flex;gap:10px;margin-top:40px">{''.join(f'<span style="border:2px solid #dadce0;border-radius:40px;padding:10px 16px;font-size:22px;color:#1a73e8;font-weight:600">{x}</span>' for x in ['Directions','Call'])}</div>
+ <div style="background:#fff;border-radius:34px;height:560px;box-shadow:0 20px 40px rgba(16,35,31,.14);padding:22px 24px;color:#202124;font-family:Arial,'Noto Sans Devanagari',sans-serif;overflow:hidden">
+  <div style="border-radius:40px;padding:14px 22px;font-size:24px;color:#202124;box-shadow:0 1px 6px rgba(32,33,36,.28)">🔍&nbsp; boutique near me</div>
+  <div style="font-size:30px;margin-top:22px">Places</div>
+  <div style="height:120px;border-radius:18px;margin-top:14px;background:#d8f0e0;position:relative;overflow:hidden">
+   <div style="position:absolute;left:-20px;right:-20px;top:54px;height:10px;background:#fff;transform:rotate(-8deg)"></div>
+   <div style="position:absolute;left:160px;top:-20px;width:10px;height:180px;background:#fff;transform:rotate(14deg)"></div>
+   <div style="position:absolute;left:206px;top:28px;width:40px;height:40px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ea4335;border:4px solid #fff"></div></div>
+  <div style="display:flex;gap:16px;margin-top:22px">
+   <div style="flex:1;min-width:0">
+    <div style="font-size:29px;font-weight:700">{s.get('biz','Your Business')}</div>
+    <div style="font-size:22px;color:#4d5156;margin-top:8px">4.8 <span style="color:#fbbc04">★</span> (126) · {s.get('cat','Boutique')}</div>
+    <div style="font-size:24px;margin-top:8px"><span style="color:#188038;font-weight:700">Open</span> <span style="color:#4d5156">· Closes 9 pm</span></div></div>
+   <img src="img/thumb.jpg" style="width:120px;height:120px;border-radius:16px;object-fit:cover;flex:none"></div>
+  <div style="display:flex;gap:10px;margin-top:22px">{''.join(f'<span style="border:2px solid #dadce0;border-radius:40px;padding:8px 16px;font-size:21px;color:#0b57d0;font-weight:600">{x}</span>' for x in ['Directions','Call','Website'])}</div>
  </div></div>"""
     right = f"""<div style="position:absolute;left:570px;top:120px;width:440px">{pill('At your shop', '#C0392B')}
  <div style="background:#3b2f2a;border-radius:34px;height:560px;overflow:hidden;position:relative;box-shadow:0 20px 40px rgba(16,35,31,.14)">
