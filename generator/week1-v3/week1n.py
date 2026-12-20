@@ -77,25 +77,26 @@ dict(audience="Salon and parlour owners", message="Customers see your next free 
   words="Next free slot? (3) / Pick a stylist. Booked. (4)", link="Shown on our salon template site", feature="Next free slot on homepage; date, time and stylist booking; pay at salon (checked 19 Dec)",
   dm="SALON: salon template link", why="Shows a real interaction in two swipes; solves the 'are you free?' messages.", concerns="")),
 
-P("w1-04", 22, 19, "Funny (non-selling)", "BOUTIQUE",
-[dict(t="notes", date="Tuesday 22 December", title="Kept aside 🙏", tsize=96, isize=56, bsize=74, bgap=110,
-  items=["Red lehenga: “Sunday पक्का”", "Blue suit: “husband से पूछ के”", "Sharara set: “salary आने दो”", "Pink anarkali: “मम्मी को दिखाना है”"],
-  body="<b style='color:#10231F'>Still for sale:<br>the mannequin.</b>", hook="Comment BOUTIQUE", sig=S)],
-"""Every boutique has this list. Some keep it on paper behind the counter. 😅
+P("w1-04", 25, 19, "Website demo (selling)", "BOUTIQUE",
+[dict(t="wa", contact="Customer", shot="drape-new",
+  msgs=[("in", "Hi! New arrivals की photos भेज दो please 🙏", "9:02 PM"),
+        ("out", "सब यहाँ है 🙂 New arrivals भी, पूरा collection भी।", "9:02 PM", 1),
+        ("in", "Wow, इतना सब! Maroon वाला order कर दिया 😍", "9:11 PM")],
+  ltitle="New arrivals", ldesc="The latest pieces, with prices and sizes", ldom="clothingstore.websitemaderight.com", lurl="clothingstore.websitemaderight.com/new-arrivals",
+  title="One link.", accent="Not 30 photos.", swipe="See the page →", sig=S),
+ dict(t="showcase", tag="Template site", title="New arrivals.", accent="One link away.",
+  body="Your newest pieces get their own page, right beside the full collection.", site="The Drape Room", shot="drape-new", hook="Comment BOUTIQUE", sig=S)],
+"""“New arrivals की photos भेजो” used to mean 30 photos, one by one. Now it's one link. 🔗
 
-The mannequin is the only one who has never asked for anything to be kept aside.
+Comment BOUTIQUE and we'll DM you our boutique template.""",
+"""“New arrivals की photos भेजो” used to mean 30 photos, one by one. Now it's one link. 🔗
 
-Running a boutique? Comment BOUTIQUE and we'll DM you our boutique template website, where customers browse the collection and add to bag on their own.""",
-"""Every boutique has this list. Some keep it on paper behind the counter. 😅
-
-The mannequin is the only one who has never asked for anything to be kept aside.
-
-Running a boutique? Here's our boutique template website, where customers browse the collection and add to bag on their own: https://clothingstore.websitemaderight.com""",
-"#boutique #boutiqueowner #boutiquelife #ethnicwear",
-dict(audience="Boutique owners", message="Everything in the shop is 'kept aside', except the mannequin.",
-  words="Kept aside (2), punchline 6", link="Signature; caption mentions boutique template", feature="Add to bag on The Drape Room (caption only)", dm="BOUTIQUE: boutique template link",
-  why="Repeated behaviour to an unexpected final line; the reasons are gentle and recognisable, the joke is on the situation.",
-  experiment="English punchline", concerns="")),
+See the New arrivals page on our boutique template: https://clothingstore.websitemaderight.com/new-arrivals""",
+"#boutique #boutiqueowner #newarrivals #ethnicwear",
+dict(audience="Boutique owners who send photos on WhatsApp", message="Answer 'send me your new arrivals' with one website link instead of photos.",
+  words="One link. Not 30 photos. (5)", link="Slide 2 shows the New arrivals page on our boutique template", feature="The Drape Room /new-arrivals page with prices, size filter and add to bag (checked 20 Dec)", dm="BOUTIQUE: boutique template link",
+  why="Every boutique owner gets this exact message; the reply shows the easier way in one glance. Idea from Anu.",
+  experiment="WhatsApp-style chat with a link preview", concerns="The chat is illustrative; the link shown is our real template page.")),
 
 # ---------------- Wed 23 ----------------
 P("w1-05", 23, 8, "Educational (non-selling)", "",
@@ -200,7 +201,7 @@ Want a free preview of your own website? """ + WA,
 dict(audience="All owners", message="The line every owner hears: thoda ___ karo.", words="5", link="Signature", feature="None", dm="None (no keyword; engagement ask)",
   why="Zero-effort comment prompt with an answer everyone knows; good for comments on a slow holiday morning.", concerns="")),
 
-P("w1-10", 25, 19, "Funny (non-selling)", "JEWELLERY",
+P("w1-10", 22, 19, "Funny (non-selling)", "JEWELLERY",
 [dict(t="roll", kicker="Recents · 47 photos", title="Necklace photoshoot.<br>47 photos.", img="img/pendant.jpg", count=20,
   punch="Posted: the first one.", hook="Comment JEWELLERY", sig=S)],
 """Window light, velvet cloth, phone on a stack of boxes, 47 tries… and photo number 1 wins. Every time. 📸
@@ -220,7 +221,7 @@ dict(audience="Jewellers and anyone who shoots their own products", message="47 
   concerns="Photo is the free Unsplash image our Aurelle template already uses.")),
 
 # ---------------- Sat 26 ----------------
-P("w1-11", 26, 8, "Website demo (selling)", "CLOTHING",
+P("w1-11", 26, 19, "Website demo (selling)", "CLOTHING",
 [dict(t="showcase", tag="Template site", title="XS to XXL.", accent="Or made to measure.",
   body="Customers pick a ready size or Made to measure, right on the product page.", site="The Drape Room", shot="drape-measure", hook="Comment CLOTHING", sig=S)],
 """“Size chart भेजो… मेरा size M और L के बीच में है।”
@@ -239,7 +240,7 @@ dict(audience="Boutiques that stitch to measure", message="Ready sizes and made-
   words="XS to XXL. Or made to measure. (7)", link="Shown on our boutique template", feature="Size picker with Made to measure (+₹400), delivery times, add to bag (checked 19 Dec)",
   dm="CLOTHING: boutique template link", why="Most boutique sites stop at sizes; tailoring is what these owners actually sell.", concerns="")),
 
-P("w1-12", 26, 19, "Educational (non-selling)", "PREVIEW",
+P("w1-12", 26, 8, "Educational (non-selling)", "PREVIEW",
 [dict(t="cover", tag="Worth knowing", title="Basic SEO,", accent="in plain words.", size=150, body="What it actually means for a small business website.", footl="Swipe →", sig=S),
  dict(t="tip", page="1 / 5", n="1", title="A clear title on every page.", body="Like “Bridal lehengas in Jaipur”, not “Home”. It's what Google shows.", swipe="Swipe →", sig=S),
  dict(t="tip", page="2 / 5", n="2", title="Words customers search.", body="“Mithai shop in Karnal”, not “Welcome to our world of sweetness”.", swipe="Swipe →", sig=S),

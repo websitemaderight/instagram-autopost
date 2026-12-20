@@ -334,6 +334,24 @@ def t_sleep(s):  # photo: owner asleep, phone lock screen filling with orders
 
 T['sleep']=t_sleep
 
+def t_wa(s):  # feed-native: WhatsApp-style chat answered with one website link
+    rows=""
+    for m in s['msgs']:
+        side,text,tm=m[0],m[1],m[2]
+        card=f'<div style="background:#c9efc2;border-radius:14px;overflow:hidden;margin-bottom:12px;display:flex"><img src="{shot(s["shot"])}" style="width:150px;height:150px;object-fit:cover;object-position:8% 52%"><div style="padding:16px 20px"><div style="font-size:28px;font-weight:700;line-height:1.2">{s["ltitle"]}</div><div style="font-size:23px;color:#4d5d57;margin-top:6px">{s["ldesc"]}</div><div style="font-size:22px;color:#6b7b75;margin-top:6px">{s["ldom"]}</div></div></div><div style="color:#027eb5;font-size:32px;margin-bottom:6px">{s["lurl"]}</div>' if len(m)>3 else ''
+        tick='<span style="color:#53bdeb;margin-left:8px">✓✓</span>' if side=='out' else ''
+        bub=f'<div style="background:{"#D9FDD3" if side=="out" else "#fff"};border-radius:{"22px 4px 22px 22px" if side=="out" else "4px 22px 22px 22px"};padding:16px 20px 12px;font-size:36px;line-height:1.3;max-width:800px;box-shadow:0 2px 2px rgba(0,0,0,.12)">{card}{text}<div style="text-align:right;font-size:21px;color:#667781;margin-top:4px">{tm}{tick}</div></div>'
+        rows+=f'<div style="display:flex;justify-content:{"flex-end" if side=="out" else "flex-start"};margin:0 0 22px">{bub}</div>'
+    return f"""<body style="background:#ECE5DD">
+<div style="position:absolute;top:0;left:0;right:0;height:140px;background:#075E54;color:#fff;display:flex;align-items:center;padding:0 60px;gap:24px">
+ <span style="font-size:44px">←</span><div style="width:84px;height:84px;border-radius:50%;background:#cfd8dc;display:flex;align-items:center;justify-content:center;font-size:46px">🙂</div>
+ <div><div style="font-size:36px;font-weight:700">{s.get('contact','Customer')}</div><div style="font-size:24px;opacity:.85">online</div></div></div>
+<div style="position:absolute;top:180px;left:60px;right:60px">{rows}</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:{s.get('ph',400)}px;background:{CREAM};box-shadow:0 -10px 30px rgba(0,0,0,.12)">
+ <div style="position:absolute;left:72px;right:72px;top:44px"><div class="serif" style="font-size:104px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div></div>
+ {foot(s)}</div></body>"""
+T['wa']=t_wa
+
 def render(slide, path_jpg):
     inner = T[slide['t']](slide)
     body = inner if inner.lstrip().startswith("<body") else f"<body>{inner}</body>"
