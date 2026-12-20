@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-19T05:01:20.058469+00:00",
+ "collected_at": "2026-12-20T05:49:30.806534+00:00",
  "days": 28,
  "posts": [
   {
@@ -9,7 +9,17 @@
    "type": "Hello (non-selling)",
    "format": "carousel",
    "publish_at": "2026-12-19T08:00:00+05:30",
-   "error": "GET 18123987415770318/insights -> HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3wwcATO6WH3wKA6DAh_tZK\"}}"
+   "metrics": {
+    "reach": 2,
+    "views": 5,
+    "likes": 1,
+    "comments": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 4,
+    "profile_visits": 0,
+    "follows": 0
+   }
   },
   {
    "id": "w0-01",
@@ -19,9 +29,84 @@
    "format": "carousel",
    "publish_at": "2026-12-19T08:00:00+05:30",
    "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 8,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w0-02",
+   "platform": "instagram",
+   "title": null,
+   "type": "Funny (non-selling)",
+   "format": "image",
+   "publish_at": "2026-12-19T19:00:00+05:30",
+   "metrics": {
+    "reach": 2,
+    "views": 7,
+    "likes": 0,
+    "comments": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w0-02",
+   "platform": "facebook",
+   "title": null,
+   "type": "Funny (non-selling)",
+   "format": "image",
+   "publish_at": "2026-12-19T19:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
     "post_reactions_by_type_total": 0,
     "post_clicks": 0,
     "post_media_view": 4,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w0-03",
+   "platform": "instagram",
+   "title": null,
+   "type": "Showcase",
+   "format": "image",
+   "publish_at": "2026-12-20T08:00:00+05:30",
+   "metrics": {
+    "reach": 0,
+    "views": 1,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w0-03",
+   "platform": "facebook",
+   "title": null,
+   "type": "Showcase",
+   "format": "image",
+   "publish_at": "2026-12-20T08:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 1,
     "post_total_media_view_unique": 0
    }
   }
