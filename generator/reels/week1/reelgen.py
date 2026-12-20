@@ -6,14 +6,14 @@ def build(c):
     if c.get('kind') == 'funny':
         t2 = t3 = 999; t4 = hook_end + c.get('pause', 1.4)
     else:
-        t2, t3, t4 = hook_end, hook_end + 3.8, hook_end + 9.4
+        t2, t3, t4 = hook_end, hook_end + 3.8, hook_end + 3.8 + c.get('sol_dur', 5.6)
     c['dur'] = t4 + 3.6
     if c['mode'] == 'chat':
         hook_html = f'''<div id="phone"><div id="hdr"><span class="back">←</span><div id="av">🙂</div><div><div id="nm">{c.get('contact','+91 98•• ••• •21')}</div><div id="st">online</div></div></div>
  <div id="msgs"></div><div id="bar"><div class="in2">Message</div><div class="mic">🎤</div></div></div>'''
     else:
         hook_html = '''<div id="lock"><div id="clk">11:47</div><div id="dt">''' + c.get("date","Saturday, 26 December") + '''</div><div id="msgs"></div></div>'''
-    sites = json.dumps(c['sites']); msgs = json.dumps(c['msgs'], ensure_ascii=False)
+    sites = json.dumps(c['sites']); STEP=c.get('step',1.15); SCR=c.get('scroll',90); msgs = json.dumps(c['msgs'], ensure_ascii=False)
     return f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="gfl.css"><style>
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{width:1080px;height:1920px;overflow:hidden;font-family:'Noto Sans','Noto Sans Devanagari','Noto Color Emoji',sans-serif;background:#0b141a;position:relative}}
@@ -61,12 +61,12 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:'Noto Sans','Noto S
 {hook_html}
 <div class="sc" id="s2"><div class="a" id="s2a">{c['problem'][0]}</div><div class="b2" id="s2b">{c['problem'][1]}</div></div>
 <div class="sc" id="s3"><div class="a">{c['solution'][0]}</div><div class="b2">{c['solution'][1]}</div>
-<div id="ph"><div class="scr">{''.join(f'<img src="{s[0]}.jpg">' for s in c['sites'])}</div><div id="chip"></div></div></div>
+<div id="ph" style="{'width:%dpx;height:%dpx' % tuple(c['ph']) if c.get('ph') else ''}"><div class="scr">{''.join(f'<img src="{s[0]}.jpg">' for s in c['sites'])}</div><div id="chip"></div></div></div>
 <div id="end"><img src="logo.svg">{'<div class="p">We build websites<br>for small businesses.</div>' if c.get('kind')=='funny' else '<div class="p">Websites starting<br>from ₹7,999</div><div class="s">Free preview before you pay.</div>'}
 <div class="k">{c['hook']}</div><div class="tag">{c['hook_sub']}</div></div>
 <div id="cover"><div class="e">{c['cover'][0]}</div><div class="h">{c['cover'][1]}</div><div class="w">WebsiteMadeRight</div></div>
 <script>
-const MODE="{c['mode']}", S={msgs}, SITES={sites}, T2={t2}, T3={t3}, T4={t4};
+const STEP={STEP}, SCR={SCR}, MODE="{c['mode']}", S={msgs}, SITES={sites}, T2={t2}, T3={t3}, T4={t4};
 const box=document.getElementById('msgs');
 const typing=document.createElement('div');typing.id='typing';typing.innerHTML='<div class="b"><span class="d"></span><span class="d"></span><span class="d"></span></div>';
 const DR=S.filter(m=>m[1]=='draft');const S2=S.filter(m=>m[1]!='draft');
@@ -90,8 +90,8 @@ window.setT=function(t){{
  document.getElementById('s2').style.opacity=f(T2,T3+0.6);
  document.getElementById('s2a').style.opacity=ease((t-T2-0.3)/0.4);document.getElementById('s2b').style.opacity=ease((t-T2-1.5)/0.4);
  document.getElementById('s3').style.opacity=f(T3,T4+0.6);
- const imgs=document.querySelectorAll('#ph img');const k=Math.max(0,Math.min(SITES.length-1,Math.floor((t-T3-0.6)/1.15)));
- imgs.forEach((im,i)=>{{im.style.opacity=i==k?1:0;const lt=t-T3-0.6-i*1.15;im.style.transform=`translateY(${{-Math.max(0,Math.min(1.15,lt))*90}}px)`}});
+ const imgs=document.querySelectorAll('#ph img');const k=Math.max(0,Math.min(SITES.length-1,Math.floor((t-T3-0.6)/STEP)));
+ imgs.forEach((im,i)=>{{im.style.opacity=i==k?1:0;const lt=t-T3-0.6-i*STEP;im.style.transform=`translateY(${{-Math.max(0,Math.min(STEP,lt))*SCR}}px)`}});
  if(SITES.length)document.getElementById('chip').textContent=SITES[k][1];
  document.getElementById('end').style.opacity=ease((t-T4)/0.4);
 }};

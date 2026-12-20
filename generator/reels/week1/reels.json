@@ -173,24 +173,40 @@
   ],
   "solution": [
    "Get your website<br>built by us.",
-   "One link. पूरी collection,<br>हर phone पर।"
+   "Customers find the right part<br>and enquire on WhatsApp."
   ],
   "sites": [
    [
-    "drape",
-    "Boutique"
+    "ski-s1",
+    "Need help?"
    ],
    [
-    "aurelle",
-    "Jewellery"
+    "ski-s2",
+    "What are you looking for?"
    ],
    [
-    "ski",
-    "Car accessories"
+    "ski-s3",
+    "Type your car"
    ],
    [
-    "food",
-    "Mithai & food"
+    "ski-s4",
+    "Pick a category"
+   ],
+   [
+    "ski-s5",
+    "Pick the product"
+   ],
+   [
+    "ski-s6",
+    "Colour, price, enquire"
+   ],
+   [
+    "ski-s7",
+    "Every detail, checked"
+   ],
+   [
+    "ski-s8",
+    "Opens WhatsApp, filled in"
    ]
   ],
   "hook": "Comment PREVIEW 👇",
@@ -198,6 +214,13 @@
   "cover": [
    "📄",
    "“Catalogue<br>भेजो”"
+  ],
+  "step": 1.2,
+  "scroll": 0,
+  "sol_dur": 10.8,
+  "ph": [
+   660,
+   880
   ]
  }
 ]
