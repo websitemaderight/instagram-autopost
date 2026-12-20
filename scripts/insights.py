@@ -19,8 +19,14 @@ IG_METRICS = {
 }
 
 
+# Insights can use their own token (a never-expiring Page token with instagram_manage_insights),
+# so publishing keeps its IG_ACCESS_TOKEN untouched.
+INSIGHTS_TOKEN = os.environ.get("IG_INSIGHTS_TOKEN") or P.TOKEN
+
+
 def ig_insights(media_id, fmt):
-    data = P.call("GET", f"{media_id}/insights", metric=IG_METRICS.get(fmt, IG_METRICS["carousel"]))["data"]
+    data = P.call("GET", f"{media_id}/insights", _token=INSIGHTS_TOKEN,
+                  metric=IG_METRICS.get(fmt, IG_METRICS["carousel"]))["data"]
     return {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value")) for d in data}
 
 
@@ -73,7 +79,7 @@ def main():
         rec = dict(id=e["id"], platform=e.get("platform", "instagram"), title=q.get("title"),
                    type=q.get("type"), format=fmt, publish_at=q.get("publish_at"))
         try:
-            if rec["platform"] == "instagram" and P.TOKEN:
+            if rec["platform"] == "instagram" and INSIGHTS_TOKEN:
                 rec["metrics"] = ig_insights(e["media_id"], fmt)
             elif rec["platform"] == "facebook" and P.FB_TOKEN:
                 rec["metrics"] = fb_stats(e["media_id"])
