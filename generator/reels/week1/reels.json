@@ -5,7 +5,7 @@
   "mode": "chat",
   "contact": "+91 98•• ••• •47",
   "caption": "जब customer “last price”<br>पूछे 😅",
-  "hook_end": 12.4,
+  "hook_end": 13.2,
   "pause": 1.8,
   "msgs": [
    [
@@ -51,22 +51,28 @@
     "10:16"
    ],
    [
-    8.6,
+    8.4,
     "out",
-    "अब ₹4,900 😇",
+    "₹4,800 जी 🙂",
     "10:16"
    ],
    [
-    9.7,
-    "out",
-    "हर “last” पे ₹100 बढ़ेगा",
-    "10:16"
-   ],
-   [
-    11.0,
+    9.6,
     "in",
-    "Ok ok, ₹4,800 done! 😂",
+    "Final final? 😅",
     "10:17"
+   ],
+   [
+    10.6,
+    "out",
+    "₹4,800 🙏",
+    "10:17"
+   ],
+   [
+    11.8,
+    "in",
+    "ठीक है, ₹4,800 done! 😂",
+    "10:18"
    ]
   ],
   "problem": [
@@ -84,7 +90,7 @@
    "🏷️",
    "“Last price<br>बताओ”"
   ],
-  "end_html": "<div class=\"p\">No more “last price”<br>chats.</div><div class=\"s\">Fixed prices and your own sale offers,<br>right on your website.</div>"
+  "end_html": "<div class=\"p\">No more “last price”<br>chats.</div><div class=\"s\">Fixed prices and your own<br>sale offers, on your website.</div>"
  },
  {
   "id": "w1-r2",
