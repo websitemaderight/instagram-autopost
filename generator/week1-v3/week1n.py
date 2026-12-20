@@ -24,22 +24,14 @@ P("w1-01", 21, 8, "Educational (non-selling)", "PREVIEW",
  dict(t="showcase", tag="Template site", title="Your website", accent="says it too.",
   body="Our food store template shows when it's closed and when it opens next.", site="Local food store", shot="food-closed",
   callout="“We're closed now. Your order will be prepared after we open tomorrow at 8:00 am.”", cy=800, ry=224, rh=100, hook="Comment PREVIEW", sig=S)],
-"""Customer comes all the way to your shop. Shutter down. Google said "Open now". 😬
+"""Closing for 1 January, a family wedding or a festival? Two minutes on Google saves your customer a wasted trip. Save this for next time. 📌
 
-Closing for 1 January, a family wedding or a festival? Set Special hours on your Google Business Profile for that date. It takes two minutes, and the steps are on slide 2. Save this for the next time you close.
-
-Your website should say it too. Our food store template shows customers when it's closed and when it opens next.
-
-Want a website that does this for your business? Comment PREVIEW.""",
-"""Customer comes all the way to your shop. Shutter down. Google said "Open now". 😬
-
-Closing for 1 January, a family wedding or a festival? Set Special hours on your Google Business Profile for that date. It takes two minutes, and the steps are on slide 2. Save this for the next time you close.
+Comment PREVIEW for a free preview of your website.""",
+"""Closing for 1 January, a family wedding or a festival? Two minutes on Google saves your customer a wasted trip. Save this for next time.
 
 Google's guide: https://support.google.com/business/answer/6303076
-
-Your website should say it too. Our food store template shows customers when it's closed and when it opens next: https://localfoodstore.websitemaderight.com
-""" + PREVIEW_FB,
-"#googlebusinessprofile #smallbusinesstips #localbusiness",
+Free website preview: """ + WA,
+"#googlebusinessprofile #smallbusinesstips #holidayhours",
 dict(audience="Any local business owner who closes for a day", message="If you close for a day, tell Google (and your website), or customers turn up to a closed shutter.",
   words="Google says open. Your shutter says closed. (7)", link="Slide 3: our food store template shows closed status and next opening", feature="Food store closed banner with next opening time (checked 20 Dec)", dm="PREVIEW: how to get a free preview",
   why="Opens on a painful moment, gives saveable steps, ends on a website feature that solves the same problem.", source="https://support.google.com/business/answer/6303076",
