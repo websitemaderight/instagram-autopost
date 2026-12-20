@@ -16,29 +16,34 @@ S = 1
 posts = [
 # ---------------- Mon 21 ----------------
 P("w1-01", 21, 8, "Educational (non-selling)", "PREVIEW",
-[dict(t="big", tag="Holiday tip", kicker="Closed on 25 Dec or 1 Jan?", title="Tell Google", accent="first.",
-  body="Google Business Profile has Special hours for single days. Set them once and your listing shows the right timing.",
-  source="Source: Google Business Profile Help, \"Set special hours\"", hook="Comment PREVIEW", sig=S)],
-"""A customer drives across town on the 25th. Shutter down. Google said "Open". 😬
+[dict(t="listing", biz="Your business", cat="Boutique", sign="आज बंद", title="Google says open.", accent="Your shutter says closed.", swipe="Swipe for the 2-minute fix →", sig=S),
+ dict(t="howto", tag="Save this", title="The 2-minute", accent="fix.",
+  steps=["Search <b>my business</b> on Google", "Tap <b>Edit profile</b>, then <b>Business information</b>, then <b>Hours</b>", "Next to <b>Special hours</b>, tap Edit and add the date", "Keep <b>Closed</b> ticked, or set that day's hours. Save."],
+  note="For 1 January, a family wedding, a festival or a day off.",
+  source="Source: Google Business Profile Help, \"Set special hours\"", swipe="Swipe →", sig=S),
+ dict(t="showcase", tag="Template site", title="Your website", accent="says it too.",
+  body="Our food store template shows when it's closed and when it opens next.", site="Local food store", shot="food-closed",
+  callout="“We're closed now. Your order will be prepared after we open tomorrow at 8:00 am.”", cy=800, ry=224, rh=100, hook="Comment PREVIEW", sig=S)],
+"""Customer comes all the way to your shop. Shutter down. Google said "Open now". 😬
 
-Google Business Profile lets you set Special hours for a single date: Christmas, 1 January, a family wedding. Open your profile, choose Edit profile, find Hours, add Special hours for that date and save. Two minutes.
+Closing for 1 January, a family wedding or a festival? Set Special hours on your Google Business Profile for that date. It takes two minutes, and the steps are on slide 2. Save this for the next time you close.
 
-Put the same holiday timings on your website's contact page too, so nobody has to call to check.
+Your website should say it too. Our food store template shows customers when it's closed and when it opens next.
 
-Want a website that keeps all this in one place? Comment PREVIEW.""",
-"""A customer drives across town on the 25th. Shutter down. Google said "Open". 😬
+Want a website that does this for your business? Comment PREVIEW.""",
+"""Customer comes all the way to your shop. Shutter down. Google said "Open now". 😬
 
-Google Business Profile lets you set Special hours for a single date: Christmas, 1 January, a family wedding. Open your profile, choose Edit profile, find Hours, add Special hours for that date and save. Two minutes.
-
-Put the same holiday timings on your website's contact page too, so nobody has to call to check.
+Closing for 1 January, a family wedding or a festival? Set Special hours on your Google Business Profile for that date. It takes two minutes, and the steps are on slide 2. Save this for the next time you close.
 
 Google's guide: https://support.google.com/business/answer/6303076
-Want a website that keeps all this in one place? """ + PREVIEW_FB,
-"#googlebusinessprofile #smallbusinesstips #holidayhours",
-dict(audience="Any local business owner closing for Christmas or New Year", message="Set Special hours on Google before the holidays so customers don't arrive to a closed shop.",
-  words="Tell Google first (3)", link="Same timings belong on your website's contact page", feature="None (tip)", dm="PREVIEW: how to get a free preview",
-  why="Timely, practical, takes two minutes, worth saving the week before Christmas.", source="https://support.google.com/business/answer/6303076",
-  concerns="Menu names in Google's editor change now and then, so the caption keeps the steps general.")),
+
+Your website should say it too. Our food store template shows customers when it's closed and when it opens next: https://localfoodstore.websitemaderight.com
+""" + PREVIEW_FB,
+"#googlebusinessprofile #smallbusinesstips #localbusiness",
+dict(audience="Any local business owner who closes for a day", message="If you close for a day, tell Google (and your website), or customers turn up to a closed shutter.",
+  words="Google says open. Your shutter says closed. (7)", link="Slide 3: our food store template shows closed status and next opening", feature="Food store closed banner with next opening time (checked 20 Dec)", dm="PREVIEW: how to get a free preview",
+  why="Opens on a painful moment, gives saveable steps, ends on a website feature that solves the same problem.", source="https://support.google.com/business/answer/6303076",
+  concerns="The listing card on slide 1 is a drawing, not a Google screenshot, and carries no Google logo.")),
 
 P("w1-02", 21, 19, "Funny (non-selling)", "PREVIEW",
 [dict(t="shutter", kicker="9:58 PM. शटर आधा नीचे।", title="“बस 2 minute,<br>देखना है।”",

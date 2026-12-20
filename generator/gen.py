@@ -73,6 +73,7 @@ def t_showcase(s):
 </div>
 <div style="position:absolute;right:-40px;top:150px;width:520px;height:1010px;background:{MINT};border-radius:60px 0 0 60px"></div>
 <div class="phone" style="right:70px;top:190px;width:440px;height:880px"><img src="{shot(s['shot'])}"></div>
+{f'<div style="position:absolute;left:580px;top:{s.get("ry",228)}px;width:420px;height:{s.get("rh",80)}px;border:7px solid #FFB800;border-radius:16px"></div><div style="position:absolute;left:72px;top:{s.get("cy",800)}px;width:466px;background:#FFD66E;color:#10231F;border-radius:22px;padding:22px 28px;font-size:30px;font-weight:700;line-height:1.3;box-shadow:0 14px 30px rgba(16,35,31,.15)">{s["callout"]}</div>' if s.get('callout') else ''}
 {foot(s)}"""
 
 def t_cover(s):  # dark green carousel/statement cover
@@ -267,7 +268,33 @@ def t_poll(s):  # feed-native: four options, comment a letter
  <div style="font-size:100px;font-weight:800;line-height:1.1;margin:16px 0 50px">{s['title']}</div>{opts}</div>
 <div class="foot"><span style="background:{INK};color:#fff;font-weight:700;padding:16px 26px;border-radius:16px;font-size:26px">{s.get('hook','')}</span>{sig(s)}</div></body>"""
 
-T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid, bold=t_bold, notes=t_notes, fact=t_fact, tip=t_tip, shutter=t_shutter, receipt=t_receipt, roll=t_roll, poll=t_poll)
+def t_listing(s):  # shutter down, but the search listing says "Open now"
+    ribs = "".join('<div style="height:40px;border-bottom:4px solid #8f979b;background:linear-gradient(#c9cfd2,#aab2b6)"></div>' for _ in range(19))
+    return f"""<body style="background:#1d2430;color:#fff">
+<div style="position:absolute;top:0;left:0;right:0;height:780px;overflow:hidden">{ribs}
+ <div style="position:absolute;bottom:0;left:0;right:0;height:50px;background:#6f777b"></div>
+ <div style="position:absolute;left:640px;top:300px;width:300px;padding:26px 20px;background:#fffdf3;color:#222;font:700 44px/1.15 'DM Sans','Noto Sans Devanagari';text-align:center;transform:rotate(4deg);box-shadow:0 10px 20px rgba(0,0,0,.3)">{s.get('sign','CLOSED<br>TODAY')}</div></div>
+<div style="position:absolute;left:80px;top:150px;width:520px;background:#fff;color:#202124;border-radius:28px;padding:34px 36px;box-shadow:0 24px 50px rgba(0,0,0,.35);transform:rotate(-2deg)">
+ <div style="font-size:40px;font-weight:700">{s.get('biz','Your business')}</div>
+ <div style="font-size:28px;color:#5f6368;margin-top:8px">★ 4.6 · {s.get('cat','Boutique')}</div>
+ <div style="font-size:32px;margin-top:20px"><b style="color:#188038">Open now</b> · Closes 9 PM</div>
+ <div style="display:flex;gap:12px;margin-top:24px">{''.join(f'<span style="border:2px solid #dadce0;border-radius:40px;padding:10px 20px;font-size:24px;color:#1a73e8;font-weight:600">{x}</span>' for x in ['Directions','Call','Share'])}</div></div>
+<div style="position:absolute;left:80px;right:80px;top:830px">
+ <div class="serif" style="font-size:108px;line-height:1">{s['title']}</div>
+ <div class="serif" style="font-size:108px;line-height:1;font-style:italic;color:#9FEBD0;margin-top:6px">{s.get('accent','')}</div></div>
+<div class="foot" style="color:#fff"><span class="swipe" style="font-size:30px;color:#9FEBD0">{s.get('swipe','Swipe →')}</span>{sig(s)}</div></body>"""
+
+def t_howto(s):  # numbered steps, big and saveable
+    rows = "".join(f'<div style="display:flex;gap:34px;align-items:flex-start;padding:24px 0;border-bottom:2px solid #dfe7e1"><div style="flex:none;width:84px;height:84px;border-radius:50%;background:{GREEN};color:#fff;font-size:44px;font-weight:700;display:flex;align-items:center;justify-content:center">{i+1}</div><div style="font-size:42px;line-height:1.3;padding-top:14px">{t}</div></div>' for i, t in enumerate(s['steps']))
+    return f"""<div class="top">{brand()}<span class="pill">{s.get('tag','')}</span></div>
+<div style="position:absolute;left:80px;right:80px;top:180px">
+ <div class="serif" style="font-size:110px">{s['title']} <i style="color:{GREEN}">{s.get('accent','')}</i></div>
+ <div style="margin-top:30px">{rows}</div>
+ <p style="font-size:30px;line-height:1.4;color:#4b5b56;margin-top:30px">{s.get('note','')}</p>
+ <p style="font-size:24px;color:#5c6b66;margin-top:14px">{s.get('source','')}</p></div>
+{foot(s)}"""
+
+T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid, bold=t_bold, notes=t_notes, fact=t_fact, tip=t_tip, shutter=t_shutter, receipt=t_receipt, roll=t_roll, poll=t_poll, listing=t_listing, howto=t_howto)
 
 def render(slide, path_jpg):
     inner = T[slide['t']](slide)
