@@ -1,154 +1,239 @@
 [
  {
   "id": "w1-r1",
+  "kind": "funny",
   "mode": "chat",
-  "caption": "जब rate list<br>पुरानी निकले 😅",
-  "hook_end": 10.0,
+  "contact": "+91 98•• ••• •47",
+  "caption": "जब customer “last price”<br>पूछे 😅",
+  "hook_end": 13.2,
+  "pause": 1.8,
   "msgs": [
    [
-    0.8,
+    0.6,
     "in",
-    "Rate list भेजो",
-    "11:02"
+    "ये suit कितने का है?",
+    "10:14"
    ],
    [
-    1.9,
+    1.6,
     "out",
-    "<span class=\"ph\">📄 Rate list.jpg</span>",
-    "11:02"
+    "₹4,800 जी",
+    "10:14"
    ],
    [
-    3.2,
+    2.8,
     "in",
-    "ये नई वाली है?",
-    "11:03"
+    "Last price?",
+    "10:15"
    ],
    [
-    4.3,
+    3.8,
     "out",
-    "हाँ जी, latest",
-    "11:03"
+    "₹4,800 ही है जी 🙏",
+    "10:15"
    ],
    [
-    5.7,
+    5.0,
     "in",
-    "इसमें तो Diwali offer लिखा है",
-    "11:04"
+    "Last last?",
+    "10:15"
    ],
    [
-    7.1,
+    6.0,
     "out",
-    "…",
-    "11:05"
+    "₹4,800",
+    "10:16"
+   ],
+   [
+    7.2,
+    "in",
+    "Last last last? 🥺",
+    "10:16"
    ],
    [
     8.4,
     "out",
-    "वो offer भी latest है 😇",
-    "11:05"
+    "₹4,800 जी 🙂",
+    "10:16"
+   ],
+   [
+    9.6,
+    "in",
+    "Final final? 😅",
+    "10:17"
+   ],
+   [
+    10.6,
+    "out",
+    "₹4,800 🙏",
+    "10:17"
+   ],
+   [
+    11.8,
+    "in",
+    "ठीक है, ₹4,800 done! 😂",
+    "10:18"
    ]
   ],
   "problem": [
-   "हर बार नई rate list,",
-   "हर बार नई photo 😮‍💨"
+   "",
+   ""
   ],
   "solution": [
-   "तो अपनी website<br>बनवा लो।",
-   "Price एक बार update करो,<br>सबको सही दिखेगा।"
+   "",
+   ""
   ],
-  "sites": [
-   [
-    "drape",
-    "Boutique"
-   ],
-   [
-    "frames",
-    "Eyewear"
-   ],
-   [
-    "drape",
-    "Boutique"
-   ],
-   [
-    "frames",
-    "Eyewear"
-   ]
-  ],
-  "hook": "Comment PRICE 👇",
-  "hook_sub": "We'll DM you our plans and a free preview.",
+  "sites": [],
+  "hook": "Comment BOUTIQUE 👇",
+  "hook_sub": "We'll DM you our boutique template website.",
   "cover": [
-   "📄",
-   "Rate list<br>फिर से भेजो"
-  ]
+   "🏷️",
+   "“Last price<br>बताओ”"
+  ],
+  "end_html": "<div class=\"p\">No more “last price”<br>chats.</div><div class=\"s\">Fixed prices and your own<br>sale offers, on your website.</div>"
  },
  {
   "id": "w1-r2",
-  "mode": "notif",
-  "caption": "Year-end sale का<br>पहला दिन 📱",
-  "hook_end": 9.6,
+  "kind": "funny",
+  "mode": "chat",
+  "contact": "Customer",
+  "caption": "Guess the business 👇",
+  "hook_end": 10.4,
+  "pause": 2.2,
+  "typ_lead": 1.6,
   "msgs": [
    [
-    0.9,
-    "Customer",
-    "Sale कब तक है?"
+    2.0,
+    "in",
+    "आज party makeup का time है क्या?",
+    "11:02"
    ],
    [
-    2.2,
-    "Neha",
-    "Sale वाले items कौन से हैं?"
+    5.0,
+    "in",
+    "Threading के साथ facial हो जाएगा?",
+    "11:03"
    ],
    [
-    3.5,
-    "Unknown",
-    "ये वाला भी sale में है?"
+    8.0,
+    "in",
+    "Sunday को कितने बजे खुलेगा salon?",
+    "11:05"
+   ]
+  ],
+  "overlay": [
+   10.3,
+   2.1,
+   "Guess करो 👀"
+  ],
+  "problem": [
+   "",
+   ""
+  ],
+  "solution": [
+   "",
+   ""
+  ],
+  "sites": [],
+  "hook": "Comment SALON 👇",
+  "hook_sub": "to see a salon website we can build you.",
+  "cover": [
+   "🤔",
+   "Guess the<br>business"
+  ]
+ },
+ {
+  "id": "w1-r3",
+  "mode": "chat",
+  "contact": "+91 99•• ••• •18",
+  "caption": "Catalogue भेजना<br>इतना मुश्किल क्यों है 😅",
+  "hook_end": 8.6,
+  "msgs": [
+   [
+    0.6,
+    "in",
+    "Catalogue भेजो",
+    "4:02 PM"
    ],
    [
-    4.8,
-    "Rahul bhaiya",
-    "Photo भेजो sale वाली"
+    1.6,
+    "out",
+    "<span class=\"ph\">📄 Catalogue_FINAL_new.pdf · 52 MB</span>",
+    "4:02 PM"
    ],
    [
-    6.1,
-    "Customer",
-    "Hello?? 😅"
+    3.0,
+    "in",
+    "Open नहीं हो रहा",
+    "4:09 PM"
    ],
    [
-    7.4,
-    "Didi",
-    "मुझे भी discount मिलेगा ना? 😇"
+    4.2,
+    "out",
+    "<span class=\"ph\">📄 Catalogue_FINAL_new(1).pdf · 52 MB</span>",
+    "4:10 PM"
+   ],
+   [
+    6.0,
+    "in",
+    "Data ख़त्म हो गया 🙃",
+    "4:31 PM"
    ]
   ],
   "problem": [
-   "वही सवाल,",
-   "50 बार 😮‍💨"
+   "52 MB का catalogue,",
+   "हर customer को, बार-बार 😮‍💨"
   ],
   "solution": [
-   "तो अपनी website<br>बनवा लो।",
-   "सारे products,<br>सबके लिए एक link पर।"
+   "Get your website<br>built by us.",
+   "Customers find the right part<br>and enquire on WhatsApp."
   ],
   "sites": [
    [
-    "drape",
-    "Boutique"
+    "ski-s1",
+    "Need help?"
    ],
    [
-    "frames",
-    "Eyewear"
+    "ski-s2",
+    "What are you looking for?"
    ],
    [
-    "mithai",
-    "Sweet shop"
+    "ski-s3",
+    "Type your car"
    ],
    [
-    "aurelle",
-    "Jeweller"
+    "ski-s4",
+    "Pick a category"
+   ],
+   [
+    "ski-s5",
+    "Pick the product"
+   ],
+   [
+    "ski-s6",
+    "Colour, price, enquire"
+   ],
+   [
+    "ski-s7",
+    "Every detail, checked"
+   ],
+   [
+    "ski-s8",
+    "Opens WhatsApp, filled in"
    ]
   ],
   "hook": "Comment PREVIEW 👇",
   "hook_sub": "We'll DM you how to get your free preview.",
   "cover": [
-   "📱",
-   "Sale का<br>पहला दिन"
+   "📄",
+   "“Catalogue<br>भेजो”"
+  ],
+  "step": 1.2,
+  "scroll": 0,
+  "sol_dur": 10.8,
+  "ph": [
+   660,
+   880
   ]
  }
 ]

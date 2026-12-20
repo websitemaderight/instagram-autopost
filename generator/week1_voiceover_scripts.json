@@ -1,17 +1,58 @@
 [
- {"id":"w1-v1","publish_at":"2026-12-23T13:00:00+05:30","voice":"hi-IN-Chirp3-HD-Despina","site":"The Drape Room (clothingstore.websitemaderight.com)","keyword":"CLOTHING",
-  "feature":"Customers browse the collection, add to bag and go through checkout themselves (online payment being added next, Anu-approved wording).",
-  "script":"रात के ग्यारह बजे, आपकी boutique बंद है। लेकिन एक customer अभी भी आपकी collection देख रही है। ये है The Drape Room, WebsiteMadeRight की बनाई boutique website। वो पूरी collection scroll करती है, एक outfit पसंद करती है, और सीधे add to bag। फिर checkout, बिना एक भी message भेजे। सुबह आप उठते हो, और order तैयार है। Online payment भी जल्दी आ रहा है। ऐसी website आपकी boutique के लिए भी बन सकती है। Comment करो CLOTHING, हम link भेज देंगे।",
-  "shots":["0-3s: dark phone screen, clock 11:00 PM, boutique shutter photo","3-12s: Drape Room home, scroll through collection","12-20s: product page, tap Add to bag, bag count goes up","20-27s: cart, then checkout page","27-33s: end card: Websites starting from ₹7,999 · Free preview · Comment CLOTHING"],
-  "captions":["Boutique बंद है","Collection खुली है","Add to bag","Checkout, खुद से","Comment CLOTHING"]},
- {"id":"w1-v2","publish_at":"2026-12-24T13:00:00+05:30","voice":"hi-IN-Chirp3-HD-Puck","site":"SKI Automotive Accessories (automotivestore.websitemaderight.com)","keyword":"CATALOGUE",
-  "feature":"Pick your car model to see accessories that fit, 'Enquire about' buttons, Chat on WhatsApp, dealers and distributors page.",
-  "script":"\"भैया, Creta के लिए seat cover है?\" और फिर शुरू होता है पचास photos का सिलसिला। अब देखिए ये catalogue website, जो WebsiteMadeRight ने बनाई है। Customer पहले अपनी car का model चुनता है, और सिर्फ़ वही accessories दिखती हैं जो उसकी car में fit होती हैं। पसंद आया? Enquire about पर tap करो, या सीधे WhatsApp पर chat। Dealers और distributors के लिए अलग page भी है। अपने business का catalogue चाहिए? Comment करो CATALOGUE।",
-  "shots":["0-4s: WhatsApp chat bubble 'Creta के लिए seat cover है?' then photo spam","4-10s: SKI home page","10-20s: choose car model, filtered accessories appear","20-26s: tap Enquire about, then Chat on WhatsApp button","26-30s: dealers and distributors page","30-35s: end card with Comment CATALOGUE"],
-  "captions":["Seat cover है?","पहले car चुनो","सिर्फ़ जो fit हो","Enquire, एक tap","Comment CATALOGUE"]},
- {"id":"w1-v3","publish_at":"2026-12-27T13:00:00+05:30","voice":"hi-IN-Chirp3-HD-Orus","site":"Aurelle Jewellers (jewellerystore.websitemaderight.com)","keyword":"JEWELLERY",
-  "feature":"Each piece has 'Enquire about this piece', which opens the contact form with that piece filled in; Call the showroom; prices on request.",
-  "script":"Jewellery business में सबसे आम सवाल: \"वो वाला, जो आपने कल भेजा था।\" कौन सा? अब नहीं। ये है Aurelle, WebsiteMadeRight की बनाई jewellery website। हर piece का अपना page, और उस पर एक button: Enquire about this piece। Customer tap करता है, और enquiry form में वही piece पहले से भरा होता है। आपको पता है कि किस piece की बात है। Prices on request रख सकते हो, और Call the showroom भी है। अपनी jewellery website चाहिए? Comment करो JEWELLERY।",
-  "shots":["0-4s: chat 'वो वाला, जो आपने कल भेजा था' with a confused pause","4-10s: Aurelle home, scroll the collection","10-18s: open a necklace page, tap Enquire about this piece","18-25s: contact form with the piece filled in (no submit)","25-29s: Call the showroom button","29-34s: end card with Comment JEWELLERY"],
-  "captions":["\"वो वाला\"","हर piece का page","Enquire, एक tap","Piece पहले से भरा","Comment JEWELLERY"]}
+ {
+  "id": "w1-v1",
+  "publish_at": "2026-12-25T13:00:00+05:30",
+  "site": "Local food store (mithai and chaat)",
+  "url": "https://localfoodstore.websitemaderight.com",
+  "voice": "hi-IN-Chirp3-HD-Despina",
+  "voice_gender": "female",
+  "keyword": "FOOD",
+  "feature": "Takes orders while the shop is closed: banner says 'We're closed now. Your order will be prepared after we open tomorrow at 8:00 am'; Laddu category on the menu; checkout offers delivery slots from opening time (checked 20 Dec 2026).",
+  "hook": "रात 11 बजे। लड्डू नहीं हैं।",
+  "shots": [
+   "0-5 s: phone clock showing 11:00 PM, then the food store homepage with the 'We're closed now' banner",
+   "5-10 s: open the Laddu, Pinni & Patisa category, tap Add on a laddu",
+   "10-16 s: back to the closed banner, highlighted: 'Your order will be prepared after we open tomorrow at 8:00 am'",
+   "16-24 s: checkout: the delivery-slot picker, choosing a morning slot before 10 am",
+   "24-29 s: the order summary with the chosen slot (we stop here; no order is placed)",
+   "29-34 s: end card (logo, Get your website built, Comment FOOD)"
+  ],
+  "captions": [
+   "रात के 11 बजे",
+   "लड्डू add किए",
+   "Shop बंद, order चालू",
+   "सुबह का slot चुनिए",
+   "Time पर घर",
+   "ऐसी website चाहिए?"
+  ],
+  "text": "रात के ग्यारह बजे याद आया कि सुबह दस बजे मेहमान आ रहे हैं, और घर में लड्डू नहीं हैं? Order अभी कर दीजिए, ताकि सुबह भूल न जाएँ। Shop अभी बंद है तो क्या हुआ, website पर orders लेना चालू है। सुबह shop खुलते ही आपके order पर काम शुरू हो जाएगा, और वो आपके चुने हुए time पर घर पहुँच जाएगा। अपनी shop के लिए ऐसी website चाहिए? WebsiteMadeRight से बनवाइए। Comment FOOD, हम link भेज देंगे।",
+  "chars": 380
+ },
+ {
+  "id": "w1-v2",
+  "publish_at": "2026-12-27T13:00:00+05:30",
+  "site": "MyNewFrames (eyewear)",
+  "url": "https://shop.mynewframes.com",
+  "voice": "hi-IN-Chirp3-HD-Orus",
+  "voice_gender": "male",
+  "keyword": "FRAMES",
+  "feature": "Virtual try-on (Beta): camera or a selfie, swipe between frames; the site says camera and selfie stay on the device and aren't uploaded, and that it's an approximate preview (checked 19 Dec 2026).",
+  "hook": "Frame पहन के देखो। Phone पर।",
+  "shots": [
+   "0-3 s: frame grid on the homepage",
+   "3-10 s: tap Try frames virtually, the try-on panel opens",
+   "10-20 s: a selfie preview with a frame on (we use a non-identifiable or consented test selfie, never a real customer)",
+   "20-27 s: swipe to the next frame, then the privacy line on screen",
+   "27-34 s: end card (logo, Get your website built, Comment FRAMES)"
+  ],
+  "captions": [
+   "कैसे लगेंगे?",
+   "Try frames virtually",
+   "अगला frame",
+   "Phone पर ही",
+   "Website बनवाइए"
+  ],
+  "text": "Online glasses लेने में सबसे बड़ा डर? पता नहीं चेहरे पर कैसे लगेंगे। इस eyewear website पर customer Try frames virtually दबाता है, camera on करता है या एक selfie चुनता है, और frame अपने चेहरे पर देखता है। पसंद नहीं आया? अगला frame, एक swipe में। Camera और selfie उसी phone पर रहते हैं, कहीं upload नहीं होते। ये असली fitting नहीं, एक अंदाज़ा है, पर फ़ैसला आसान हो जाता है। अपनी eyewear shop के लिए ऐसी website WebsiteMadeRight से बनवाइए। Comment FRAMES, हम link भेज देंगे।",
+  "chars": 472
+ }
 ]

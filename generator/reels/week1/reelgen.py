@@ -3,20 +3,23 @@ import json, sys, html
 def esc(x): return x
 def build(c):
     hook_end = c['hook_end']
-    t2, t3, t4 = hook_end, hook_end + 3.8, hook_end + 9.4
+    if c.get('kind') == 'funny':
+        t2 = t3 = 999; t4 = hook_end + c.get('pause', 1.4)
+    else:
+        t2, t3, t4 = hook_end, hook_end + 3.8, hook_end + 3.8 + c.get('sol_dur', 5.6)
     c['dur'] = t4 + 3.6
     if c['mode'] == 'chat':
         hook_html = f'''<div id="phone"><div id="hdr"><span class="back">←</span><div id="av">🙂</div><div><div id="nm">{c.get('contact','+91 98•• ••• •21')}</div><div id="st">online</div></div></div>
  <div id="msgs"></div><div id="bar"><div class="in2">Message</div><div class="mic">🎤</div></div></div>'''
     else:
         hook_html = '''<div id="lock"><div id="clk">11:47</div><div id="dt">''' + c.get("date","Saturday, 26 December") + '''</div><div id="msgs"></div></div>'''
-    sites = json.dumps(c['sites']); msgs = json.dumps(c['msgs'], ensure_ascii=False)
+    sites = json.dumps(c['sites']); STEP=c.get('step',1.15); SCR=c.get('scroll',90); msgs = json.dumps(c['msgs'], ensure_ascii=False)
     return f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="gfl.css"><style>
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{width:1080px;height:1920px;overflow:hidden;font-family:'Noto Sans','Noto Sans Devanagari','Noto Color Emoji',sans-serif;background:#0b141a;position:relative}}
 #cap{{position:absolute;top:0;left:0;right:0;height:500px;background:#F9F8F3;padding:240px 90px 0;text-align:center}}
 #cap .c{{font-size:60px;font-weight:600;line-height:1.3;color:#10231F}}
-#wm{{position:absolute;top:170px;left:0;right:0;text-align:center;font-size:28px;color:#6b7a75;font-weight:500}}
+#wm{{position:absolute;top:440px;left:0;right:0;text-align:center;font-size:28px;color:#6b7a75;font-weight:500}}
 #phone{{position:absolute;top:500px;left:0;right:0;bottom:0;background:#EFE7DE}}
 #hdr{{height:140px;background:#F0F2F5;display:flex;align-items:center;padding:0 34px;gap:26px;border-bottom:1px solid #d9dcdf}}
 #hdr .back{{font-size:54px;color:#54656f}}
@@ -31,7 +34,7 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:'Noto Sans','Noto S
 #typing{{display:none;margin:8px 0}} #typing .b{{background:#fff;padding:24px 28px}}
 .d{{display:inline-block;width:15px;height:15px;border-radius:50%;background:#8696a0;margin:0 5px}}
 #bar{{position:absolute;left:0;right:0;bottom:360px;height:104px;display:flex;align-items:center;padding:0 24px;gap:18px}}
-#bar .in2{{flex:1;height:92px;border-radius:46px;background:#fff;font-size:36px;color:#8696a0;display:flex;align-items:center;padding:0 34px}}
+#bar .in2{{flex:1;height:92px;border-radius:46px;background:#fff;font-size:40px;color:#8696a0;display:flex;align-items:center;padding:0 34px}}
 #bar .mic{{width:92px;height:92px;border-radius:50%;background:#00A884;display:flex;align-items:center;justify-content:center;font-size:42px}}
 #lock{{position:absolute;top:500px;left:0;right:0;bottom:0;background:linear-gradient(160deg,#2b3a67,#6a3e6e 60%,#c0745f)}}
 #clk{{text-align:center;color:#fff;font-size:170px;font-weight:300;margin-top:40px}} #dt{{text-align:center;color:#fff;font-size:40px;opacity:.85}}
@@ -54,30 +57,33 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:'Noto Sans','Noto S
 #cover{{position:absolute;inset:0;background:#10231F;display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 90px}}
 #cover .h{{font-size:104px;font-weight:700;color:#fff;line-height:1.2}} #cover .e{{font-size:180px;margin-bottom:30px}} #cover .w{{font-size:40px;color:#9FEBD0;margin-top:50px;font-weight:600}}
 </style></head><body>
-<div id="cap"><div class="c">{c['caption']}</div></div><div id="wm">@websitemaderight</div>
+<div id="cap"><div class="c">{c['caption']}</div></div><div id="wm"><b>WebsiteMadeRight</b> · We build websites for small businesses</div>
 {hook_html}
 <div class="sc" id="s2"><div class="a" id="s2a">{c['problem'][0]}</div><div class="b2" id="s2b">{c['problem'][1]}</div></div>
 <div class="sc" id="s3"><div class="a">{c['solution'][0]}</div><div class="b2">{c['solution'][1]}</div>
-<div id="ph"><div class="scr">{''.join(f'<img src="{s[0]}.jpg">' for s in c['sites'])}</div><div id="chip"></div></div></div>
-<div id="end"><img src="logo.svg"><div class="p">Websites starting<br>from ₹7,999</div><div class="s">Free preview before you pay.</div>
+<div id="ph" style="{'width:%dpx;height:%dpx' % tuple(c['ph']) if c.get('ph') else ''}"><div class="scr">{''.join(f'<img src="{s[0]}.jpg">' for s in c['sites'])}</div><div id="chip"></div></div></div>
+<div id="ov" style="position:absolute;left:0;right:0;top:730px;text-align:center;opacity:0"><span style="display:inline-block;background:#10231F;color:#fff;font-size:76px;font-weight:700;padding:30px 60px;border-radius:40px;box-shadow:0 20px 50px rgba(0,0,0,.3)"></span></div>
+<div id="end"><img src="logo.svg">{(c.get('end_html') or '<div class="p">We build websites<br>for small businesses.</div>') if c.get('kind')=='funny' else '<div class="p">Websites starting<br>from ₹7,999</div><div class="s">Free preview before you pay.</div>'}
 <div class="k">{c['hook']}</div><div class="tag">{c['hook_sub']}</div></div>
 <div id="cover"><div class="e">{c['cover'][0]}</div><div class="h">{c['cover'][1]}</div><div class="w">WebsiteMadeRight</div></div>
 <script>
-const MODE="{c['mode']}", S={msgs}, SITES={sites}, T2={t2}, T3={t3}, T4={t4};
+const TL={c.get("typ_lead",0.7)}, OV={json.dumps(c.get("overlay") or [999,0,""], ensure_ascii=False)}, STEP={STEP}, SCR={SCR}, MODE="{c['mode']}", S={msgs}, SITES={sites}, T2={t2}, T3={t3}, T4={t4};
 const box=document.getElementById('msgs');
 const typing=document.createElement('div');typing.id='typing';typing.innerHTML='<div class="b"><span class="d"></span><span class="d"></span><span class="d"></span></div>';
-const els=S.map(([t,s,x,c])=>{{const d=document.createElement('div');
+const DR=S.filter(m=>m[1]=='draft');const S2=S.filter(m=>m[1]!='draft');
+const els=S2.map(([t,s,x,c])=>{{const d=document.createElement('div');
  if(MODE=='chat'){{d.className='m '+s;d.innerHTML=`<div class="b">${{x}}<span class="t">${{c}}${{s=='out'?'<span class="tk">✓✓</span>':''}}</span></div>`;}}
- else{{d.className='n';d.innerHTML=`<div class="ic">💬</div><div class="tx"><b>${{s}} · now</b>${{x}}</div>`;}}
+ else{{d.className='n';const hi=s.startsWith('Mummy');if(hi)d.style.background='#fff';d.innerHTML=`<div class="ic" style="${{hi?'background:#FF6B8A':''}}">${{hi?'❤️':'💬'}}</div><div class="tx" style="${{hi?'font-size:48px;font-weight:700':''}}"><b>${{s}} · now</b>${{x}}</div>`;}}
  box.appendChild(d);return d}});
 if(MODE=='chat')box.appendChild(typing);
 function ease(p){{p=Math.max(0,Math.min(1,p));return 1-Math.pow(1-p,3)}}
 window.setT=function(t){{
  document.getElementById('cover').style.display=t<0?'flex':'none';
  let ty=false;
- S.forEach(([st,s],i)=>{{const e=els[i];const p=ease((t-st)/0.25);e.style.display=t>=st?'flex':'none';e.style.opacity=p;
+ S2.forEach(([st,s],i)=>{{const e=els[i];const p=ease((t-st)/0.25);e.style.display=t>=st?'flex':'none';e.style.opacity=p;
   e.style.transform=MODE=='chat'?`translateY(${{24*(1-p)}}px) scale(${{0.96+0.04*p}})`:`translateY(${{-40*(1-p)}}px)`;
-  if(MODE=='chat'&&s=='in'&&t>=st-0.7&&t<st&&(i==0||S[i-1][1]=='out'||st-S[i-1][0]>0.8))ty=true;}});
+  if(MODE=='chat'&&s=='in'&&t>=st-TL&&t<st&&(i==0||S2[i-1][1]=='out'||st-S2[i-1][0]>0.8))ty=true;}});
+ if(MODE=='chat'){{const bar=document.querySelector('#bar .in2');let txt='';DR.forEach(([st,s,x,d])=>{{if(t>=st&&t<st+d){{const p=(t-st)/d;const n=Math.floor(x.length*Math.min(1,p/0.55));const k=p<0.75?n:Math.floor(x.length*Math.max(0,1-(p-0.75)/0.2));txt=x.slice(0,k)+(Math.floor(t*3)%2?'|':'');}}}});bar.textContent=txt||'Message';bar.style.color=txt?'#111b21':'#8696a0';}}
  if(MODE=='chat'){{typing.style.display=ty?'flex':'none';box.appendChild(typing);
   typing.querySelectorAll('.d').forEach((d,j)=>d.style.transform=`translateY(${{-8*Math.max(0,Math.sin(t*6-j*0.9))}}px)`);
   const st=document.getElementById('st');st.textContent=ty?'typing…':'online';st.className=ty?'typ':'';}}
@@ -85,9 +91,10 @@ window.setT=function(t){{
  document.getElementById('s2').style.opacity=f(T2,T3+0.6);
  document.getElementById('s2a').style.opacity=ease((t-T2-0.3)/0.4);document.getElementById('s2b').style.opacity=ease((t-T2-1.5)/0.4);
  document.getElementById('s3').style.opacity=f(T3,T4+0.6);
- const imgs=document.querySelectorAll('#ph img');const k=Math.max(0,Math.min(SITES.length-1,Math.floor((t-T3-0.6)/1.15)));
- imgs.forEach((im,i)=>{{im.style.opacity=i==k?1:0;const lt=t-T3-0.6-i*1.15;im.style.transform=`translateY(${{-Math.max(0,Math.min(1.15,lt))*90}}px)`}});
- document.getElementById('chip').textContent=SITES[k][1];
+ const imgs=document.querySelectorAll('#ph img');const k=Math.max(0,Math.min(SITES.length-1,Math.floor((t-T3-0.6)/STEP)));
+ imgs.forEach((im,i)=>{{im.style.opacity=i==k?1:0;const lt=t-T3-0.6-i*STEP;im.style.transform=`translateY(${{-Math.max(0,Math.min(STEP,lt))*SCR}}px)`}});
+ if(SITES.length)document.getElementById('chip').textContent=SITES[k][1];
+ const ov=document.getElementById('ov');ov.firstChild.textContent=OV[2];const op=ease((t-OV[0])/0.25)*(1-ease((t-OV[0]-OV[1])/0.25));ov.style.opacity=op;ov.style.transform=`scale(${{0.8+0.2*op}})`;
  document.getElementById('end').style.opacity=ease((t-T4)/0.4);
 }};
 setT(0);
