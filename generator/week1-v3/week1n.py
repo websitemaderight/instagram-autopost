@@ -148,7 +148,7 @@ dict(audience="Owners pricing a website", message="₹7,999 gets a full Business
 P("w1-07", 24, 8, "Relatable (non-selling)", "",
 [dict(t="team", kicker="To every small business owner", title="One owner.<br>So many jobs.", name="You",
   roles=[("👑", "Founder"), ("📸", "Photographer"), ("🎧", "Customer support"), ("🧮", "Accounts"), ("📦", "Packing"), ("🛵", "Delivery")],
-  punch="We see you. Salute. 🫡", psize=68, hook="Tag an owner who does it all", sig=S)],
+  punch="You are amazing. 🫡", psize=68, hook="Tag an owner who does it all", sig=S)],
 """Founder, photographer, support, accounts, packing, delivery. All before dinner. Salute to every small business owner. 🫡""",
 """Founder, photographer, support, accounts, packing, delivery. All before dinner. Salute to every small business owner. 🫡""",
 "#businessowner #smallbusinesslife #smallbusinessowner",
