@@ -100,7 +100,7 @@ dict(audience="Boutique owners who send photos on WhatsApp", message="Answer 'se
 
 # ---------------- Wed 23 ----------------
 P("w1-05", 23, 8, "Educational (non-selling)", "",
-[dict(t="cover", tag="Save this", title="One product.", accent="Five photos.", size=160, body="The five that answer customers' questions before they message you.", footl="Swipe →", sig=S),
+[dict(t="cover", tag="Save this", kicker="Selling products online or on WhatsApp?", title="5 photos", accent="every product needs.", size=140, body="They answer your customers' questions before they even message you.", footl="Swipe →", sig=S),
  dict(t="tip", page="1 / 5", n="1", title="The front, in daylight.", body="Near a window, no flash. True colour means fewer “असली colour कैसा है?” messages.", swipe="Swipe →", sig=S),
  dict(t="tip", page="2 / 5", n="2", title="The close-up.", body="Embroidery, stones, stitching, texture. The detail is what they're paying for.", swipe="Swipe →", sig=S),
  dict(t="tip", page="3 / 5", n="3", title="Worn or in use.", body="On a hand, a person or a table, so they can picture it in their life.", swipe="Swipe →", sig=S),
@@ -118,7 +118,7 @@ Save this for your next photo session. Five photos per product answers the usual
 On a website, every product gets its own page with all its photos together, so the answers are there before anyone asks. """ + PREVIEW_FB,
 "#productphotography #smallbusinesstips #boutiquebusiness #jewellerybusiness",
 dict(audience="Owners who sell products (boutiques, jewellers, gifts)", message="Five photos per product answer most customer questions.",
-  words="One product. Five photos. (4)", link="Product pages on a website keep all photos together", feature="None (tip)", dm="None (no keyword; engagement ask)",
+  words="5 photos every product needs. (5)", link="Product pages on a website keep all photos together", feature="None (tip)", dm="None (no keyword; engagement ask)",
   why="Practical, saveable checklist; each slide has one point and a reason to swipe.", concerns="")),
 
 P("w1-06", 23, 19, "Promotional (selling)", "PRICE",

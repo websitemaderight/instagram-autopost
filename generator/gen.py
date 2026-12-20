@@ -80,6 +80,7 @@ def t_cover(s):  # dark green carousel/statement cover
     return f"""<body style="background:{GREEN};color:#fff">
 <div class="top">{brand(True)}<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">{s.get('tag','Tips')}</span></div>
 <div style="position:absolute;left:72px;right:72px;top:330px">
+ {f'<div style="font-size:40px;font-weight:700;color:#9FEBD0;margin-bottom:28px">{s["kicker"]}</div>' if s.get('kicker') else ''}
  <div class="serif" style="font-size:{s.get('size',132)}px">{s['title']}</div>
  <div class="serif" style="font-size:{s.get('size',132)}px;font-style:italic;color:#9FEBD0">{s.get('accent','')}</div>
  <p style="font-size:36px;line-height:1.4;margin-top:48px;opacity:.9;max-width:820px">{s.get('body','')}</p>
