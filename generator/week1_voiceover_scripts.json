@@ -7,24 +7,26 @@
   "voice": "hi-IN-Chirp3-HD-Despina",
   "voice_gender": "female",
   "keyword": "FOOD",
-  "feature": "Takes orders while the shop is closed: banner says it's closed and the order will be prepared after opening; checkout offers delivery slots from opening time (checked 19 Dec 2026).",
-  "hook": "Shop बंद। Order चालू।",
+  "feature": "Takes orders while the shop is closed: banner says 'We're closed now. Your order will be prepared after we open tomorrow at 8:00 am'; Laddu category on the menu; checkout offers delivery slots from opening time (checked 20 Dec 2026).",
+  "hook": "रात 11 बजे। लड्डू नहीं हैं।",
   "shots": [
-   "0-3 s: homepage on a phone, the 'We're closed now' banner",
-   "3-9 s: scroll the menu categories",
-   "9-15 s: open an item, pick a spice level, Add to cart",
-   "15-24 s: checkout: closed notice and the delivery-slot picker (first slot after opening)",
-   "24-32 s: back to homepage, then end card (logo, Get your website built, Comment FOOD)"
+   "0-5 s: phone clock showing 11:00 PM, then the food store homepage with the 'We're closed now' banner",
+   "5-10 s: open the Laddu, Pinni & Patisa category, tap Add on a laddu",
+   "10-16 s: back to the closed banner, highlighted: 'Your order will be prepared after we open tomorrow at 8:00 am'",
+   "16-24 s: checkout: the delivery-slot picker, choosing a morning slot before 10 am",
+   "24-29 s: the order summary with the chosen slot (we stop here; no order is placed)",
+   "29-34 s: end card (logo, Get your website built, Comment FOOD)"
   ],
   "captions": [
-   "Shop बंद है",
-   "Menu खुला है",
-   "Spice level भी",
-   "सुबह का slot",
-   "Order पहले से"
+   "रात के 11 बजे",
+   "लड्डू add किए",
+   "Shop बंद, order चालू",
+   "सुबह का slot चुनिए",
+   "Time पर घर",
+   "ऐसी website चाहिए?"
   ],
-  "text": "रात के साढ़े ग्यारह बजे किसी को गरम हलवा चाहिए, और आपकी shop बंद है। तो order कहाँ जाएगा? इस food store website पर customer menu खोलता है, जो चाहिए add करता है, spice level भी चुन लेता है। Website साफ़ बताती है कि अभी shop बंद है, और order खुलने के बाद बनेगा। Customer अपना delivery slot चुनता है, और सुबह आपके पास order पहले से होता है। Shop बंद रहे, orders नहीं। अपने business के लिए ऐसी website WebsiteMadeRight से बनवाइए। Comment FOOD, हम link भेज देंगे।",
-  "chars": 458
+  "text": "रात के ग्यारह बजे याद आया कि सुबह दस बजे मेहमान आ रहे हैं, और घर में लड्डू नहीं हैं? Order अभी कर दीजिए, ताकि सुबह भूल न जाएँ। Shop अभी बंद है तो क्या हुआ, website पर orders लेना चालू है। सुबह shop खुलते ही आपके order पर काम शुरू हो जाएगा, और वो आपके चुने हुए time पर घर पहुँच जाएगा। अपनी shop के लिए ऐसी website चाहिए? WebsiteMadeRight से बनवाइए। Comment FOOD, हम link भेज देंगे।",
+  "chars": 380
  },
  {
   "id": "w1-v2",
