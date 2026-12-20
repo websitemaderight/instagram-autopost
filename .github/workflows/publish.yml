@@ -29,6 +29,11 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Get the latest publish log
+        # A queued run must see what the run before it just published, or it posts the same thing twice.
+        run: git pull --ff-only origin main
       - name: Publish due posts
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
