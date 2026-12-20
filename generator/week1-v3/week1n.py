@@ -23,7 +23,7 @@ P("w1-01", 21, 8, "Educational (non-selling)", "PREVIEW",
   source="Source: Google Business Profile Help, \"Set special hours\"", swipe="Swipe →", sig=S),
  dict(t="showcase", tag="Template site", title="Your website", accent="says it too.",
   body="Our food store template shows when it's closed and when it opens next.", site="Local food store", shot="food-closed",
-  callout="“We're closed now. Your order will be prepared after we open tomorrow at 8:00 am.”", cy=800, ry=224, rh=100, hook="Comment PREVIEW", sig=S)],
+  callout="“We're closed now. Your order will be prepared after we open tomorrow at 8:00 am.”", cy=800, ry=224, rh=100, hook="Save this for next time 📌", sig=S)],
 """Closing for 1 January, a family wedding or a festival? Two minutes on Google saves your customer a wasted trip. Save this for next time. 📌
 
 Comment PREVIEW for a free preview of your website.""",
@@ -245,8 +245,8 @@ P("w1-12", 26, 19, "Educational (non-selling)", "PREVIEW",
  dict(t="tip", page="1 / 5", n="1", title="A clear title on every page.", body="Like “Bridal lehengas in Jaipur”, not “Home”. It's what Google shows.", swipe="Swipe →", sig=S),
  dict(t="tip", page="2 / 5", n="2", title="Words customers search.", body="“Mithai shop in Karnal”, not “Welcome to our world of sweetness”.", swipe="Swipe →", sig=S),
  dict(t="tip", page="3 / 5", n="3", title="Real text, not photos of text.", body="Google reads typed text far better than a price list photo.", swipe="Swipe →", sig=S),
- dict(t="tip", page="4 / 5", n="4", title="Quick on a phone.", body="Your customers open it on a phone, often on mobile data.", swipe="Swipe →", sig=S),
- dict(t="tip", page="5 / 5", n="5", title="Same details everywhere.", body="Same name, address and phone on your website and your Google profile.", bg="#E7F1E9", hook="Comment PREVIEW", sig=S)],
+ dict(t="tip", page="4 / 5", n="4", title="Opens fast on a phone.", body="Customers tap your link on their phone, often on slow mobile data. If it keeps loading, they leave.", swipe="Swipe →", sig=S),
+ dict(t="tip", page="5 / 5", n="5", title="Same details everywhere.", body="Same name, address and phone on your website and your Google profile.", bg="#E7F1E9", hook="Agree? Give it a ❤️", sig=S)],
 """Nobody can honestly promise you rank number 1 on Google. Anyone who does, ask them how. 🙂
 
 What basic SEO does is simpler: it makes your website easy for Google to read and easy for customers to find by the words they actually type. These five cover the basics. Save this and check them on your own website.
