@@ -142,25 +142,17 @@ dict(audience="Owners pricing a website", message="₹7,999 gets a full Business
   why="Answers the first question every owner has, with the trust details (preview, 50%, ownership).", concerns="")),
 
 # ---------------- Thu 24 ----------------
-P("w1-07", 24, 8, "Funny (non-selling)", "SWEETS",
-[dict(t="receipt", kicker="Bua जी आई थीं। 🎁", shop="MITHAI GHAR", sub="Bill no. 0047 · 24/12",
-  rows=[["Kaju katli 1 kg", "₹1,100"], ["Gift box x2", "₹1,400"], ["Pinni 500 g", "₹450"], ["Discount", "मम्मी ने दिया"]],
-  total="₹2,950", line=["Payment mode", "—"], stamp="PAID: आशीर्वाद", bg="#FFC9B5", hook="Comment SWEETS", sig=S)],
-"""Festive season का हिसाब: sales बढ़ीं, payment… आशीर्वाद में आया। 😄
-
-Every family business has a Bua, a Mama or a neighbour aunty on this bill.
-
-Running a mithai or food business? Comment SWEETS and we'll DM you our mithai and food template website, where customers browse the menu and order on their own.""",
-"""Festive season का हिसाब: sales बढ़ीं, payment… आशीर्वाद में आया। 😄
-
-Every family business has a Bua, a Mama or a neighbour aunty on this bill.
-
-Running a mithai or food business? Here's our mithai and food template website, where customers browse the menu and order on their own: https://localfoodstore.websitemaderight.com""",
-"#mithai #sweetshop #familybusiness #festiveseason",
-dict(audience="Sweet shop and family business owners", message="Family customers pay in blessings.",
-  words="Kicker 4, stamp 2", link="Signature; caption mentions food template", feature="Menu and ordering on the food template (caption only, checked 19 Dec)", dm="SWEETS: food template link",
-  why="A visual punchline (the stamp) on a familiar object; warm, festive, very shareable with family.", experiment="Hindi (Devanagari) punchline",
-  concerns="Fictional bill, no real shop name.")),
+P("w1-07", 24, 8, "Funny (non-selling)", "",
+[dict(t="team", kicker="Small business edition", title="Meet the team.",
+  roles=["Founder", "Photographer", "Customer support", "Accounts", "Packing", "Delivery follow-up"],
+  punch="Employee of the month?<br>भी आप ही। 🏆", hook="That's you? Give it a ❤️", sig=S)],
+"""Six departments. One person. And no leave policy. 😄""",
+"""Six departments. One person. And no leave policy. 😄""",
+"#businessowner #smallbusinesslife #onemanarmy",
+dict(audience="Every owner who does everything themselves", message="In a small business the whole team is you.",
+  words="Meet the team. (3), punchline 6", link="Signature", feature="None (funny)", dm="None (no keyword; asks for a like)",
+  why="Serious intro to an obvious, warm reveal: every role card carries the same person. Owners tag each other on this kind of post.",
+  experiment="Like ask instead of a keyword", concerns="")),
 
 P("w1-08", 24, 19, "Website demo (selling)", "CATALOGUE",
 [dict(t="showcase", tag="Template site", title="Which Creta?", accent="2020 or 2024?",
