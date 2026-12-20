@@ -316,6 +316,24 @@ def t_howto(s):  # numbered steps, big and saveable
 
 T = dict(chat=t_chat, showcase=t_showcase, cover=t_cover, point=t_point, end=t_end, list=t_list, steps=t_steps, price=t_price, big=t_big, grid=t_grid, bold=t_bold, notes=t_notes, fact=t_fact, tip=t_tip, shutter=t_shutter, receipt=t_receipt, roll=t_roll, poll=t_poll, listing=t_listing, howto=t_howto)
 
+def t_sleep(s):  # photo: owner asleep, phone lock screen filling with orders
+    def n(t,b,ago,o=1):
+        return f'<div style="background:rgba(245,245,247,.86);border-radius:26px;padding:20px 22px;margin-bottom:14px;display:flex;gap:16px;opacity:{o};color:#111"><div style="width:52px;height:52px;border-radius:13px;background:{GREEN};flex:none;display:flex;align-items:center;justify-content:center"><span style="font-size:30px">🛍️</span></div><div style="flex:1"><div style="display:flex;justify-content:space-between;font-size:21px;color:#555"><b style="color:#333">YOUR WEBSITE</b><span>{ago}</span></div><div style="font-size:26px;font-weight:700;margin-top:4px">{t}</div><div style="font-size:24px;margin-top:2px">{b}</div></div></div>'
+    ns="".join(n(*x) for x in s['notes'])
+    return f"""<body style="background:#0b1220;color:#fff">
+<img src="img/sleep.jpg" style="position:absolute;left:-40px;top:0;height:1350px;filter:brightness(.6) saturate(.8)">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,40,.55),rgba(10,18,40,.15) 40%,rgba(8,12,24,.92) 78%)"></div>
+<div style="position:absolute;right:60px;top:70px;width:520px;height:700px;border:12px solid #15171c;border-radius:64px;background:linear-gradient(160deg,#1b2a4a,#0d1426);box-shadow:0 0 120px 30px rgba(140,180,255,.35);overflow:hidden;transform:rotate(4deg)">
+ <div style="text-align:center;margin-top:46px;font-size:26px;opacity:.85">{s.get('date','')}</div>
+ <div style="text-align:center;font-size:120px;font-weight:600;line-height:1;margin-top:4px">{s['time']}</div>
+ <div style="padding:34px 22px 0">{ns}</div></div>
+<div style="position:absolute;left:72px;right:72px;top:860px">
+ <div class="serif" style="font-size:118px">{s['title']}</div>
+ <p style="font-size:36px;line-height:1.35;margin-top:22px;color:#dfe7f5">{s.get('body','')}</p></div>
+<div class="foot" style="color:#fff"><span class="swipe" style="font-size:30px;color:#9FEBD0">{s.get('swipe','')}</span>{sig(s)}</div></body>"""
+
+T['sleep']=t_sleep
+
 def render(slide, path_jpg):
     inner = T[slide['t']](slide)
     body = inner if inner.lstrip().startswith("<body") else f"<body>{inner}</body>"

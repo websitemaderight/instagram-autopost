@@ -6,7 +6,7 @@
   "contact": "+91 98•• ••• •47",
   "caption": "जब customer “last price”<br>पूछे 😅",
   "hook_end": 12.4,
-  "pause": 1.6,
+  "pause": 1.8,
   "msgs": [
    [
     0.6,
@@ -83,7 +83,8 @@
   "cover": [
    "🏷️",
    "“Last price<br>बताओ”"
-  ]
+  ],
+  "end_html": "<div class=\"p\">No more “last price”<br>chats.</div><div class=\"s\">Fixed prices and your own sale offers,<br>right on your website.</div>"
  },
  {
   "id": "w1-r2",
@@ -134,8 +135,8 @@
    ""
   ],
   "sites": [],
-  "hook": "Comment PREVIEW 👇",
-  "hook_sub": "We'll DM you how to get a free website preview.",
+  "hook": "Relatable? Give it a ❤️",
+  "hook_sub": "Merry Christmas from WebsiteMadeRight 🎄",
   "cover": [
    "📱",
    "“25 को<br>खुला है?”"

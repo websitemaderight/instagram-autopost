@@ -62,7 +62,7 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:'Noto Sans','Noto S
 <div class="sc" id="s2"><div class="a" id="s2a">{c['problem'][0]}</div><div class="b2" id="s2b">{c['problem'][1]}</div></div>
 <div class="sc" id="s3"><div class="a">{c['solution'][0]}</div><div class="b2">{c['solution'][1]}</div>
 <div id="ph" style="{'width:%dpx;height:%dpx' % tuple(c['ph']) if c.get('ph') else ''}"><div class="scr">{''.join(f'<img src="{s[0]}.jpg">' for s in c['sites'])}</div><div id="chip"></div></div></div>
-<div id="end"><img src="logo.svg">{'<div class="p">We build websites<br>for small businesses.</div>' if c.get('kind')=='funny' else '<div class="p">Websites starting<br>from ₹7,999</div><div class="s">Free preview before you pay.</div>'}
+<div id="end"><img src="logo.svg">{(c.get('end_html') or '<div class="p">We build websites<br>for small businesses.</div>') if c.get('kind')=='funny' else '<div class="p">Websites starting<br>from ₹7,999</div><div class="s">Free preview before you pay.</div>'}
 <div class="k">{c['hook']}</div><div class="tag">{c['hook_sub']}</div></div>
 <div id="cover"><div class="e">{c['cover'][0]}</div><div class="h">{c['cover'][1]}</div><div class="w">WebsiteMadeRight</div></div>
 <script>

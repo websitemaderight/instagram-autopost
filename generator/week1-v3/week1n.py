@@ -37,24 +37,23 @@ dict(audience="Any local business owner who closes for a day", message="If you c
   why="Opens on a painful moment, gives saveable steps, ends on a website feature that solves the same problem.", source="https://support.google.com/business/answer/6303076",
   concerns="The listing card on slide 1 is a drawing, not a Google screenshot, and carries no Google logo.")),
 
-P("w1-02", 21, 19, "Funny (non-selling)", "PREVIEW",
-[dict(t="shutter", kicker="9:58 PM. शटर आधा नीचे।", title="“बस 2 minute,<br>देखना है।”",
-  punch="11:15 PM:<br>“Online भी मिलता है क्या?”", hook="Comment PREVIEW", sig=S)],
-"""शटर आधा नीचे, lights आधी off, और फिर भी… 😅
+P("w1-02", 21, 19, "Website demo (selling)", "BOUTIQUE",
+[dict(t="sleep", date="Tuesday, 22 December", time="2:14",
+  notes=[("New order", "Mehr velvet suit set · ₹18,500", "now"), ("New order", "Kurta set · ₹2,350", "47m ago", .8), ("New order", "Silk dupatta · ₹1,200", "1h ago", .6)],
+  title="You slept. It sold.", body="Your website keeps taking orders after you close.", swipe="See how →", sig=S),
+ dict(t="showcase", tag="Open 24×7", title="Shutter down.", accent="Checkout open.",
+  body="Customers pick, add to bag and check out on their own. Any hour.", site="The Drape Room", shot="drape-prod-top", hook="Comment BOUTIQUE", sig=S)],
+"""Shutter down. Phone on silent. Orders still coming in. 😴
 
-Every business owner has met this customer. Most of us have been this customer somewhere too.
+Our boutique template takes orders at any hour.""",
+"""Shutter down. Phone on silent. Orders still coming in. 😴
 
-If your collection could stay open online after the shutter comes down, comment PREVIEW and we'll show you what your website could look like.""",
-"""शटर आधा नीचे, lights आधी off, और फिर भी… 😅
-
-Every business owner has met this customer. Most of us have been this customer somewhere too.
-
-Want your collection to stay open online after the shutter comes down? See your website before you pay anything: """ + WA,
-"#businessowner #smallbusinesslife #retaillife",
-dict(audience="Owners of walk-in businesses (boutiques, gift, general stores)", message="The late customer who keeps you open an hour then asks if it's online.",
-  words="Title 5, punchline 6", link="Punchline itself is about buying online; signature does the brand work", feature="None", dm="PREVIEW",
-  why="Serious setup to absurd reversal, a moment every owner has lived; the last line lands the website link without a pitch.",
-  experiment="Hindi (Devanagari) punchline", concerns="")),
+Our boutique template takes orders at any hour: https://clothingstore.websitemaderight.com""",
+"#boutique #onlinestore #businessowner",
+dict(audience="Boutique and clothing owners who close at night", message="A website keeps taking orders while you sleep.",
+  words="You slept. It sold. (4)", link="Slide 2 shows our boutique template's add to bag and checkout", feature="The Drape Room: add to bag, cart, checkout (checked 18-20 Dec; payment gateway coming, Anu allows full ordering claim)", dm="BOUTIQUE: boutique template link",
+  why="One picture tells the whole story: owner asleep, phone filling with orders. Idea from Anu.",
+  experiment="Real photo with a phone overlay", concerns="Order notifications are illustrative; the photo is a free Unsplash image, face not visible.")),
 
 # ---------------- Tue 22 ----------------
 P("w1-03", 22, 8, "Website demo (selling)", "SALON",
@@ -99,13 +98,13 @@ dict(audience="Boutique owners", message="Everything in the shop is 'kept aside'
   experiment="English punchline", concerns="")),
 
 # ---------------- Wed 23 ----------------
-P("w1-05", 23, 8, "Educational (non-selling)", "PREVIEW",
+P("w1-05", 23, 8, "Educational (non-selling)", "",
 [dict(t="cover", tag="Save this", title="One product.", accent="Five photos.", size=160, body="The five that answer customers' questions before they message you.", footl="Swipe →", sig=S),
  dict(t="tip", page="1 / 5", n="1", title="The front, in daylight.", body="Near a window, no flash. True colour means fewer “असली colour कैसा है?” messages.", swipe="Swipe →", sig=S),
  dict(t="tip", page="2 / 5", n="2", title="The close-up.", body="Embroidery, stones, stitching, texture. The detail is what they're paying for.", swipe="Swipe →", sig=S),
  dict(t="tip", page="3 / 5", n="3", title="Worn or in use.", body="On a hand, a person or a table, so they can picture it in their life.", swipe="Swipe →", sig=S),
  dict(t="tip", page="4 / 5", n="4", title="Something for size.", body="A hand, a coin or a ruler beside it. Fewer “कितना बड़ा है?” questions.", swipe="Swipe →", sig=S),
- dict(t="tip", page="5 / 5", n="5", title="The back or inside.", body="They'll ask about it anyway. Show it once.", bg="#E7F1E9", hook="Comment PREVIEW", sig=S)],
+ dict(t="tip", page="5 / 5", n="5", title="The back or inside.", body="They'll ask about it anyway. Show it once.", bg="#E7F1E9", hook="Save this for later 📌", sig=S)],
 """Most product questions in your DMs are really photo questions. "Back side?" "Asli colour?" "Size?"
 
 Save this for your next photo session. Five photos per product answers the usual ones.
@@ -118,7 +117,7 @@ Save this for your next photo session. Five photos per product answers the usual
 On a website, every product gets its own page with all its photos together, so the answers are there before anyone asks. """ + PREVIEW_FB,
 "#productphotography #smallbusinesstips #boutiquebusiness #jewellerybusiness",
 dict(audience="Owners who sell products (boutiques, jewellers, gifts)", message="Five photos per product answer most customer questions.",
-  words="One product. Five photos. (4)", link="Product pages on a website keep all photos together", feature="None (tip)", dm="PREVIEW",
+  words="One product. Five photos. (4)", link="Product pages on a website keep all photos together", feature="None (tip)", dm="None (no keyword; engagement ask)",
   why="Practical, saveable checklist; each slide has one point and a reason to swipe.", concerns="")),
 
 P("w1-06", 23, 19, "Promotional (selling)", "PRICE",
@@ -184,9 +183,9 @@ dict(audience="Owners with many product variants (auto accessories, spares, any 
   dm="CATALOGUE: catalogue template link", why="Opens on the exact question customers ask; shows a feature most catalogues don't have.", concerns="")),
 
 # ---------------- Fri 25 ----------------
-P("w1-09", 25, 8, "Interactive (non-selling)", "PREVIEW",
+P("w1-09", 25, 8, "Interactive (non-selling)", "",
 [dict(t="bold", bg="#9FEBD0", kicker="Fill in the blank", title="“भैया, थोड़ा<br><span style='display:inline-block;width:330px;border-bottom:12px solid #10231F;height:90px;vertical-align:baseline'></span> करो।”", size=120,
-  body="Business owners, you already know the answer. 😄", emoji="✍️", hook="Comment PREVIEW", sig=S)],
+  body="Business owners, you already know the answer. 😄", emoji="✍️", hook="Your answer in the comments 👇", sig=S)],
 """Merry Christmas! Quick one for every business owner. 🎄
 
 Fill in the blank in the comments. We'll guess the most popular answer already, but surprise us.
@@ -198,7 +197,7 @@ Fill in the blank in the comments. We'll guess the most popular answer already, 
 
 Want a free preview of your own website? """ + WA,
 "#businessowner #smallbusinesslife #shopkeeper",
-dict(audience="All owners", message="The line every owner hears: thoda ___ karo.", words="5", link="Signature", feature="None", dm="PREVIEW",
+dict(audience="All owners", message="The line every owner hears: thoda ___ karo.", words="5", link="Signature", feature="None", dm="None (no keyword; engagement ask)",
   why="Zero-effort comment prompt with an answer everyone knows; good for comments on a slow holiday morning.", concerns="")),
 
 P("w1-10", 25, 19, "Funny (non-selling)", "JEWELLERY",
@@ -263,10 +262,10 @@ dict(audience="Owners who've heard 'SEO' and don't know what it means", message=
   why="Demystifies a word every agency throws around; honest about rankings, which builds trust.", concerns="")),
 
 # ---------------- Sun 27 ----------------
-P("w1-13", 27, 8, "Interactive (non-selling)", "PREVIEW",
+P("w1-13", 27, 8, "Interactive (non-selling)", "",
 [dict(t="poll", kicker="Business owners, be honest", title="Which is harder?",
   opts=["Getting the real colour in a photo", "Pricing something brand new", "Taking a whole Sunday off", "Remembering who asked for what"],
-  hook="Comment PREVIEW", sig=S)],
+  hook="Comment A, B, C or D 👇", sig=S)],
 """Sunday question. Comment A, B, C or D. 👇
 
 We think C wins, but we've been wrong before.
@@ -279,7 +278,7 @@ We think C wins, but we've been wrong before.
 Want a free preview of your own website? """ + WA,
 "#businessowner #smallbusinesslife #entrepreneurindia",
 dict(audience="All owners", message="Pick the hardest everyday part of running a business.", words="Which is harder? (3)", link="Signature", feature="None",
-  dm="PREVIEW", why="Easy one-letter answer, every option relatable; Sunday morning is a good time for light comments.", concerns="")),
+  dm="None (no keyword; engagement ask)", why="Easy one-letter answer, every option relatable; Sunday morning is a good time for light comments.", concerns="")),
 
 P("w1-14", 27, 19, "Promotional (selling)", "PRICE",
 [dict(t="price", tag="Plans", title="Which plan", accent="fits you?", body="Pick by what your customers need to do.",
