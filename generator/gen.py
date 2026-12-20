@@ -72,7 +72,7 @@ def t_showcase(s):
  <div style="margin-top:36px;font-size:26px;color:#5c6b66">Template website<br><b style="color:{INK};font-size:30px">{s['site']}</b></div>
 </div>
 <div style="position:absolute;right:-40px;top:150px;width:520px;height:1010px;background:{MINT};border-radius:60px 0 0 60px"></div>
-<div class="phone" style="right:70px;top:190px;width:440px;height:880px"><img src="{shot(s['shot'])}"></div>
+<div class="phone" style="right:{s.get('px',70)}px;top:{s.get('pt',190)}px;width:{s.get('pw',440)}px;height:{s.get('phh',880)}px"><img src="{shot(s['shot'])}"></div>
 {f'<div style="position:absolute;left:580px;top:{s.get("ry",228)}px;width:420px;height:{s.get("rh",80)}px;border:7px solid #FFB800;border-radius:16px"></div><div style="position:absolute;left:72px;top:{s.get("cy",800)}px;width:466px;background:#FFD66E;color:#10231F;border-radius:22px;padding:22px 28px;font-size:30px;font-weight:700;line-height:1.3;box-shadow:0 14px 30px rgba(16,35,31,.15)">{s["callout"]}</div>' if s.get('callout') else ''}
 {foot(s)}"""
 

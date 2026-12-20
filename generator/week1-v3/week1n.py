@@ -155,10 +155,13 @@ dict(audience="Every owner who does everything themselves", message="In a small 
   experiment="Like ask instead of a keyword", concerns="")),
 
 P("w1-08", 24, 19, "Website demo (selling)", "CATALOGUE",
-[dict(t="showcase", tag="Template site", title="Which Creta?", accent="2020 or 2024?",
-  body="Customers type their car and pick the exact model.", site="SKI Automotive Accessories", shot="ski-type", swipe="Swipe →", sig=S),
- dict(t="showcase", tag="Template site", title="Then browse", accent="for that car.",
-  body="The whole range, with their car already selected.", site="SKI Automotive Accessories", shot="ski-creta", hook="Comment CATALOGUE", sig=S)],
+[dict(t="cover", tag="Product catalogue", kicker="Still sending a PDF catalogue?", title="We turn it into", accent="a website.", size=140,
+  body="Customers find the product themselves. Their enquiry lands on your WhatsApp.", footl="See how →", sig=S),
+ dict(t="showcase", tag="Step 1", title="They find", accent="the product.",
+  body="Customers pick their car and browse your whole range. No PDF to download.", site="SKI Automotive Accessories", shot="ski-creta", swipe="Swipe →", sig=S),
+ dict(t="showcase", tag="Step 2", title="They enquire", accent="on WhatsApp.",
+  body="One tap. The product, code, colour and price are already typed in.", site="SKI Automotive Accessories", shot="ski-enq",
+  px=44, pt=330, pw=470, phh=640, callout="On your WhatsApp: “Hello! I'm interested in 7D premium mats, code 7DM 42, for CRETA (2024)…”", cy=700, ry=868, rh=56, hook="Comment CATALOGUE", sig=S)],
 """“भाई, ये मेरी गाड़ी में आएगा?” The most asked question in car accessories.
 
 On our product catalogue template, SKI Automotive Accessories, customers start with their car: type the model, pick the exact generation, and browse the range with that car selected. When they're ready, Chat on WhatsApp is one tap away.
@@ -171,9 +174,9 @@ On our product catalogue template, SKI Automotive Accessories, customers start w
 Try it: https://automotivestore.websitemaderight.com
 """ + PREVIEW_FB,
 "#caraccessories #automotivebusiness #productcatalogue",
-dict(audience="Owners with many product variants (auto accessories, spares, any big catalogue)", message="Customers find products by their car model.",
-  words="Which Creta? 2020 or 2024? (5)", link="Shown on our catalogue template", feature="Car model search with generations, vehicle-selected catalogue, Chat on WhatsApp (checked 19 Dec)",
-  dm="CATALOGUE: catalogue template link", why="Opens on the exact question customers ask; shows a feature most catalogues don't have.", concerns="")),
+dict(audience="Owners with many product variants (auto accessories, spares, any big catalogue)", message="We turn your catalogue into a website, and enquiries land on your WhatsApp.",
+  words="We turn it into a website. (6)", link="Shown on our catalogue template", feature="SKI: vehicle-selected catalogue; Enquire on WhatsApp opens a prefilled message with product, code, car, colour, quantity and MRP; the customer taps send (checked 20 Dec)",
+  dm="CATALOGUE: catalogue template link", why="Says the offer in the first slide, then proves it in two steps on a real template.", concerns="")),
 
 # ---------------- Fri 25 ----------------
 P("w1-09", 25, 8, "Interactive (non-selling)", "",
