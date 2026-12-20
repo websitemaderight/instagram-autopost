@@ -265,7 +265,7 @@ dict(audience="Owners who've heard 'SEO' and don't know what it means", message=
 # ---------------- Sun 27 ----------------
 P("w1-13", 27, 8, "Interactive (non-selling)", "",
 [dict(t="poll", kicker="Business owners, be honest", title="Which is harder?",
-  opts=["Getting the real colour in a photo", "Pricing something brand new", "Taking a whole Sunday off", "Remembering who asked for what"],
+  opts=["Getting the real product colour in a photo", "Deciding the price of something brand new", "Taking a whole Sunday off", "Remembering who ordered what"],
   hook="Comment A, B, C or D 👇", sig=S)],
 """Sunday question. Comment A, B, C or D. 👇
 
