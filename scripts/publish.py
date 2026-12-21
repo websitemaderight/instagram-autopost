@@ -90,15 +90,26 @@ def publish(ig_id, post):
             params["audio_name"] = post["audio_name"]
         if post.get("cover"):
             params["cover_url"] = f"{BASE}/media/{post['cover']}"
-        if post.get("ai_label"):
-            # Meta's self-disclosure flag ("AI info" label). Can only be set here, not after publishing.
-            try:
-                cid = call("POST", f"{ig_id}/media", is_ai_generated="true", **params)["id"]
-            except RuntimeError as e:
-                print(f"WARNING: {post['id']}: AI label rejected, posting without it; add the label by hand in the app. {e}")
-                cid = call("POST", f"{ig_id}/media", **params)["id"]
-        else:
-            cid = call("POST", f"{ig_id}/media", **params)["id"]
+        def create(params):
+            if post.get("ai_label"):
+                # Meta's self-disclosure flag ("AI info" label). Can only be set here, not after publishing.
+                try:
+                    return call("POST", f"{ig_id}/media", is_ai_generated="true", **params)["id"]
+                except RuntimeError as e:
+                    if "2207081" in str(e):
+                        raise
+                    print(f"WARNING: {post['id']}: AI label rejected, posting without it; add the label by hand in the app. {e}")
+            return call("POST", f"{ig_id}/media", **params)["id"]
+        try:
+            cid = create(params)
+        except RuntimeError as e:
+            # 2207081: account doesn't qualify for Trial Reels yet. Anu (2026-12-21): post a normal Reel instead.
+            if "trial_params" not in params or "2207081" not in str(e):
+                raise
+            print(f"NOTE: {post['id']}: Trial Reels not available for this account yet, posting as a normal Reel")
+            params.pop("trial_params")
+            params["share_to_feed"] = "true"
+            cid = create(params)
         wait_ready_slow(cid)
         return call("POST", f"{ig_id}/media_publish", creation_id=cid)["id"]
     urls = [f"{BASE}/media/{img}" for img in post["images"]]
