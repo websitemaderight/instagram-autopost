@@ -7,7 +7,7 @@ Env:
   MEDIA_BASE_URL   public URL where docs/media is served (GitHub Pages)
   GRAPH_VERSION    optional, default v25.0
   DRY_RUN          "1" to only print what would be posted
-  MAX_POSTS        optional cap per run, default 1
+  MAX_POSTS        optional cap per platform per run, default 4 (lets missed posts catch up in one run)
   FB_PAGE_ID       optional Facebook Page id; with FB_PAGE_TOKEN, also posts to the Page
   FB_PAGE_TOKEN    long-lived Page access token (GitHub secret)
 """
@@ -29,7 +29,7 @@ FB_TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
 BASE = os.environ.get("MEDIA_BASE_URL", "").rstrip("/")
 DRY = os.environ.get("DRY_RUN") == "1"
-MAX = int(os.environ.get("MAX_POSTS", "1"))
+MAX = int(os.environ.get("MAX_POSTS", "4"))
 
 
 # Instagram and Facebook use separate tokens and are not linked to each other.
