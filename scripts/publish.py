@@ -235,10 +235,11 @@ def main():
                 media_id = publish(ig_id, p) if pl == "instagram" else publish_fb(p)
                 log.append(dict(id=p["id"], platform=pl, media_id=media_id, published_at=datetime.now(timezone.utc).isoformat()))
                 print("published", p["id"], "to", pl, media_id)
-            except Exception as e:  # stop this platform for this run, carry on with the others
+            except Exception as e:
                 print("FAILED", p["id"], pl, e, file=sys.stderr)
                 failed = True
-                break
+                if '"code":190' in str(e):  # token problem: nothing else on this platform will work
+                    break
     json.dump(log, open(LOG, "w"), indent=1)
     return 1 if failed else 0
 
