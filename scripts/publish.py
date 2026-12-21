@@ -226,17 +226,19 @@ def main():
         else:
             ig_id = get_ig_id()
     failed = False
-    for p in due[:MAX]:
-        for pl in platforms:
-            if (p["id"], pl) in done or pl not in p.get("platforms", ["instagram", "facebook"]):
-                continue
+    # Each platform gets its own queue, so a failure on one (e.g. an expired
+    # Facebook token) never holds up posts on the other.
+    for pl in platforms:
+        todo = [p for p in due if (p["id"], pl) not in done and pl in p.get("platforms", ["instagram", "facebook"])]
+        for p in todo[:MAX]:
             try:
                 media_id = publish(ig_id, p) if pl == "instagram" else publish_fb(p)
                 log.append(dict(id=p["id"], platform=pl, media_id=media_id, published_at=datetime.now(timezone.utc).isoformat()))
                 print("published", p["id"], "to", pl, media_id)
-            except Exception as e:  # keep going, report failure at the end
+            except Exception as e:  # stop this platform for this run, carry on with the others
                 print("FAILED", p["id"], pl, e, file=sys.stderr)
                 failed = True
+                break
     json.dump(log, open(LOG, "w"), indent=1)
     return 1 if failed else 0
 
