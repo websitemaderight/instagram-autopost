@@ -21,7 +21,7 @@ P("w1-01", 21, 8, "Educational (non-selling)", "PREVIEW",
   steps=["Search <b>my business</b> on Google", "Tap <b>Edit profile</b>, then <b>Business information</b>, then <b>Hours</b>", "Next to <b>Special hours</b>, tap Edit and add the date", "Keep <b>Closed</b> ticked, or set that day's hours. Save."],
   note="For 1 January, a family wedding, a festival or a day off.",
   source="Source: Google Business Profile Help, \"Set special hours\"", swipe="Swipe →", sig=S),
- dict(t="showcase", tag="Template site", title="Your website", accent="says it too.",
+ dict(t="showcase", tag="Built by us", title="Your website", accent="says it too.",
   body="Our food store template shows when it's closed and when it opens next.", site="Local food store", shot="food-closed",
   callout="“We're closed now. Your order will be prepared after we open tomorrow at 8:00 am.”", cy=800, ry=224, rh=100, hook="Save this for next time 📌", sig=S)],
 """Closing for 1 January, a family wedding or a festival? Two minutes on Google saves your customer a wasted trip. Save this for next time. 📌
@@ -57,9 +57,9 @@ dict(audience="Boutique and clothing owners who close at night", message="A webs
 
 # ---------------- Tue 22 ----------------
 P("w1-03", 22, 8, "Website demo (selling)", "SALON",
-[dict(t="showcase", tag="Template site", title="Next free slot?", accent="On the homepage.",
+[dict(t="showcase", tag="Built by us", title="Next free slot?", accent="On the homepage.",
   body="Customers see it the moment they open your salon's website.", site="Salon Appointments", shot="salon-home", swipe="Swipe to book it →", sig=S),
- dict(t="showcase", tag="Template site", title="Pick a stylist.", accent="Booked.",
+ dict(t="showcase", tag="Built by us", title="Pick a stylist.", accent="Booked.",
   body="Date, time and stylist in under a minute. They pay at the salon after the visit.", site="Salon Appointments", shot="salon-book", hook="Comment SALON", sig=S)],
 """“कल 4 बजे free हो?” is one message you can stop answering.
 
@@ -87,7 +87,7 @@ P("w1-04", 25, 19, "Website demo (selling)", "BOUTIQUE",
   title="Photo. Price.", accent="Repeat.", swipe="There's an easier way →", sig=S),
  dict(t="bio", tag="The easier way", title="One link", accent="in your bio.", name="Your Boutique", bio="Occasion wear · New designs every week",
   link="yourboutique.com", ct=350, swipe="Tap →", sig=S),
- dict(t="showcase", tag="Template site", title="New arrivals.", accent="All in one place.",
+ dict(t="showcase", tag="Built by us", title="New arrivals.", accent="All in one place.",
   body="Every new piece with its photo, price and sizes.", site="The Drape Room", shot="drape-new", hook="Comment BOUTIQUE", sig=S)],
 """“New arrivals की photos भेजो” used to mean 30 photos, one by one. Now it's one link. 🔗
 
@@ -220,7 +220,7 @@ dict(audience="Jewellers and anyone who shoots their own products", message="47 
 
 # ---------------- Sat 26 ----------------
 P("w1-11", 26, 19, "Website demo (selling)", "PREVIEW",
-[dict(t="showcase", tag="Template site", title="XS to XXL.", accent="Or made to measure.",
+[dict(t="showcase", tag="Built by us", title="XS to XXL.", accent="Or made to measure.",
   body="Customers pick a ready size or Made to measure, right on the product page.", site="The Drape Room", shot="drape-measure", swipe="Swipe →", sig=S),
  dict(t="end", title="Small details.", accent="Thought through.", body="Sizing like this is built into our boutique websites. Want yours full of useful features? See a free preview first.",
   hook="Comment PREVIEW", sub="WebsiteMadeRight · We build websites for small businesses")],
