@@ -2,7 +2,7 @@
 
 Reels Anu sends as inspiration. The weekly content run reads this file before planning Reels.
 
-- Follow the sample closely (Anu, 21 Dec 2026): recreate similar scenes with our own visuals, keep a similar script reworded for our business, reword the title, and use our own Google voiceover.
+- Stay as close to the sample as we can (Anu, 21 Dec 2026). Match its scene order, pacing, length, layout, caption style, type of hook and type of ending. Recreate similar scenes with our own visuals and branding, reword the script and title for our business, and use our own Google voiceover. Where this differs from our usual Reel style, the sample wins.
 - Never reuse the original's clips, audio, logo or exact lines, and only claim what our template sites really do.
 - A Reel based on a sample still goes through the usual approvals.
 - Notes are in words because links can die. Don't store the videos here.
