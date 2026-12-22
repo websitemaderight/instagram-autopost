@@ -2,7 +2,8 @@
 
 Reels Anu sends as inspiration. The weekly content run reads this file before planning Reels.
 
-- Borrow the format only: the hook type, structure, pacing and look. Never reuse the footage, script, audio, wording, characters or branding.
+- Follow the sample closely (Anu, 21 Dec 2026): recreate similar scenes with our own visuals, keep a similar script reworded for our business, reword the title, and use our own Google voiceover.
+- Never reuse the original's clips, audio, logo or exact lines, and only claim what our template sites really do.
 - A Reel based on a sample still goes through the usual approvals.
 - Notes are in words because links can die. Don't store the videos here.
 - "Results seen" is what was publicly visible on the date given, so we don't treat a sample as proven when it isn't.
@@ -17,6 +18,6 @@ Reels Anu sends as inspiration. The weekly content run reads this file before pl
 - **Structure:** problem (about 4 s), the three steps shown as cards, about 7 s on each step, a quick bonus, one closing line, then logo and one ask.
 - **Look:** one short headline per scene in a bold sans plus italic serif, app-style cards that build piece by piece, a progress bar at the top, backgrounds switching between dark and light, captions in a fixed bar.
 - **Why it could work:** the owner recognises their own business in the first second, the numbered steps and progress bar give a reason to stay, and it is worth saving.
-- **Results seen (21 Dec 2026):** 8 likes and 1 comment; views not visible. Use it for the format, not as a proven viral hit.
+- **Results seen (21 Dec 2026):** 8 likes and 1 comment; views not visible. Not a proven viral hit.
 - **Fits us for:** voiceover Reels that show one template site as a three-step answer for one kind of business.
 - **Used in:** not yet
