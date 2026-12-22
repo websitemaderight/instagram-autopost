@@ -1,6 +1,23 @@
 # Content ideas
 
-Anu adds ideas here, one line each, under the right heading. The weekly content run reads this file, notes the date an idea was used and, once insights arrive, how it did. It never deletes or rewrites Anu's ideas.
+Everything the weekly content run plans from, in one place. It uses unused samples first, then our own ideas, and researches new ones only for the slots left over. After an item is used, it adds our item's id and date, then how it did once insights arrive. It never deletes or rewrites a sample or an idea unless Anu asks.
+
+# 1. Samples and inspiration
+
+**Rule for this part:** a Reel or post Anu sends is saved here as soon as it arrives. Anything we make from it still goes through the usual approvals.
+
+- Stay as close to the sample as we can (Anu, 21 Dec 2026). For a Reel, match its scene order, pacing, length, layout, caption style, type of hook and type of ending. For a post, match its slide order and count, layout, text style, type of headline and type of ending. Recreate similar scenes with our own visuals and branding, reword the script and title for our business, and use our own Google voiceover in Reels. Where this differs from our usual style, the sample wins.
+- Never reuse the original's clips, images, audio, logo or exact lines, and only claim what the sites we built really do.
+- Write notes in words because links can die. Don't store the videos here.
+- Each entry has: link and creator, date sent, what it is, hook, structure, look, why it could work, results seen (what was publicly visible that day), what it fits us for, used in.
+
+## Sample Reels
+
+## Sample posts
+
+# 2. Our own ideas
+
+**Rule for this part:** an idea goes in only after Anu approves its full final entry. One line each, under the right heading.
 
 ## Posts
 
