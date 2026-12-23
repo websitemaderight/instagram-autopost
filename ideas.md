@@ -55,6 +55,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** the "What we build" list in our version of sample 2. A full version needs someone on the team filmed pointing at the list.
 - **Used in:** not yet
 
+### 4. "E-commerce website for ₹25,000" on a laptop at night
+
+- **Link:** https://www.instagram.com/p/DgeGaTjy0uS/ (@smartindia.ai_official, posted 2 Dec 2026)
+- **Sent by Anu:** 23 Dec 2026, with the idea "E-Commerce website for under Rs 30,000", screenshots of some of our websites and a similar track.
+- **What it is:** 45 second Reel. One laptop in a dark room, filmed by hand, scrolling through an online store while the price stays on screen the whole time. Music only.
+- **Hook:** black screen fades up to the glowing laptop, then the title builds line by line: "E-COMMERCE WEBSITE FOR", "₹25,000", "HERE'S WHAT YOU GET!", with a tiny "Demo store shown for illustration".
+- **Structure:** fade in and title (0 to 4 s); slow scroll of the store's home page to the footer (4 to 30 s); product page and its reviews (30 to 39 s); add to cart, the cart slides open (40 to 43 s); fade to black. No spoken or written call to action in the video. Caption: DM "STORE".
+- **Look:** very dark, warm red-brown shadows, bright white screen, lit keyboard, a thumb at the trackpad. White wide capitals with the price large in gold and a thin gold line under it.
+- **Audio:** original audio, chilled electronic. A soft chord fades in for 2 s, then a steady beat at 120 beats a minute from about 2.1 s: a deep kick on every beat, a crisp clap on every second beat, a low bass note that changes every 2 s, and soft, warm keys. It stays the same to the end.
+- **Why it could work:** the price is clear from the first seconds, which most agencies hide, and people see exactly what they would get.
+- **Results seen (23 Dec 2026):** 3 weeks old, about 20 likes and 2 comments, so it isn't proven.
+- **Fits us for:** the Online Store plan (from ₹29,999). Show only sites we built that take orders: The Drape Room, Mithai & More and MyNewFrames. Aurelle and SKI Automotive take enquiries, so leave them out.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
