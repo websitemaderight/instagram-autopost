@@ -334,6 +334,21 @@
   "approved": true
  },
  {
+  "id": "w2-r3",
+  "publish_at": "2026-12-30T19:00:00+05:30",
+  "type": "Short Reel (selling)",
+  "format": "reel",
+  "video": "w2-r3.mp4",
+  "cover": "w2-r3-cover.jpg",
+  "trial": true,
+  "ai_label": true,
+  "audio_name": "WebsiteMadeRight original",
+  "caption": "An online store where customers can browse, order and check out, even while you’re busy with someone else.\n\nComment PRICE to see all three plans.\n\n#WebsiteMadeRight #SmallBusiness #EcommerceWebsite #OnlineStore #SellOnline",
+  "caption_fb": "An online store where customers can browse, order and check out, even while you’re busy with someone else.\n\nSee all three plans: https://websitemaderight.com\n\n#WebsiteMadeRight #SmallBusiness #EcommerceWebsite #OnlineStore #SellOnline",
+  "keyword": "PRICE",
+  "approved": true
+ },
+ {
   "id": "w2-r2",
   "publish_at": "2027-01-01T19:00:00+05:30",
   "type": "Short Reel (selling)",
