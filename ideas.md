@@ -125,6 +125,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** any offer that answers a buyer's worry, such as the free preview before paying. Don't copy the ₹80,000 to ₹1,00,000 claim, 3 days, 1,000+ websites, daily sales in lakhs or the money-back guarantee, because we can't claim them.
 - **Used in:** not yet
 
+### 9. "₹25,000 for a website?" in moving text
+
+- **Link:** https://www.instagram.com/p/Df87_JSRH0i/ (@sitezycreations.ai, posted 20 Nov 2026)
+- **Sent by Anu:** 23 Dec 2026, as a sample for a voiceover Reel. The content can change to fit what we offer.
+- **What it is:** 54 second voiceover Reel in Hinglish made only of moving text and simple shapes. No people, photos or websites.
+- **Hook:** "₹25,000" lands very large, then a line strikes it out: an agency asked this much for a website? (0 to 4 s).
+- **Structure:** two bars compare the agency's price with the real cost of domain and hosting (4 to 12 s); "we build your website" with three joined boxes, Brief, Design, Live, then 3 days (12 to 18 s); full package price, paid once, then four ticked items and the renewal in small print (18 to 28 s); a counter runs up to 40+ projects (29 to 34 s); bars again, agency against us, "5x cheaper, same quality" (35 to 42 s); three kinds of business stacked up, then DM "WEBSITE" on a solid button (43 to 54 s). No logo end card.
+- **Look:** near-black background with a faint grid, heavy white sans, one orange accent for prices, bars and ticks, tiny typewriter-style labels. One idea per screen, words appearing as they are spoken.
+- **Audio:** a female voice (original audio), nothing else that stands out.
+- **Why it could work:** the price is the picture, so it is clear with the sound off, and every screen makes one point.
+- **Results seen (23 Dec 2026):** a month old, 1,294 views, 62 likes and 2 comments, on an account with 20 followers, so it isn't proven.
+- **Fits us for:** explaining our three plans and starting prices. Don't copy the agency price or "markup" claim, 3 days, one-time payment, 40+ projects or "5x cheaper", because we can't claim them.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
