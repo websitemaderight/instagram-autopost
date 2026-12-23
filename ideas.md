@@ -41,6 +41,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** a short introduction to WebsiteMadeRight with a boutique, food and jewellery website we built. Needs a real photo (Anu or someone on the team), or a photo without a face.
 - **Used in:** not yet
 
+### 3. Services list on a wall, ticked one by one
+
+- **Link:** https://www.instagram.com/p/Daxrx0IPtCD/ (@webraptorsoftwares, posted 14 July 2026)
+- **Sent by Anu:** 23 Dec 2026, for the way its lines get ticked.
+- **What it is:** 7.5 second Reel for a web and marketing agency. "OUR SERVICES" is lettered on an office wall with four lines; a person walks in, points at each line and it gets ticked.
+- **Hook:** the full list is on the wall from the first frame, with the person walking in from the left.
+- **Structure:** walk in (0 to 1.2 s); point at a line, its tick appears, about 1 to 1.3 s per line (1.3 to 6 s); smile at the camera; end card with logo, "Ready to grow your business?", "Comment the service you need" and WhatsApp (6.6 to 7.5 s).
+- **Look:** bright office, cream wall, wood panel with a light strip. Black condensed capitals with a small icon per line. Ticks are orange and look hand-drawn, to the left of each line. The camera moves in slowly.
+- **Audio:** a known tune (Boney M., "Rasputin", instrumental). Not ours to use.
+- **Why it could work:** the viewer waits for the next tick, and it explains everything they offer in 6 seconds.
+- **Results seen (23 Dec 2026):** 238 likes and 120 comments, some of them spam and some asking for a website.
+- **Fits us for:** the "What we build" list in our version of sample 2. A full version needs someone on the team filmed pointing at the list.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
