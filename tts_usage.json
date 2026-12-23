@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 2832,
+      "chars": 3378,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -48,6 +48,13 @@
           "id": "w1-v2",
           "voice": "Orus",
           "chars": 472,
+          "try": 1
+        },
+        {
+          "at": "2026-12-23T11:54:48+05:30",
+          "id": "w3-v1",
+          "voice": "Puck",
+          "chars": 546,
           "try": 1
         }
       ]
