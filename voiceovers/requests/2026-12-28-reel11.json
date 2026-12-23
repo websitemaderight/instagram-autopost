@@ -1,0 +1,47 @@
+[
+ {
+  "id": "r11-01",
+  "voice": "Charon",
+  "text": "Browser में website के नाम के पास ये छोटा सा ताला देखा है? इसका मतलब क्या है?"
+ },
+ {
+  "id": "r11-02",
+  "voice": "Charon",
+  "text": "इसका मतलब है, SSL चालू है। यानी आपके phone और website के बीच की बात private है।"
+ },
+ {
+  "id": "r11-03",
+  "voice": "Charon",
+  "text": "SSL के बिना, आपका message एक postcard जैसा है। रास्ते में कोई और भी पढ़ सकता है।"
+ },
+ {
+  "id": "r11-04",
+  "voice": "Charon",
+  "text": "SSL के साथ, वही message बंद लिफ़ाफ़े में जाता है।"
+ },
+ {
+  "id": "r11-05",
+  "voice": "Charon",
+  "text": "पर एक बात याद रखिए। ताला ये नहीं बताता कि business असली है। नकली website पर भी ताला हो सकता है।"
+ },
+ {
+  "id": "r11-06",
+  "voice": "Charon",
+  "text": "और आजकल कई browsers ताला दिखाते ही नहीं। तो बस ये देखिए, address के पास “Not secure” तो नहीं लिखा?"
+ },
+ {
+  "id": "r11-07",
+  "voice": "Charon",
+  "text": "अपनी website भी अभी खोलकर देख लीजिए।"
+ },
+ {
+  "id": "r11-08",
+  "voice": "Charon",
+  "text": "हमारी बनाई websites देखने के लिए comment कीजिए BOUTIQUE, SALON या FOOD।"
+ },
+ {
+  "id": "r11-09",
+  "voice": "Charon",
+  "text": "WebsiteMadeRight में हम small businesses के लिए websites बनाते हैं।"
+ }
+]
