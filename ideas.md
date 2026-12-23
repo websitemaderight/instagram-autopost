@@ -187,4 +187,26 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 - Guess the business (interactive short Reel, about 12 to 15 s, no voiceover, no price, Trial Reel). Opens straight on a light-mode WhatsApp chat on a phone, "Guess the business 👇" at the top from the first second. Three customer messages, about 3 s each: "typing…" shows, the words type out, the bubble pops in. Then a 2 s pause with "Guess करो 👀" over the chat. End card (about 3 s): logo, signature, "Comment SALON to see a salon website we can build you." Salon: "आज party makeup का time है क्या?" / "Threading के साथ facial हो जाएगा?" / "Sunday को कितने बजे खुलेगा salon?" Clothing: "ये kurti M size में है?" / "Same outfit maroon में मिलेगा?" / "Dupatta साथ में आएगा?" (end card and caption use BOUTIQUE, "a boutique website"). Artificial jewellery: "ये set काला तो नहीं पड़ेगा?" / "Matching earrings भी हैं?" / "इन earrings का price क्या है?" (JEWELLERY, "a jewellery website"; use only once the artificial jewellery site is live). Caption ends: "Tired of typing the same answers? Comment SALON to see a salon website we can build you." (keyword matches the business). Sound: soft keyboard typing while "typing…" shows, a message ding as each bubble lands, our own sounds made in code, no music. Still readable on mute. No customer names or numbers. One business per Reel, never two in a row.
 
+- Educational Reels, style for all ten below (approved by Anu, 23 Dec 2026): short Reels with one topic each, one everyday example, simple words and big text on a plain branded background. No price and no selling, and SEO is never shown as a promise of Google rankings. Each ends with our logo and its series' closing line.
+
+- Included in every plan: SSL. "Why do some websites say 'Not secure'?" / "Without SSL, details travel like a postcard. Ours are sealed." End: logo, "Comment PREVIEW to see a website with this included." Being made as Reel 11 (its script and ending have their own approved wording), so don't make it again.
+
+- Included in every plan: SEO. "How does Google know what you sell?" / "Like a clear signboard, so Google can read your business." End: logo, "Comment PREVIEW to see a website with this included."
+
+- Included in every plan: Hosting. "Where does your website actually live?" / "Like rent for your business space. With us, standard hosting is free." End: logo, "Comment PREVIEW to see a website with this included."
+
+- Included in every plan: Domain. "Who owns your website's address?" / "Registered in your name, like your business's own board." End: logo, "Comment PREVIEW to see a website with this included."
+
+- Included in every plan: Speed. "Why do some websites open so slowly?" / "Heavy photos are like a heavy suitcase. We pack yours light." End: logo, "Comment PREVIEW to see a website with this included."
+
+- Helping owners decide: Instagram or website. "Instagram or a website: which do you need?" / "Instagram is your shop window. Your website is the full store." End: logo, "Comment PREVIEW to see your future website."
+
+- Helping owners decide: Catalogue or online store. "Do customers need to pay on your website?" / "Yes? Online store. Only want enquiries? A catalogue is enough." End: logo, "Comment PREVIEW to see your future website."
+
+- Helping owners decide: WhatsApp button. "What happens when a customer taps WhatsApp?" / "Your chat opens. Like a doorbell, straight to you." End: logo, "Comment PREVIEW to see your future website."
+
+- Helping owners decide: Domain, hosting and website. "Domain, hosting, website: what's the difference?" / "Domain is the address. Hosting is the land. Website is the building." End: logo, "Comment PREVIEW to see your future website."
+
+- Helping owners decide: Support renewal. "Do you have to renew website support?" / "No, it's optional. Your website stays online while your domain is renewed." End: logo, "Comment PREVIEW to see your future website."
+
 ## Stories
