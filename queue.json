@@ -318,5 +318,34 @@
   "caption_fb": "Choose your website by what your customers need to do. Free preview before you pay.\n\nDetails: https://websitemaderight.com\nFree preview: https://wa.me/919467280004\n\n#websitedesign #websiteforbusiness #onlinestore #WebsiteMadeRight #smallbusiness #websitedesign #localbusiness",
   "keyword": "PRICE",
   "approved": true
+ },
+ {
+  "id": "w2-r1",
+  "publish_at": "2026-12-28T19:00:00+05:30",
+  "type": "Short Reel (selling)",
+  "format": "reel",
+  "video": "w2-r1.mp4",
+  "cover": "w2-r1-cover.jpg",
+  "trial": true,
+  "audio_name": "WebsiteMadeRight original",
+  "caption": "Every website in this video is one we built. Which one is closest to your business?\n\nComment PREVIEW to see how to get a free preview of yours.\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #OnlineStore #BusinessWebsite",
+  "caption_fb": "Every website in this video is one we built. Which one is closest to your business?\n\nGet a free preview of yours before you pay: https://websitemaderight.com\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #OnlineStore #BusinessWebsite",
+  "keyword": "PREVIEW",
+  "approved": true
+ },
+ {
+  "id": "w2-r2",
+  "publish_at": "2027-01-01T19:00:00+05:30",
+  "type": "Short Reel (selling)",
+  "format": "reel",
+  "video": "w2-r2.mp4",
+  "cover": "w2-r2-cover.jpg",
+  "trial": true,
+  "ai_label": true,
+  "audio_name": "WebsiteMadeRight original",
+  "caption": "If a website is on your list this year, start by seeing what yours could look like.\n\nComment PREVIEW to see how to get a free preview.\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #BoutiqueBusiness #NewYear2027",
+  "caption_fb": "If a website is on your list this year, start by seeing what yours could look like.\n\nGet a free preview before you pay: https://websitemaderight.com\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #BoutiqueBusiness #NewYear2027",
+  "keyword": "PREVIEW",
+  "approved": true
  }
 ]
