@@ -24,7 +24,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Audio:** instrumental. A soft, deep swell under the hook, a short dip, then a slow, sparse beat from 3.6 s (about 70 beats a minute): deep bass hits in pairs with one crisp clap between them. Every scene change lands on a bass hit, and so does the logo. Make our own track in this style in code; don't reuse theirs.
 - **Why it could work:** the first two seconds ask the exact question a buyer has, the cuts on the beat make it feel premium, it is short enough to replay, and it shows the work instead of describing it.
 - **Results seen (22 Dec 2026):** 1,103 likes and 110 comments (some are the studio's own replies), with people asking for prices; views not visible.
-- **Fits us for:** a short Reel (no voiceover) showing the sites we built, one business type per beat, such as Boutique, Jewellery, Salon, Food, then "Everything." and our logo. Needs laptop shots: our sites placed on a free stock laptop clip, or a few phone-filmed clips from Anu for the most natural look.
+- **Fits us for:** a short Reel (no voiceover) showing the sites we built, one kind of website per beat like the sample: Online store (The Drape Room), Catalogue (SKI Automotive; Anu asked to include it, 22 Dec 2026), Booking (salon), Food ordering (food store), then "Everything." with quick shots of the jewellery and eyewear sites, and our logo. Needs laptop shots: our sites placed on a free stock laptop clip, or a few phone-filmed clips from Anu for the most natural look.
 - **Used in:** not yet
 
 ## Sample posts
