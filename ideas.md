@@ -139,6 +139,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** explaining our three plans and starting prices. Don't copy the agency price or "markup" claim, 3 days, one-time payment, 40+ projects or "5x cheaper", because we can't claim them.
 - **Used in:** not yet
 
+### 10. "Still running your business only in DMs?" with an AI presenter
+
+- **Link:** https://www.instagram.com/p/Dg7bH_4O1Rf/ (@digital_emporia_, posted 14 Dec 2026)
+- **Sent by Anu:** 23 Dec 2026, as a sample for a voiceover Reel with an AI person talking.
+- **What it is:** 10 second Reel for a web design agency. A realistic AI-made presenter talks to the camera, with the agency's website on a laptop and phone in the middle. Instagram shows it as AI content, and a small sparkle mark in the corner suggests it was made with Google Gemini.
+- **Hook:** the presenter looks up from a phone while the text says no website means lost customers, then asks if you still run your business only in DMs (0 to 3 s).
+- **Structure:** presenter with a phone and the question (0 to 3 s); laptop, then a phone beside it, scrolling the agency's site, with the logo above and short lines such as "Built to Convert" (3 to 6 s); presenter again, pointing down to a "DM us" bar with Instagram, Facebook and WhatsApp icons (6 to 10 s). No separate end card.
+- **Look:** warm modern office, dark blazer, blurred background. Bold white captions with one line in turquoise, letters flying in. Dark grey studio background for the devices.
+- **Audio:** original audio. We couldn't listen to it, so the spoken words aren't noted.
+- **Why it could work:** a face speaking to you from the first second, one question, one look at a website, one ask.
+- **Results seen (23 Dec 2026):** 9 days old, 18 likes, on an account with 2K followers, so it isn't proven.
+- **Fits us for:** a short talking Reel about one website we built. The presenter must be an invented person, never shown as a customer or team member, and the Reel needs the AI label. Don't copy the "lost customers" claim, because we can't prove it.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
