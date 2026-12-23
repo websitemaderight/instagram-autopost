@@ -13,6 +13,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 ## Sample Reels
 
+### 1. "Need a website?" showreel
+
+- **Link:** https://www.instagram.com/p/DYZs_xXIi3n/ (@itdaxstudio, posted 16 May 2026)
+- **Sent by Anu:** 22 Dec 2026. Anu also likes the simple audio behind it.
+- **What it is:** 14 second showreel for a web design studio. Close-up footage of their websites on a laptop, one or two words on screen at a time, music only.
+- **Hook:** "Need" appears alone on the first frame, then "a website?" at about 1.2 s, then a tiny "let us show you:" at about 2.5 s, over a dark room at night with a glowing laptop and city lights.
+- **Structure:** hook (0 to 3.6 s); four kinds of website, about 1.7 s each: Portfolio, E-commerce, SaaS, Agency; then "Everything." (about 10 to 11.7 s); then only the logo on black (last 2 s). No spoken or written call to action.
+- **Look:** black background. The hook fills the screen; after that each clip is a wide strip with rounded corners across the middle, black above and below. Real, slightly angled, slowly moving shots of a laptop with a site scrolling, darkened so the white word in the centre stands out. Fonts alternate between a heavy wide sans and an elegant serif, one per word.
+- **Audio:** instrumental. A soft, deep swell under the hook, a short dip, then a slow, sparse beat from 3.6 s (about 70 beats a minute): deep bass hits in pairs with one crisp clap between them. Every scene change lands on a bass hit, and so does the logo. Make our own track in this style in code; don't reuse theirs.
+- **Why it could work:** the first two seconds ask the exact question a buyer has, the cuts on the beat make it feel premium, it is short enough to replay, and it shows the work instead of describing it.
+- **Results seen (22 Dec 2026):** 1,103 likes and 110 comments (some are the studio's own replies), with people asking for prices; views not visible.
+- **Fits us for:** a short Reel (no voiceover) showing the sites we built, one business type per beat, such as Boutique, Jewellery, Salon, Food, then "Everything." and our logo. Needs laptop shots: our sites placed on a free stock laptop clip, or a few phone-filmed clips from Anu for the most natural look.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
