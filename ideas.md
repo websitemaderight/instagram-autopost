@@ -123,7 +123,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Why it could work:** a price shock and an answer in the first 8 seconds, then every doubt is answered in turn, and something changes on screen every second or two.
 - **Results seen (23 Dec 2026):** 9 months old, 1,808 likes and 89 comments, on an account with 8K followers.
 - **Fits us for:** any offer that answers a buyer's worry, such as the free preview before paying. Don't copy the ₹80,000 to ₹1,00,000 claim, 3 days, 1,000+ websites, daily sales in lakhs or the money-back guarantee, because we can't claim them.
-- **Used in:** not yet
+- **Used in:** w5-v1, queued for Sat 26 Dec 2026
 
 ### 9. "₹25,000 for a website?" in moving text
 

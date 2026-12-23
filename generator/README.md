@@ -9,6 +9,7 @@ Source for every post and Reel. The final files that get published live in `docs
 - One folder per batch, named by the date of its first day (a week's folder is its Monday):
   - `2026-12-18-launch/`: the five launch posts (w0-01 to w0-05).
   - `2026-12-21/`: week 1, 21 to 27 Dec 2026 (w1-*), approved 20 Dec.
+  - `2026-12-28/`: Reels made for the week of 28 Dec 2026. So far `voiceover-w5-v1/`, the free preview voiceover Reel, approved 23 Dec and queued for 26 Dec.
   - `2027-01-11/`: week of 11 Jan 2027. So far `voiceover-w4-v1/`, the jewellery website voiceover Reel, approved 23 Dec.
 
 Only approved batches are kept here. Earlier drafts are in git history.
