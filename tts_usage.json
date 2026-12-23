@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 3944,
+      "chars": 4628,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -62,6 +62,13 @@
           "id": "w2-v6",
           "voice": "Zephyr",
           "chars": 566,
+          "try": 1
+        },
+        {
+          "at": "2026-12-23T20:37:26+05:30",
+          "id": "w5-v1",
+          "voice": "Laomedeia",
+          "chars": 684,
           "try": 1
         }
       ]
