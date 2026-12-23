@@ -209,7 +209,7 @@
  },
  {
   "id": "w1-v1",
-  "publish_at": "2026-12-25T13:00:00+05:30",
+  "publish_at": "2026-12-25T19:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "w1-v1.mp4",
@@ -255,7 +255,7 @@
  },
  {
   "id": "w1-r3",
-  "publish_at": "2026-12-26T13:00:00+05:30",
+  "publish_at": "2026-12-26T19:00:00+05:30",
   "type": "Short Reel (selling)",
   "format": "reel",
   "video": "w1-r3.mp4",
@@ -294,7 +294,7 @@
  },
  {
   "id": "w1-v2",
-  "publish_at": "2026-12-27T13:00:00+05:30",
+  "publish_at": "2026-12-27T19:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "w1-v2.mp4",
@@ -321,7 +321,7 @@
  },
  {
   "id": "w2-r1",
-  "publish_at": "2026-12-24T08:00:00+05:30",
+  "publish_at": "2026-12-24T19:00:00+05:30",
   "type": "Short Reel (selling)",
   "format": "reel",
   "video": "w2-r1.mp4",
