@@ -109,7 +109,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Why it could work:** it looks like a real person showing real work, and the voice says who it is for and what to do next.
 - **Results seen (23 Dec 2026):** 820 likes and about 150 comments, on an account with 8K followers. Some comments are other developers advertising.
 - **Fits us for:** a voiceover walk through one website we built. Aurelle is closest (jewellery); it takes enquiries, so show the enquiry form, not a checkout. Don't copy "delivered to a client", "7 days" or the sales promise.
-- **Used in:** not yet
+- **Used in:** w4-v1, queued for Mon 11 Jan 2027
 
 ## Sample posts
 
