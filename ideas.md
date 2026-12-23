@@ -69,6 +69,34 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** the Online Store plan (from ₹29,999). Show only sites we built that take orders: The Drape Room, Mithai & More and MyNewFrames. Aurelle and SKI Automotive take enquiries, so leave them out.
 - **Used in:** not yet
 
+### 5. "Need a website for your business?" explained by voice
+
+- **Link:** https://www.instagram.com/p/DRrvORbAUkO/ (@jayrai.web, posted 30 Nov 2025)
+- **Sent by Anu:** 23 Dec 2026. Use our Google voiceover and our own script.
+- **What it is:** 50 second talking Reel in Hinglish. One person speaks to the camera outdoors, with cutaways and big caption words.
+- **Hook:** blurred start snapping into focus, with "WEBSITE" and "BUSINESS" in yellow: you want a website for your business.
+- **Structure:** the usual costs add up line by line on a plain background (content, design, code, hosting and domain, email) to a total over a shot of banknotes (2 to 12 s); the worst part is explaining it to everyone and following up, two months pass and the website is average (13 to 19 s); "all in one solution" with quick shots of a writer, designer and coder (20 to 28 s); a real website scrolls full screen (29 to 36 s); what is included, then the price (37 to 45 s); phone number card with "Contact Now" (46 to 50 s).
+- **Look:** daylight city street, black shirt, small white captions with one key word large in yellow, a warm flash between scenes, plain pale cards for lists.
+- **Audio:** his own voice (original audio).
+- **Why it could work:** it names a real hassle first, then answers it with one team and one price.
+- **Results seen (23 Dec 2026):** about a year old, 168 comments, many asking for a portfolio or details. The page showed 4.4K likes, its description 1,732.
+- **Fits us for:** any business owner who thinks a website means managing several people. Don't copy the rupee figures for other people's work, the free domain, emails or lifetime hosting, or "80+ businesses", because we can't claim them.
+- **Used in:** not yet
+
+### 6. One website on desktop and mobile together
+
+- **Link:** https://www.instagram.com/p/DgwJ3NqSr18/ (@genz.webdeveloper, posted 9 Dec 2026)
+- **Sent by Anu:** 23 Dec 2026. Use our clothing website.
+- **What it is:** 73 second screen showcase of one saree store. The desktop and phone versions play together on one light grey page. No voice.
+- **Hook:** red silk curtains open on both screens at once to show the store.
+- **Structure:** curtain and moving hero (0 to 6 s); collections, then a "try the look" row of models (8 to 19 s); a fan of coloured product cards (22 to 28 s); clothes sliding on a rail (31 to 43 s); film-style rows and a video (46 to 61 s); bridal collection and footer (64 to 73 s). The frame around the screens never changes.
+- **Look:** pale grey background, "DESKTOP + MOBILE" pill at the top, wide desktop screen above a tall phone, small labels on both sides (UI, Backend) and a comic-style sticker at the lower left: Comment "repo" for the project files.
+- **Audio:** a popular song ("Aura Farming" by Mustafa Saboori), which we can't use. We make our own track.
+- **Why it could work:** the website itself is the show, and the comment sticker stays visible from start to end.
+- **Results seen (23 Dec 2026):** 2 weeks old, 4.9K likes and 8.3K comments. Most visible comments are just "Repo", so the free project files drive them. We offer a link to the website, so expect fewer.
+- **Fits us for:** The Drape Room. Sticker: Comment CLOTHING.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
