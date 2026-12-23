@@ -153,6 +153,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** a short talking Reel about one website we built. The presenter must be an invented person, never shown as a customer or team member, and the Reel needs the AI label. Don't copy the "lost customers" claim, because we can't prove it.
 - **Used in:** not yet
 
+### 11. "I need a website, tell me how" question from a friend
+
+- **Link:** https://www.instagram.com/p/C5BSBd9SdZj/ (@damini.creator, posted 27 Mar 2024)
+- **Sent by Anu:** 23 Dec 2026, as a sample Reel.
+- **What it is:** 52 second talking Reel in Hinglish by a creator, promoting a website builder (Joonweb).
+- **Hook:** she walks away up a ramp with a big backpack, seen from behind. A friend's voice calls out that they need an affordable website for their business, any trick? She turns and walks up to the camera (0 to 7 s).
+- **Structure:** "save this video" (7 to 10 s); the tool and "3 minutes", with a clock (10 to 16 s); free SSL, hosting and call support as glowing words (16 to 18 s); sign up, typing the site name and picking a category (19 to 24 s); three ready designs scroll (24 to 28 s); Google tools as glowing words (29 to 37 s); punchline, if you don't show up on Google how will you sell, over falling banknotes (37 to 40 s); email and WhatsApp marketing (40 to 45 s); back on the ramp with the backpack, go make yours, and follow, with a follow button (46 to 52 s).
+- **Look:** daylight outdoor spots that change every few seconds, small white caption boxes with black words in the middle. Lists on a dark grid with a purple glow, green and yellow neon words and a colourful icon each. Warm light flash between scenes.
+- **Audio:** the creator's own voice, plus the friend's question at the start.
+- **Why it could work:** it starts as a real conversation, asks for a save early, changes the picture every second or two, and ends where it began.
+- **Results seen (23 Dec 2026):** 138,329 likes and 1,468 comments, on an account with 825K followers, so the audience explains part of it.
+- **Fits us for:** a useful, non-selling checklist that answers an owner's question. Don't copy the 3 minutes, the free hosting and SSL, the Google promise or the marketing tools.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
