@@ -97,6 +97,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** The Drape Room. Sticker: Comment CLOTHING.
 - **Used in:** not yet
 
+### 7. One e-commerce website on a laptop, explained by voice
+
+- **Link:** https://www.instagram.com/p/DUqb9IxEhBB/ (@robushtagency, posted 12 Feb 2026)
+- **Sent by Anu:** 23 Dec 2026. Use our Google voiceover and change the script as needed.
+- **What it is:** 39 second Reel for a Shopify design agency. One handheld shot of a laptop in a dark room, scrolling through a bridal jewellery store, while a voice explains the project in Hinglish.
+- **Hook:** the first frame is already the store's bridal hero on the glowing laptop, with one line fixed at the top: "PoV : it's time to launch a new website!". The voice opens with a question about wanting a website that also sells.
+- **Structure:** hero slider (0 to 3 s); categories and featured products (3 to 12 s); banners and more product rows down to the footer (12 to 26 s); back up, then a product page opens (26 to 36 s); more products (36 to 39 s). The voice runs the whole time: the question, "we recently delivered this e-commerce website", clean and modern design and a smooth experience, who it suits (jewellery, clothing, skincare), then in English: DM us, live in 7 days. No end card.
+- **Look:** very dark, the laptop slightly from the right with a hand at the trackpad, a blue edge of light on the desk. Small white serif line at the top, nothing else on screen.
+- **Audio:** his own voice (original audio), no clear music.
+- **Why it could work:** it looks like a real person showing real work, and the voice says who it is for and what to do next.
+- **Results seen (23 Dec 2026):** 820 likes and about 150 comments, on an account with 8K followers. Some comments are other developers advertising.
+- **Fits us for:** a voiceover walk through one website we built. Aurelle is closest (jewellery); it takes enquiries, so show the enquiry form, not a checkout. Don't copy "delivered to a client", "7 days" or the sales promise.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
