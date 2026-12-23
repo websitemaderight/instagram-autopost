@@ -111,6 +111,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** a voiceover walk through one website we built. Aurelle is closest (jewellery); it takes enquiries, so show the enquiry form, not a checkout. Don't copy "delivered to a client", "7 days" or the sales promise.
 - **Used in:** w4-v1, queued for Mon 11 Jan 2027
 
+### 8. "₹80,000 for a website?" talking Reel with stickers
+
+- **Link:** https://www.instagram.com/p/DVwWmE9k9F2/ (@robushtagency, posted 11 Mar 2026; same agency as sample 7)
+- **Sent by Anu:** 23 Dec 2026, as a sample for a voiceover Reel. The content can change to fit what we offer.
+- **What it is:** 48 second Reel for a Shopify design agency. One person on a sofa talks to the camera in Hinglish, with big captions, stickers and quick shots of websites behind them.
+- **Hook:** the first words are other people's prices, "₹80,000 se ₹1,00,000" for one website, ending in "seriously?" (0 to 4 s).
+- **Structure:** "what if" with their own low price (4 to 8 s); yes, we build it in 3 days, with the logo popping in (8 to 12 s); who it suits, one website behind the speaker per word: perfume, clothing, jewellery, skincare (12 to 16 s); a good product isn't enough if the website doesn't convert (16 to 22 s); "you don't need a pretty website, you need a conversion machine" (22 to 27 s); proof: number delivered, what it is built on, client sales over a laptop shot of a dashboard (27 to 37 s); support and money-back guarantee (37 to 42 s); "what are you waiting for?", message us today (42 to 48 s). No end card.
+- **Look:** warm evening room, blue sofa, framed pictures, soft lamp. Heavy rounded captions, two lines at most, yellow for key lines and white for the rest, letters appearing as they are spoken. A loud red and gold sticker for each main point. Warm light flashes between scenes.
+- **Audio:** the speaker's own voice (original audio).
+- **Why it could work:** a price shock and an answer in the first 8 seconds, then every doubt is answered in turn, and something changes on screen every second or two.
+- **Results seen (23 Dec 2026):** 9 months old, 1,808 likes and 89 comments, on an account with 8K followers.
+- **Fits us for:** any offer that answers a buyer's worry, such as the free preview before paying. Don't copy the ₹80,000 to ₹1,00,000 claim, 3 days, 1,000+ websites, daily sales in lakhs or the money-back guarantee, because we can't claim them.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
