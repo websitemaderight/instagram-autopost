@@ -4,6 +4,12 @@ Reads request files in voiceovers/requests/*.json. Each file is a list of
 {"id": "w2-reel1", "voice": "Zephyr", "text": "..."}. A request whose id
 already has an mp3 in voiceovers/audio/ is skipped unless "redo": true.
 
+"voice" is the short name of any Chirp 3 HD voice Google offers in Hindi
+(India), such as "Kore" or "Charon"; pick the one that fits the Reel. Run
+`python3 scripts/voiceover.py --list` to print the voices available now. Only
+Chirp 3 HD voices are accepted, because the free monthly limit below is the
+Chirp 3 HD one and other voice types are counted and priced separately.
+
 Every call is logged in tts_usage.json (month, id, voice, characters, try #).
 Free tier: 1,000,000 characters a month. Warns at 50% (opens a GitHub issue),
 and stops making voiceovers at 90%.
@@ -14,8 +20,9 @@ from datetime import datetime, timezone, timedelta
 
 FREE = 1_000_000
 WARN_AT, STOP_AT = 0.5, 0.9
-VOICES = {"Zephyr", "Despina", "Puck", "Orus"}
 LANG = "hi-IN"
+MODEL = "Chirp3-HD"
+PREFIX = f"{LANG}-{MODEL}-"
 USAGE = "tts_usage.json"
 OUT = "voiceovers/audio"
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -45,10 +52,29 @@ def gh_issue(title, body):
     urllib.request.urlopen(req, timeout=30)
 
 
+def list_voices(key):
+    """Chirp 3 HD voices Google offers for LANG right now: {short name: gender}."""
+    req = urllib.request.Request(
+        f"https://texttospeech.googleapis.com/v1/voices?languageCode={LANG}",
+        headers={"X-Goog-Api-Key": key})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        voices = json.load(r).get("voices", [])
+    return {v["name"][len(PREFIX):]: v.get("ssmlGender", "").lower()
+            for v in voices if v.get("name", "").startswith(PREFIX)}
+
+
+def short_name(voice):
+    """'Kore' or 'hi-IN-Chirp3-HD-Kore' -> 'Kore'. None for any other voice type."""
+    voice = (voice or "").strip()
+    if voice.startswith(PREFIX):
+        voice = voice[len(PREFIX):]
+    return voice if voice.isalpha() else None
+
+
 def synth(text, voice, key):
     body = {
         "input": {"text": text},
-        "voice": {"languageCode": LANG, "name": f"{LANG}-Chirp3-HD-{voice}"},
+        "voice": {"languageCode": LANG, "name": PREFIX + voice},
         "audioConfig": {"audioEncoding": "MP3"},
     }
     req = urllib.request.Request(
@@ -64,6 +90,18 @@ def main():
     key = os.environ.get("GOOGLE_TTS_API_KEY")
     if not key:
         sys.exit("GOOGLE_TTS_API_KEY is not set")
+    try:
+        available = list_voices(key)
+    except Exception as e:
+        available = None
+        print(f"Could not read Google's voice list ({e}); voice names will not be checked first")
+    if "--list" in sys.argv:
+        if available is None:
+            sys.exit(1)
+        print(f"{len(available)} {MODEL} voices for {LANG}:")
+        for name, gender in sorted(available.items(), key=lambda x: (x[1], x[0])):
+            print(f"  {name} ({gender})")
+        return
     os.makedirs(OUT, exist_ok=True)
     u = load_usage()
     month = datetime.now(IST).strftime("%Y-%m")
@@ -71,12 +109,16 @@ def main():
     failed = False
     for path in sorted(glob.glob("voiceovers/requests/*.json")):
         for r in json.load(open(path)):
-            rid, voice, text = r["id"], r["voice"], r["text"].strip()
+            rid, text = r["id"], r["text"].strip()
             dest = f"{OUT}/{rid}.mp3"
             if os.path.exists(dest) and not r.get("redo"):
                 continue
-            if voice not in VOICES:
-                print(f"{rid}: unknown voice {voice}"); failed = True; continue
+            voice = short_name(r.get("voice"))
+            if not voice:
+                print(f"{rid}: voice {r.get('voice')!r} is not a {MODEL} voice name"); failed = True; continue
+            if available is not None and voice not in available:
+                print(f"{rid}: Google has no {LANG} {MODEL} voice called {voice}. "
+                      f"Available: {', '.join(sorted(available))}"); failed = True; continue
             n = len(text)
             if m["chars"] + n > FREE * STOP_AT:
                 print(f"{rid}: skipped, monthly use would pass {int(STOP_AT*100)}% of the free limit")

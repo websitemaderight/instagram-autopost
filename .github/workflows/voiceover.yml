@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths: ['voiceovers/requests/**']
   workflow_dispatch:
+    inputs:
+      list_voices:
+        description: Only print the Google voices available now (makes no audio, uses no characters)
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,7 +29,13 @@ jobs:
         env:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/voiceover.py
+          LIST_VOICES: ${{ inputs.list_voices }}
+        run: |
+          if [ "$LIST_VOICES" = "true" ]; then
+            python3 scripts/voiceover.py --list
+          else
+            python3 scripts/voiceover.py
+          fi
       - name: Save audio and usage log
         if: always()
         run: |
