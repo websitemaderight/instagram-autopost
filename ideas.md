@@ -27,6 +27,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** a short Reel (no voiceover) showing the sites we built, one kind of website per beat like the sample: Online store (The Drape Room), Catalogue (SKI Automotive; Anu asked to include it, 22 Dec 2026), Booking (salon), Food ordering (food store), then "Everything." with quick shots of the jewellery and eyewear sites, and our logo. Needs laptop shots: our sites placed on a free stock laptop clip, or a few phone-filmed clips from Anu for the most natural look.
 - **Used in:** not yet
 
+### 2. "Need a website?" introduction with a photo
+
+- **Link:** https://www.instagram.com/p/DhK_guhCGqj/ (@websbyruchi, posted 20 Dec 2026)
+- **Sent by Anu:** 23 Dec 2026, to build one like it.
+- **What it is:** 12.5 second Reel where a web developer introduces themselves: a photo of them, three websites, a list of services, then the photo again. Text only on screen, with a song.
+- **Hook:** "Need a WEBSITE?" in two lines at the top, over a full-screen photo of the person.
+- **Structure:** hook (0 to 1.6 s); same photo, text fades to the bottom: "Hi, I'm (name), I build WEBSITES that look premium online" (1.6 to 3.7 s); three phone-style websites slide in from the right and scroll, about 1.4 s each: boutique, cafe, jewellery (3.7 to 8 s); "What I do" with five ticked items on a dark teal card (8 to 10 s); photo again with "Yours could be NEXT." and a button, DM "WEBSITE" (10 to 12.5 s). The handle sits small at the bottom throughout.
+- **Look:** one real photo, slowly zooming and slightly darkened behind the text. Heavy sans, white with the key word large in gold. Each website fills the screen in its own colour.
+- **Audio:** a popular song (Alex Warren, "Ordinary"). We can't use it in our own file; use our own track.
+- **Why it could work:** a real face and a name make it feel personal, the viewer sees work for businesses like theirs, and there is one clear action.
+- **Results seen (23 Dec 2026):** 2 days old, about 2 likes and 1 comment, so it isn't proven yet. We are using it for its format.
+- **Fits us for:** a short introduction to WebsiteMadeRight with a boutique, food and jewellery website we built. Needs a real photo (Anu or someone on the team), or a photo without a face.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
