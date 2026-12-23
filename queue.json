@@ -377,5 +377,20 @@
   "caption_fb": "A clothing website we built, on a laptop and a phone side by side. Which one would your customers use?\n\nSee it here: https://clothingstore.websitemaderight.com\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #OnlineStore #WebsiteDesign",
   "keyword": "CLOTHING",
   "approved": true
+ },
+ {
+  "id": "w3-v1",
+  "publish_at": "2027-01-07T19:00:00+05:30",
+  "type": "Voiceover Reel (selling)",
+  "format": "reel",
+  "video": "w3-v1.mp4",
+  "cover": "w3-v1-cover.jpg",
+  "trial": true,
+  "ai_label": true,
+  "audio_name": "WebsiteMadeRight original",
+  "caption": "One team for the design, the build, the hosting and the support. You just send your photos and details.\n\nComment PREVIEW to see how to get a free preview.\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #BusinessWebsite #LocalBusiness",
+  "caption_fb": "One team for the design, the build, the hosting and the support. You just send your photos and details.\n\nGet a free preview before you pay: https://websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #BusinessWebsite #LocalBusiness",
+  "keyword": "PREVIEW",
+  "approved": true
  }
 ]
