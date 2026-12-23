@@ -137,7 +137,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Why it could work:** the price is the picture, so it is clear with the sound off, and every screen makes one point.
 - **Results seen (23 Dec 2026):** a month old, 1,294 views, 62 likes and 2 comments, on an account with 20 followers, so it isn't proven.
 - **Fits us for:** explaining our three plans and starting prices. Don't copy the agency price or "markup" claim, 3 days, one-time payment, 40+ projects or "5x cheaper", because we can't claim them.
-- **Used in:** not yet
+- **Used in:** r8-v1, queued for Sun 3 Jan 2027
 
 ### 10. "Still running your business only in DMs?" with an AI presenter
 
@@ -151,7 +151,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Why it could work:** a face speaking to you from the first second, one question, one look at a website, one ask.
 - **Results seen (23 Dec 2026):** 9 days old, 18 likes, on an account with 2K followers, so it isn't proven.
 - **Fits us for:** a short talking Reel about one website we built. The presenter must be an invented person, never shown as a customer or team member, and the Reel needs the AI label. Don't copy the "lost customers" claim, because we can't prove it.
-- **Used in:** not yet
+- **Used in:** r9-v1, queued for Tue 5 Jan 2027
 
 ### 11. "I need a website, tell me how" question from a friend
 
@@ -165,7 +165,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Why it could work:** it starts as a real conversation, asks for a save early, changes the picture every second or two, and ends where it began.
 - **Results seen (23 Dec 2026):** 138,329 likes and 1,468 comments, on an account with 825K followers, so the audience explains part of it.
 - **Fits us for:** a useful, non-selling checklist that answers an owner's question. Don't copy the 3 minutes, the free hosting and SSL, the Google promise or the marketing tools.
-- **Used in:** not yet
+- **Used in:** r10-v1, queued for Mon 4 Jan 2027
 
 ## Sample posts
 
@@ -189,7 +189,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 - Educational Reels, style for all ten below (approved by Anu, 23 Dec 2026): short Reels with one topic each, one everyday example, simple words and big text on a plain branded background. No price and no selling, and SEO is never shown as a promise of Google rankings. Each ends with our logo and its series' closing line.
 
-- Included in every plan: SSL. "Why do some websites say 'Not secure'?" / "Without SSL, details travel like a postcard. Ours are sealed." End: logo, "Comment PREVIEW to see a website with this included." Being made as Reel 11 (its script and ending have their own approved wording), so don't make it again.
+- Included in every plan: SSL. "Why do some websites say 'Not secure'?" / "Without SSL, details travel like a postcard. Ours are sealed." End: logo, "Comment PREVIEW to see a website with this included." Made as Reel 11 (r11-v1, queued for Sat 2 Jan 2027) (its script and ending have their own approved wording), so don't make it again.
 
 - Included in every plan: SEO. "How does Google know what you sell?" / "Like a clear signboard, so Google can read your business." End: logo, "Comment PREVIEW to see a website with this included."
 
