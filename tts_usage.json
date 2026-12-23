@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 8949,
+      "chars": 9068,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -237,6 +237,13 @@
           "id": "r11-09",
           "voice": "Charon",
           "chars": 67,
+          "try": 1
+        },
+        {
+          "at": "2026-12-23T22:55:47+05:30",
+          "id": "r11-00",
+          "voice": "Charon",
+          "chars": 119,
           "try": 1
         }
       ]
