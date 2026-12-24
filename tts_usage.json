@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 10210,
+      "chars": 10309,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -370,6 +370,20 @@
           "id": "ending-17",
           "voice": "Sulafat",
           "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:55+05:30",
+          "id": "ending-18",
+          "voice": "Sulafat",
+          "chars": 50,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:56+05:30",
+          "id": "ending-19",
+          "voice": "Sulafat",
+          "chars": 49,
           "try": 1
         }
       ]
