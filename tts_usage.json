@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 10425,
+      "chars": 10739,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -398,6 +398,48 @@
           "id": "ending-21",
           "voice": "Sulafat",
           "chars": 68,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:48+05:30",
+          "id": "ending-22",
+          "voice": "Sulafat",
+          "chars": 53,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:49+05:30",
+          "id": "ending-23",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:50+05:30",
+          "id": "ending-24",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:52+05:30",
+          "id": "ending-25",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:53+05:30",
+          "id": "ending-26",
+          "voice": "Sulafat",
+          "chars": 53,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:54+05:30",
+          "id": "ending-27",
+          "voice": "Sulafat",
+          "chars": 52,
           "try": 1
         }
       ]
