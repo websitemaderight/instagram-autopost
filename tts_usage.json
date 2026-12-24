@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 9933,
+      "chars": 9984,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -328,6 +328,13 @@
           "id": "ending-11",
           "voice": "Vindemiatrix",
           "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:30:16+05:30",
+          "id": "ending-12",
+          "voice": "Sulafat",
+          "chars": 51,
           "try": 1
         }
       ]
