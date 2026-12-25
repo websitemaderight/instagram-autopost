@@ -20,7 +20,7 @@ The idea: the approved voice sets every time in the film. Screens are sharp stil
 | `page.js` | Opens the film page; used by the four scripts below |
 | `build.sh` | Renders and joins the film |
 | `brand/tagline-iapetus.flac` | The approved tagline reading in the voice Iapetus |
-| `examples/drape-room/` | The finished clothing store film: its script and all its scenes, to borrow shots from. It was written before the kit, so its scene 0 sits at negative times and it carries its own copy of the layout; its stills are not kept |
+| `examples/drape-room/` | The finished clothing store film: its script and all its scenes, to borrow shots from. It was written before the kit, so its scene 0 sits at negative times and it carries its own copy of the layout; its stills are not kept. It has no scene 2: the store's introduction moved into the opening |
 
 ## Making a film
 
