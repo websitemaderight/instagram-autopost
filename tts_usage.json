@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 16128,
+      "chars": 16310,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -405,6 +405,20 @@
           "id": "demo-final-s06-c",
           "voice": "Iapetus",
           "chars": 196,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T20:53:25+05:30",
+          "id": "demo-final-s13-tag-a",
+          "voice": "Iapetus",
+          "chars": 68,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T20:53:26+05:30",
+          "id": "demo-final-s13-tag-b",
+          "voice": "Iapetus",
+          "chars": 114,
           "try": 1
         }
       ]
