@@ -36,7 +36,7 @@ The idea: the approved voice sets every time in the film. Screens are sharp stil
     node board.js                                         # storyboard: board/index.html
     # 5. render: about 12 frames a second per scene, three scenes at a time
     ./build.sh wide && ./build.sh tall                    # out/wide.mp4, out/tall.mp4
-    ./build.sh wide 3                                     # after a change to scene 3 only
+    ./build.sh wide 3                                     # after a change to scene 3 only (scene 4 is rendered too, as it opens on the end of 3)
 
 Keep the film's own folder somewhere that lasts (project files or a repo). The kit's `.gitignore` leaves out everything that can be made again, except that recordings and stills are slow to remake, so save those too.
 
@@ -44,6 +44,6 @@ Keep the film's own folder somewhere that lasts (project files or a repo). The k
 
 - One take per scene, named `<takes>-sNN`. `join.py` finds the pause between two lines from the words, or guesses from their length when there is no transcript.
 - A cut in the wrong place: set `"cuts": {"2": [5.83, 6.05]}` on the scene (the pause after row 2, in seconds of that take).
-- A retake of one line: record it under a new id and put `"take": "<id>"` on that row. The tagline row uses `"take": "tagline"`.
+- A retake of one line: record it under a new id and put `"retake": "<id>"` on that row. Rows that were never part of the scene's take use `"take"`, as the tagline does with `"take": "tagline"`.
 - `"max_pause": 0.75` on a scene or row shortens longer pauses inside its lines. `"gap_before": 2.0` on a scene sets the pause before it, `"gap_after"` on a row the pause after it.
 - Nothing after a scene moves when only that scene's pictures change. A change to the voice moves every later scene, so render them all again.

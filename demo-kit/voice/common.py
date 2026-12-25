@@ -1,5 +1,5 @@
 """Shared by the voice scripts: reading the script and sound files, and finding pauses."""
-import json, os, re, subprocess
+import hashlib, json, os, re, subprocess
 import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000
@@ -12,6 +12,9 @@ FILM, SCRIPT = load('film.json'), load('script.json')
 def pcm(f, sr=SR):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.float32).copy()
+def stamp(f):
+    """Marks which recording a transcript belongs to, so a new take under the same name is noticed."""
+    return hashlib.md5(open(f, 'rb').read()).hexdigest()
 def save(f, x, *codec):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', *codec, f], input=x.astype('<f4').tobytes(), check=True)
 def lufs(x):
