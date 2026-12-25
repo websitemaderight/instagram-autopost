@@ -1,6 +1,6 @@
 # Demo film kit
 
-Builds a voiceover demo film of a website we made, in widescreen (1920x1080) and vertical (1080x1920) from one set of scenes.
+Builds a voiceover demo film of a website we made, in landscape (`wide`, 1920x1080) and portrait (`tall`, 1080x1920) from one set of scenes. Landscape is for the full film, portrait for the short videos made from it.
 It came out of the clothing store demo (December 2026). How to plan, write and direct a film is in Anu's `demo-video-creator` skill; this page is only how the tools work.
 
 The idea: the approved voice sets every time in the film. Screens are sharp stills of the real website, animated in one HTML page that draws the frame at any moment `t`. So one scene can change without touching the rest, and the same time always gives the same picture.
@@ -36,7 +36,7 @@ The idea: the approved voice sets every time in the film. Screens are sharp stil
     python3 prepare.py && node look.js wide 1.5,6,9 && python3 sheet.py sheet.jpg 3 frames/wide-*.jpg
     node board.js                                         # storyboard: board/index.html
     # 5. render: about 12 frames a second per scene, three scenes at a time
-    ./build.sh wide && ./build.sh tall                    # out/wide.mp4, out/tall.mp4
+    ./build.sh wide                                       # out/wide.mp4 (tall for a short portrait video: out/tall.mp4)
     ./build.sh wide 3                                     # after a change to scene 3 only (scene 4 is rendered too, as it opens on the end of 3)
 
 Keep the film's own folder somewhere that lasts (project files or a repo). The kit's `.gitignore` leaves out everything that can be made again, except that recordings and stills are slow to remake, so save those too.
