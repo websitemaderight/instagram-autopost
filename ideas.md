@@ -205,7 +205,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 - Included in every plan: SSL. "Why do some websites say 'Not secure'?" / "Without SSL, details travel like a postcard. Ours are sealed." End: logo, "Comment PREVIEW to see a website with this included." Made as Reel 11 (r11-v1, queued for Sat 2 Jan 2027) (its script and ending have their own approved wording), so don't make it again.
 
-- Included in every plan: SEO. "How does Google know what you sell?" / "Like a clear signboard, so Google can read your business." End: logo, "Comment PREVIEW to see a website with this included."
+- Included in every plan: SEO. "How does Google know what you sell?" / "Like a clear signboard, so Google can read your business." End: logo, "Comment PREVIEW to see a website with this included." Made as Reel 13 (r13-v1, queued for Wed 6 Jan 2027), Part 1 of the series "Website की ABC" (its script and ending have their own approved wording), so don't make it again.
 
 - Included in every plan: Hosting. "Where does your website actually live?" / "Like rent for your business space. With us, standard hosting is free." End: logo, "Comment PREVIEW to see a website with this included."
 
