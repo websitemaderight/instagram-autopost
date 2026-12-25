@@ -1,0 +1,16 @@
+node_modules/
+stage/data.js
+stage/stills/
+stage/hero/
+stage/photos/
+segments/
+frames/
+board/
+out/
+voice/raw/
+voice/words.json
+voice/cues.json
+voice/voice.flac
+sound/*.wav
+sound/*.json
+__pycache__/
