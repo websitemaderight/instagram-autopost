@@ -1,16 +1,13 @@
 // The storyboard: real frames of the film for every line of the script, with its voice and on-screen words, in one page.
 // node board.js [wide|tall]   -> board/index.html (self-contained, ready to publish) and board/*.jpg
-const { chromium } = require('playwright'); const path = require('path'); const fs = require('fs');
+const { openFilm } = require('./page.js'); const path = require('path'); const fs = require('fs');
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, f), 'utf8'));
 const esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 (async () => {
   const shape = process.argv[2] || 'wide', cues = read('voice/cues.json'), film = read('film.json');
-  const [W, H] = shape === 'tall' ? [1080, 1920] : [1920, 1080], out = path.join(__dirname, 'board'); fs.mkdirSync(out, { recursive: true });
-  const b = await chromium.launch({ args: ['--allow-file-access-from-files'] });
-  const p = await (await b.newContext({ viewport: { width: W, height: H } })).newPage();
-  p.on('pageerror', e => console.log('PAGE ERROR', e.message));
-  await p.goto('file://' + path.resolve(__dirname, 'stage/stage.html') + '?shape=' + shape); await p.evaluate(() => window.whenReady());
-  const thumb = await (await b.newContext({ viewport: { width: W / 2, height: H / 2 } })).newPage();
+  const out = path.join(__dirname, 'board'); fs.mkdirSync(out, { recursive: true });
+  const { browser: b, page: p, width, height } = await openFilm(shape);
+  const thumb = await (await b.newContext({ viewport: { width: width / 2, height: height / 2 } })).newPage();
   let html = '', last = null, n = 0;
   for (const c of cues) {
     if (c.scene !== last) { html += `${last === null ? '' : '</section>'}<section><h2>${esc(c.title)}</h2>`; last = c.scene; }

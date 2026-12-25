@@ -9,6 +9,8 @@ def load(name, default=None):
     if default is not None and not os.path.exists(p): return default
     return json.load(open(p, encoding='utf-8'))
 FILM, SCRIPT = load('film.json'), load('script.json')
+take_id = lambda scene: f"{FILM['takes']}-s{scene['scene']:02d}"                                             # the name of a scene's recording
+own_rows = lambda scene: {i + 1: r['voice'] for i, r in enumerate(scene['rows']) if 'take' not in r}   # the rows spoken in it, by number
 def pcm(f, sr=SR):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.float32).copy()

@@ -22,6 +22,7 @@ const L = !TALL ? {
 STAGE.W = L.W; STAGE.H = L.H; STAGE.top = L.top;
 const stage = document.getElementById('stage');
 stage.style.width = L.W + 'px'; stage.style.height = L.H + 'px';
+stage.style.setProperty('--shop', FILM.colours[0]); stage.style.setProperty('--shop-ink', FILM.colours[1]);
 if (FILM.icon) stage.style.setProperty('--icon', `url(${FILM.icon})`);
 
 // ── our own words, in one place. The tagline is Anu's (Dec 25 2026).
@@ -30,7 +31,7 @@ const US = {
   what: 'We build websites for small businesses',
   contacts: ['WhatsApp +91 94672 80004', 'websitemaderight.com'],
 };
-const YOU = 'You', CUSTOMER = 'Your customer';   // "Your customer" gets its own chip colour (see Caption.who)
+const YOU = 'You', CUSTOMER = FILM.customer;   // whose screen it is; the customer's chip has its own colour
 
 // ── timing: every scene follows the recorded voice (CUES, written by voice/join.py)
 /** The rows of a scene, numbered from 1 like the script: rows(3)[2].s is when scene 3, row 2 starts being spoken. */

@@ -4,7 +4,7 @@
 #
 # film.json says which mood starts at which scene, such as "music": [[1, "open"], [2, "morning"], [3, "day"], [6, "customer"],
 # [10, "evening"], [13, "night"], [14, "close"]]. The last one must be "close": it comes home to the main chord on the end card.
-#   open      slow chords that fade right out, then a small shop-door bell just before the story's first line
+#   open      slow chords that fade right out, then film.json's "start_sound" just before the story's first line
 #   morning   one warm chord and a few high notes        day, evening   unhurried notes over four chords
 #   customer  a gentle run of notes                      night          low and still           close   fuller, then resolves
 import json, os, subprocess, sys
@@ -82,8 +82,8 @@ def opening(a, b):
     b = max(r['end'] for r in ev['rows'] if r['end'] <= b) + .7; step = (b - a) / 4   # gone a little after the opening's last word
     for i, ((root, c), fc) in enumerate(((G, 850), (Em, 850), (Bm, 600), (A, 1000))): add(wet, pad(c, step + (1.6 if i < 3 else 0), 1.4, 1.8, fc), a + i * step, .56)
     sparse((74, 78, 83, 76, 79, 74, 66, 73, 76, 81), a, b - 1.2, .06)
-    t = min(r['start'] for r in ev['rows'] if r['start'] > b)                       # then quiet, a door bell, and the story's first line over fresh music
-    ev['sounds'].append({'t': t - .3, 'kind': 'door'})
+    t = min(r['start'] for r in ev['rows'] if r['start'] > b)                       # then quiet, the start sound, and the story's first line over fresh music
+    if ev.get('start'): ev['sounds'].append({'t': t - .3, 'kind': ev['start']})
     for i, n in enumerate((62, 69, 74, 78)): note(n, t - .12 + .06 * i, .05, (-.25, .2, -.1, .15)[i], 3.6, .5)
 def morning(a, b):
     half = (b - a) * .47
@@ -176,9 +176,8 @@ raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', VOICE, '-f', 'f32le', '-ac'
 voice = np.zeros(N, np.float32); v = np.frombuffer(raw, np.float32)[:N]; voice[:len(v)] = v
 def write(name, x):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-c:a', 'pcm_s24le', name], input=x.astype('<f4').tobytes(), check=True)
-def lufs(name, a=None, b=None):
-    cut = (['-ss', str(a), '-t', str(b - a)] if a is not None else [])
-    out = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', *cut, '-i', name, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
+def lufs(name):
+    out = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', name, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     tailtxt = out[out.rfind('Summary:'):]; I = float(tailtxt.split('I:')[1].split('LUFS')[0]); P = float(tailtxt.split('Peak:')[1].split('dBFS')[0]); return I, P
 write('music-raw.wav', music)
 BED, LIFT = -31.5, 5.0          # loudness of the music under the voice (18 below it), and how far it rises in a pause

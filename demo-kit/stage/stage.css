@@ -39,8 +39,6 @@ html, body { margin: 0; background: #000; }
 .tap { position: absolute; display: none; z-index: 5; border-radius: 50%; background: rgba(16,35,31,.3); box-shadow: 0 0 0 2px rgba(255,255,255,.75); }
 .ring { position: absolute; display: none; z-index: 4; border: 3px solid var(--green); box-shadow: 0 0 0 7px rgba(0,107,84,.16), 0 10px 30px -8px rgba(0,107,84,.45); }
 .ring.wash { border: 0; background: rgba(0,107,84,.1); box-shadow: inset 4px 0 0 var(--green); }
-.ring.cover { border: 0; box-shadow: none; }
-.device-tag { position: absolute; left: 50%; bottom: 100%; transform: translate(-50%, -18px); padding: 7px 16px; border-radius: 999px; background: rgba(16,35,31,.07); color: var(--soft); font: 600 15px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 
 /* the words */
 .caption { position: absolute; }
@@ -60,7 +58,6 @@ html, body { margin: 0; background: #000; }
 .caption .stack .part + .part { margin-top: calc(10px * var(--size)); }
 .caption .sep { color: var(--green); }
 .caption p { margin: calc(26px * var(--size)) 0 0; max-width: 20em; font: 400 calc(34px * var(--size))/1.36 var(--sans); color: var(--soft); text-wrap: pretty; }
-.caption.center { text-align: center; } .caption.center p { margin-left: auto; margin-right: auto; }
 .dark .caption h2 { color: #F4F6F1; } .dark .caption p { color: #A9BBB4; } .dark .caption .chip { background: rgba(159,235,208,.14); color: var(--accent); } .dark .caption .chip.who { background: var(--accent); color: #0B2A23; } .dark .caption li span { background: rgba(255,255,255,.06); color: var(--accent); border-color: rgba(159,235,208,.4); } .dark .caption .chip i { background: var(--accent); }
 
 /* always on top: our mark and the line of the day */
@@ -96,7 +93,7 @@ html, body { margin: 0; background: #000; }
 .m-mail header small { display: block; margin-top: 4px; font: 500 14px var(--sans); color: #6b7471; }
 .m-mail .find { margin: 6px 16px 8px; height: 38px; border-radius: 11px; background: #F0F1EE; padding: 0 14px; font: 400 15px/38px var(--sans); color: #8a918e; }
 .m-mail .row { position: relative; display: grid; grid-template-columns: 46px 1fr; gap: 12px; padding: 13px 18px 13px 22px; border-top: 1px solid #ECEDEA; }
-.m-mail .row .av { width: 46px; height: 46px; border-radius: 50%; background: #2A211B; color: #F7F3EE; font: 400 24px/46px var(--serif); text-align: center; }
+.m-mail .row .av { width: 46px; height: 46px; border-radius: 50%; background: var(--shop); color: var(--shop-ink); font: 400 24px/46px var(--serif); text-align: center; }
 .m-mail .row .who { display: flex; justify-content: space-between; align-items: baseline; font: 500 15px var(--sans); color: #4c5451; }
 .m-mail .row .who time { font: 500 13px var(--sans); color: #7b8380; }
 .m-mail .row .sub { margin-top: 3px; font: 500 16px/1.25 var(--sans); color: #333a37; }
@@ -107,7 +104,7 @@ html, body { margin: 0; background: #000; }
 .m-read .back { font: 500 16px var(--sans); color: #1A73C8; }
 .m-read h1 { margin: 22px 0 16px; font: 700 25px/1.2 var(--sans); letter-spacing: -.015em; }
 .m-read .from { display: grid; grid-template-columns: 46px 1fr auto; gap: 12px; align-items: center; padding-bottom: 18px; border-bottom: 1px solid #ECEDEA; }
-.m-read .from .av { width: 46px; height: 46px; border-radius: 50%; background: #2A211B; color: #F7F3EE; font: 400 24px/46px var(--serif); text-align: center; }
+.m-read .from .av { width: 46px; height: 46px; border-radius: 50%; background: var(--shop); color: var(--shop-ink); font: 400 24px/46px var(--serif); text-align: center; }
 .m-read .from b { display: block; font: 700 16px var(--sans); } .m-read .from span { font: 400 14px var(--sans); color: #7b8380; } .m-read .from time { font: 500 13px var(--sans); color: #7b8380; }
 .m-read .body p { margin: 20px 0 0; font: 400 17.5px/1.5 var(--sans); color: #222826; overflow-wrap: anywhere; }
 .m-read .body a { color: #1A73C8; text-decoration: underline; }
@@ -120,7 +117,7 @@ html, body { margin: 0; background: #000; }
 .m-lock .notes { position: absolute; left: 14px; right: 14px; top: 300px; display: grid; gap: 10px; }
 .m-lock .note { display: grid; grid-template-columns: 42px 1fr; gap: 12px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,.9); color: #16181a; box-shadow: 0 10px 30px -12px rgba(0,0,0,.5); }
 .m-lock .note > div:last-child { min-width: 0; overflow-wrap: anywhere; }
-.m-lock .note .av { width: 42px; height: 42px; border-radius: 11px; background: #2A211B; color: #F7F3EE; font: 400 24px/42px var(--serif); text-align: center; }
+.m-lock .note .av { width: 42px; height: 42px; border-radius: 11px; background: var(--shop); color: var(--shop-ink); font: 400 24px/42px var(--serif); text-align: center; }
 .m-lock .note .who { display: flex; justify-content: space-between; font: 700 15px/1.2 var(--sans); } .m-lock .note time { font: 500 13px var(--sans); color: #6b7471; }
 .m-lock .note .sub { margin-top: 2px; font: 600 15px/1.25 var(--sans); } .m-lock .note .pre { margin-top: 2px; font: 400 14px/1.3 var(--sans); color: #4c5451; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .device-body.wall2 { background: radial-gradient(520px 420px at 80% 6%, #B0627B 0%, rgba(176,98,123,0) 70%), radial-gradient(480px 520px at 10% 96%, #3B2A52 0%, rgba(59,42,82,0) 70%), #5B2F4A; }
@@ -128,7 +125,7 @@ html, body { margin: 0; background: #000; }
 /* a plain chat screen: no other company's look is copied */
 .m-chat { background: #EFEAE2; display: flex; flex-direction: column; height: 844px; }
 .m-chat header { display: grid; grid-template-columns: auto 42px 1fr; gap: 12px; align-items: center; padding: 12px 16px; background: #0B6B57; color: #fff; }
-.m-chat header .bk { font: 400 26px/1 var(--sans); opacity: .9; } .m-chat header .av { width: 42px; height: 42px; border-radius: 50%; background: #F7F3EE; color: #2A211B; font: 400 23px/42px var(--serif); text-align: center; }
+.m-chat header .bk { font: 400 26px/1 var(--sans); opacity: .9; } .m-chat header .av { width: 42px; height: 42px; border-radius: 50%; background: var(--shop-ink); color: var(--shop); font: 400 23px/42px var(--serif); text-align: center; }
 .m-chat header b { display: block; font: 600 17px/1.2 var(--sans); } .m-chat header span { font: 400 13px var(--sans); opacity: .8; }
 .m-chat .talk { flex: 1; padding: 18px 14px; display: flex; flex-direction: column; gap: 8px; justify-content: flex-end; }
 .m-chat .day { align-self: center; margin-bottom: auto; padding: 5px 12px; border-radius: 8px; background: rgba(255,255,255,.85); font: 500 12.5px var(--sans); color: #5b6462; }
@@ -147,8 +144,8 @@ html, body { margin: 0; background: #000; }
 .m-chat .send { width: 46px; height: 46px; border-radius: 50%; background: #0B6B57; position: relative; }
 .m-chat .send::after { content: ''; position: absolute; left: 15px; top: 13px; border-left: 18px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
 /* an email with a button (the offer email) */
-.m-read .body .btn { display: inline-block; margin-top: 4px; padding: 13px 22px; background: #2A211B; color: #fff; font: 500 16px var(--sans); text-decoration: none; }
-.m-read .body .code { padding: 2px 8px; border: 1px dashed #2A211B; font-weight: 700; white-space: nowrap; }
+.m-read .body .btn { display: inline-block; margin-top: 4px; padding: 13px 22px; background: var(--shop); color: #fff; font: 500 16px var(--sans); text-decoration: none; }
+.m-read .body .code { padding: 2px 8px; border: 1px dashed var(--shop); font-weight: 700; white-space: nowrap; }
 .m-read .body .why { padding-top: 16px; border-top: 1px solid #E5DCD2; color: #6B5F55; font-size: 13.5px; }
 /* things on a table, and the glow of a phone at night */
 .plate { position: absolute; overflow: visible; }

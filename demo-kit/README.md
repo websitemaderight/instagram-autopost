@@ -9,7 +9,7 @@ The idea: the approved voice sets every time in the film. Screens are sharp stil
 
 | File | What it is |
 | --- | --- |
-| `film.json` | The website: name, address, voice, photos for the opening, `hide` (selectors of pop-ups to keep off camera), `stops` (the progress line, such as `[[1, "7:30 AM"], [3, "10 AM"]]`), and `music` (which mood starts at which scene, see `sound/make_sound.py`) |
+| `film.json` | The website: name, address, voice, photos for the opening, `colours` (its main colour and the lettering on it, for drawn emails and messages), `customer` (the label for their screen, such as "Your patient"), `start_sound` (what marks the start of the story after the opening: `door` is a shop-door bell, `""` is none), `hide` (selectors of pop-ups to keep off camera), `stops` (the progress line, such as `[[1, "7:30 AM"], [3, "10 AM"]]`), and `music` (which mood starts at which scene, see `sound/make_sound.py`) |
 | `script.json` | The approved script: scenes, each with rows of `voice`, `picture`, `screen` |
 | `capture/lib.js`, `capture/example.js` | Films stills with Playwright: `snap()` saves the picture, the bars that stay put, and where named buttons sit |
 | `voice/` | `request.py` writes the recording request, `transcribe.py` turns takes back into words, `join.py` makes the voice track and its times |
@@ -17,6 +17,7 @@ The idea: the approved voice sets every time in the film. Screens are sharp stil
 | `stage/scenes.js` | The scenes of this film. The starter has four |
 | `sound/make_sound.py` | Our own music and effects made in code, and the final mix |
 | `look.js`, `sheet.py`, `board.js` | Test frames, a contact sheet, the storyboard page |
+| `page.js` | Opens the film page; used by the four scripts below |
 | `build.sh` | Renders and joins the film |
 | `brand/tagline-iapetus.flac` | The approved tagline reading in the voice Iapetus |
 | `examples/drape-room/` | The finished clothing store film: its script and all its scenes, to borrow shots from. It was written before the kit, so its scene 0 sits at negative times and it carries its own copy of the layout; its stills are not kept |

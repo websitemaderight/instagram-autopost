@@ -5,10 +5,10 @@ import json, glob, os, sys
 from common import at, pcm, load, stamp
 from faster_whisper import WhisperModel
 want = sys.argv[1:]; words = load('voice/words.json', {})
-model = WhisperModel('large-v3-turbo', device='cpu', compute_type='int8', cpu_threads=os.cpu_count())
-for f in sorted(glob.glob(at('voice/raw/*.*'))):
-    k = os.path.splitext(os.path.basename(f))[0]
-    if (want and k not in want) or (not want and words.get(k, {}).get('of') == stamp(f)): continue
+takes = {os.path.splitext(os.path.basename(f))[0]: f for f in sorted(glob.glob(at('voice/raw/*.*')))}
+todo = {k: f for k, f in takes.items() if (k in want if want else words.get(k, {}).get('of') != stamp(f))}
+model = WhisperModel('large-v3-turbo', device='cpu', compute_type='int8', cpu_threads=os.cpu_count()) if todo else None
+for k, f in todo.items():
     segs, _ = model.transcribe(pcm(f, 16000), language='hi', word_timestamps=True, beam_size=5, condition_on_previous_text=False)
     words[k] = {'of': stamp(f), 'words': [[round(w.start, 2), round(w.end, 2), w.word.strip()] for s in segs for w in s.words]}
     print(k, '|', ' '.join(w[2] for w in words[k]['words']), flush=True)

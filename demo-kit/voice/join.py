@@ -11,8 +11,8 @@ MIN_GAP, SCENE_GAP = .55, 1.0        # shortest pause after a line that ends a s
 LEAD_IN, TAIL, TARGET = .6, .6, -16.0
 words = load('voice/words.json', {})
 def find(k):
-    hit = glob.glob(at(f'voice/raw/{k}.*')) or (glob.glob(at('brand/tagline-*.flac')) if k == 'tagline' else [])
-    if not hit: sys.exit(f'no recording voice/raw/{k}.*')
+    hit = glob.glob(at(f'voice/raw/{k}.*')) or glob.glob(at(f"brand/{k}-{FILM['voice'].lower()}.*"))
+    if not hit: sys.exit(f"no recording voice/raw/{k}.*, and none in brand/ for {FILM['voice']}")
     return hit[0]
 def heard(k):
     """The words of a take with their times, or None when it has not been transcribed."""
@@ -49,9 +49,9 @@ def shorten(p, most):
     p['x'] = np.concatenate(keep + [x[cur:]])
 track, cues, t = [np.zeros(int(LEAD_IN * SR), np.float32)], [], LEAD_IN
 for si, s in enumerate(SCRIPT):
-    rows = s['rows']; own = {i + 1: r['voice'] for i, r in enumerate(rows) if 'take' not in r}; pieces = [None] * len(rows)
+    rows = s['rows']; own = own_rows(s); pieces = [None] * len(rows)
     if own:
-        for n, p in zip(own, split(f"{FILM['takes']}-s{s['scene']:02d}", own, s.get('cuts', {}))): pieces[n - 1] = p
+        for n, p in zip(own, split(take_id(s), own, s.get('cuts', {}))): pieces[n - 1] = p
     for i, r in enumerate(rows):
         alone = r.get('retake') or r.get('take')
         if alone: pieces[i] = split(alone, {i + 1: r['voice']})[0]

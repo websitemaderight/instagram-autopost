@@ -60,10 +60,10 @@ const KIND = {
  * or, with `inside`, the page inside a window that stays the same size.
  */
 class Device {
-  constructor(parent, { kind = 'phone', anchor, k, dark = false, statusTime = '', barBg = '#F9F7F2', wall = '', life = null, inside = false, address = FILM.address }) {
+  constructor(parent, { kind = 'phone', anchor, k, statusTime = '', barBg = '#F9F7F2', wall = '', life = null, inside = false, address = FILM.address }) {
     Object.assign(this, KIND[kind], { kind, anchor, k, barBg, life, inside });
     const P = kind !== 'laptop';
-    this.root = el('div', `device ${kind}${dark ? ' dark' : ''}`, parent);
+    this.root = el('div', `device ${kind}`, parent);
     this.body = el('div', 'device-body', this.root);
     this.body.style.cssText = `width:${this.vw}px;height:${this.vh + this.top}px;border-width:${this.bezel}px`;
     this.bar = el('div', 'device-bar', this.body, P
@@ -135,11 +135,10 @@ class Device {
   /** A soft circle where a finger lands. x and y are page pixels on that screen. */
   tap(screen, t, x, y, fixed = false) { const e = el('div', 'tap', this.view); this.marks.push({ type: 'tap', screen, t, x, y, e, fixed }); sound(t, 'tap'); }
   /** A tap on a part that stays put while the page scrolls (x and y on the screen, not the page). */
-  tapFixed(screen, t, x, y) { this.tap(screen, t, x, y, true); }
   tapPart(screen, t, key, { fx = 0.5, fy = 0.5 } = {}) { const b = STILLS[screen.name].fixed[key]; this.tap(screen, t, b.x + b.w * fx, b.y + b.h * fy, true); }
   tapBox(screen, t, key, { fx = 0.5, fy = 0.5 } = {}) { const b = typeof key === 'string' ? box(screen.name, key) : key; this.tap(screen, t, b.x + b.w * fx, b.y + b.h * fy); }
   /** A ring round a part of the screen, from one time to another. `wash` fills it softly instead (a list row). */
-  ring(screen, from, to, b, { pad = 6, radius = 10, wash = false, fixed = false, cover = '' } = {}) { const e = el('div', `ring${wash ? ' wash' : ''}${cover ? ' cover' : ''}`, this.view); this.marks.push({ type: 'ring', screen, from, to, b, pad, radius, e, fixed, cover }); }
+  ring(screen, from, to, b, { pad = 6, radius = 10, wash = false, fixed = false } = {}) { const e = el('div', `ring${wash ? ' wash' : ''}`, this.view); this.marks.push({ type: 'ring', screen, from, to, b, pad, radius, e, fixed }); }
   ringBox(screen, from, to, key, opts) { this.ring(screen, from, to, box(screen.name, key), opts); }
   ringPart(screen, from, to, key, opts = {}) { this.ring(screen, from, to, STILLS[screen.name].fixed[key], { ...opts, fixed: true }); }
   draw(t) {
@@ -191,8 +190,8 @@ class Device {
         const on = a > 0 && m.screen.visible;
         m.e.style.display = on ? 'block' : 'none';
         if (!on) continue;
-        const grow = m.cover ? 0 : (1 - ramp(t, m.from, 0.35)) * 6;
-        m.e.style.cssText = `display:block;left:${m.b.x - m.pad - grow}px;top:${m.b.y - y - m.pad - grow}px;width:${m.b.w + 2 * (m.pad + grow)}px;height:${m.b.h + 2 * (m.pad + grow)}px;border-radius:${m.radius}px;opacity:${a}${m.cover ? `;background:${m.cover}` : ''}`;
+        const grow = (1 - ramp(t, m.from, 0.35)) * 6;
+        m.e.style.cssText = `display:block;left:${m.b.x - m.pad - grow}px;top:${m.b.y - y - m.pad - grow}px;width:${m.b.w + 2 * (m.pad + grow)}px;height:${m.b.h + 2 * (m.pad + grow)}px;border-radius:${m.radius}px;opacity:${a}`;
       }
     }
     this.root.style.opacity = alive;
@@ -220,8 +219,8 @@ class Device {
 
 /** The words beside the device: a small clock chip that stays, and headlines that swap in one place under it. */
 class Caption {
-  constructor(parent, { x, y, w, align = 'left', dark = false, size = 1 }) {
-    this.root = el('div', `caption ${align}${dark ? ' dark' : ''}`, parent);
+  constructor(parent, { x, y, w, size = 1 }) {
+    this.root = el('div', 'caption', parent);
     this.root.style.cssText = `left:${x}px;top:${y}px;width:${w}px;--size:${size}`;
     const chips = el('div', 'chips', this.root);
     this.chip = el('div', 'chip', chips, '<i></i><span></span>');
@@ -230,7 +229,7 @@ class Caption {
     this.items = []; this.whos = [];
   }
   /** A second chip beside the clock that says whose screen is showing: you, or your customer. */
-  who(text, from, to) { const e = el('div', `chip who${/customer/i.test(text) ? ' other' : ''}`, this.whoBox); e.textContent = text; this.whos.push({ e, from, to }); return this; }
+  who(text, from, to) { const e = el('div', `chip who${text === CUSTOMER ? ' other' : ''}`, this.whoBox); e.textContent = text; this.whos.push({ e, from, to }); return this; }
   clock(text, from) { this.clockAt = from; this.chip.querySelector('span').textContent = text; return this; }
   /**
    * A headline from one time to another. Parts split with " · " can arrive one by one (`stagger`: a time for each)
