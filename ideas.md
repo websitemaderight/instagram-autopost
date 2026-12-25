@@ -167,6 +167,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** a useful, non-selling checklist that answers an owner's question. Don't copy the 3 minutes, the free hosting and SSL, the Google promise or the marketing tools.
 - **Used in:** r10-v1, queued for Mon 4 Jan 2027
 
+### 12. "We'll get a website later" in moving text
+
+- **Link:** https://www.instagram.com/p/DfVjd5GgZw_/ (@alphaagency1)
+- **Sent by Anu:** 25 Dec 2026, as a sample Reel.
+- **What it is:** 62 second Reel in Hinglish made only of moving text and simple drawings, with a voice. No people, photos or real websites.
+- **Hook:** you think the business is small now, so the website can wait? A to-do list has two items ticked and "get a website" still open, its date slipping from today to tomorrow, next month, then "later" (0 to 5 s).
+- **Structure:** a growth graph moves the website from the end of the line to the start: it isn't for after you grow, it helps you grow (5 to 10 s); "one minute, do the maths" on a white card, 4 extra orders x Rs 5,000 a month, labelled as an example (11 to 20 s); six bars climb to six months of "later" in one big number (20 to 25 s); the worst part, a customer who can't find you becomes someone else's regular (25 to 32 s); you don't need a big website, a fan of pages shrinks to one (32 to 36 s); three numbered things on one phone: products and prices, an easy way to order, trust (36 to 51 s); small business, professional identity, over a web address (51 to 54 s); comment "WEBSITE" for free advice, small logo at the bottom (54 to 62 s).
+- **Look:** pale grey paper background, heavy black sans mixed with a thin italic serif, key words in black boxes, one blue accent. Words appear blurred and sharpen as they are spoken. A large four-point star turns in the corner of the first and later scenes.
+- **Audio:** a voice speaking Hinglish throughout (original audio).
+- **Why it could work:** it opens on the exact excuse owners use, makes the cost of waiting visible, then makes starting feel small.
+- **Results seen (25 Dec 2026):** 8,803 views, 331 likes and 53 comments, on an account with 2K followers and 15 posts. Healthy for its size, not viral.
+- **Fits us for:** owners who keep putting a website off. Don't copy the extra orders, the "loss" in rupees or the lost customer line, because we can't promise sales. Count time spent answering the same question instead.
+- **Used in:** r12-v1, queued for Thu 7 Jan 2027
+
 ## Sample posts
 
 # 2. Our own ideas
@@ -191,7 +205,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 - Included in every plan: SSL. "Why do some websites say 'Not secure'?" / "Without SSL, details travel like a postcard. Ours are sealed." End: logo, "Comment PREVIEW to see a website with this included." Made as Reel 11 (r11-v1, queued for Sat 2 Jan 2027) (its script and ending have their own approved wording), so don't make it again.
 
-- Included in every plan: SEO. "How does Google know what you sell?" / "Like a clear signboard, so Google can read your business." End: logo, "Comment PREVIEW to see a website with this included."
+- Included in every plan: SEO. "How does Google know what you sell?" / "Like a clear signboard, so Google can read your business." End: logo, "Comment PREVIEW to see a website with this included." Made as Reel 13 (r13-v1, queued for Wed 6 Jan 2027), Part 1 of the series "Website की ABC" (its script and ending have their own approved wording), so don't make it again.
 
 - Included in every plan: Hosting. "Where does your website actually live?" / "Like rent for your business space. With us, standard hosting is free." End: logo, "Comment PREVIEW to see a website with this included."
 
@@ -208,5 +222,13 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - Helping owners decide: Domain, hosting and website. "Domain, hosting, website: what's the difference?" / "Domain is the address. Hosting is the land. Website is the building." End: logo, "Comment PREVIEW to see your future website."
 
 - Helping owners decide: Support renewal. "Do you have to renew website support?" / "No, it's optional. Your website stays online while your domain is renewed." End: logo, "Comment PREVIEW to see your future website."
+
+- Series for later (concepts collected by Anu, 25 Dec 2026; none started). Only the concept is agreed: the title, script and on-screen words of every part still need Anu's approval before anything is made.
+  - "Website बनवाने से पहले": one question to ask any website developer in each part, such as who owns the domain or what renewal costs. It builds trust, and people save it.
+  - "एक दुकान, एक website": a different business each time (salon, boutique, sweet shop, coaching class), and what its website should have. Owners share the one about their trade.
+  - "ये गलती मत करना": one common website mistake and its fix, such as blurry photos or a hidden phone number.
+  - "Website बनते देखो": one website built from a blank page to launch, a step per part. People come back to see it finished.
+  - "Customer क्या सोचता है": short, funny scenes from the customer's side, such as asking "price?" and getting no reply.
+  - Website features (Anu's own idea, no title yet): one feature from one of the websites we built in each part, checked on the live site first. The Drape Room feature Reels belong here.
 
 ## Stories

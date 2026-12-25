@@ -10,9 +10,10 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 - `ai_label: true` on a Reel sets Instagram's AI disclosure (`is_ai_generated`) when it is created; used for AI-voiced Reels. If Meta rejects the flag the Reel still posts and the log prints a warning. Facebook has no such flag on this endpoint, so the Facebook caption says the voiceover is AI-made.
 - Formats in `queue.json`: `carousel`/`image` (images), `reel` (video + cover), `story` (one image or video, no caption; stickers must be added by hand).
 - `.github/workflows/refresh-token.yml`: manual only; needed just for an Instagram Login token (IG_API_HOST=instagram).
+- `demo-kit/`: builds the longer voiceover demo films of our websites, widescreen and vertical. See `demo-kit/README.md`.
 - `generator/`: source that rebuilds every post and Reel, one folder per week named by its Monday. See `generator/README.md`.
 
-- `scripts/voiceover.py` + `.github/workflows/voiceover.yml`: Hinglish Reel voiceovers with Google Text-to-Speech (Chirp 3 HD, any hi-IN voice; pick the one that fits the Reel, and run the "Make voiceovers" workflow with "list_voices" to see the names). Add a request file in `voiceovers/requests/` (list of `{id, voice, text}`) and push; MP3s land in `voiceovers/audio/`. Every call, retries included, is logged in `tts_usage.json`. Opens a GitHub issue at 50% of the 1M free characters a month and stops at 90%.
+- `scripts/voiceover.py` + `.github/workflows/voiceover.yml`: Hinglish Reel voiceovers with Google Text-to-Speech (Chirp 3 HD, any hi-IN voice; pick the one that fits the Reel, and run the "Make voiceovers" workflow with "list_voices" to see the names). Add a request file in `voiceovers/requests/` (list of `{id, voice, text}`, plus an optional `rate` for speed: 1.0 is normal, 0.85 is slower) and push; MP3s land in `voiceovers/audio/`. Every call, retries included, is logged in `tts_usage.json`. Opens a GitHub issue at 50% of the 1M free characters a month and stops at 90%.
 
 ## Secrets (Settings → Secrets and variables → Actions)
 Instagram and Facebook use separate tokens; the accounts do not need to be linked.

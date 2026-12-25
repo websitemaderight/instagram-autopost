@@ -1,0 +1,16 @@
+{
+  "name": "Aurelle",
+  "initial": "A",
+  "address": "jewellerystore.websitemaderight.com",
+  "url": "https://jewellerystore.websitemaderight.com",
+  "adminLabel": "Shop admin",
+  "colours": ["#5B1A2B", "#F9F1E7"],
+  "customer": "Your customer",
+  "start_sound": "door",
+  "voice": "Iapetus",
+  "takes": "demo-aurelle",
+  "photos": ["photos/1.jpg", "photos/2.jpg", "photos/3.jpg"],
+  "stops": [],
+  "hide": [],
+  "music": [[1, "open"], [2, "day"], [4, "close"]]
+}

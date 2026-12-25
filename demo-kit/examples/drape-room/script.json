@@ -1,0 +1,81 @@
+[
+  {"scene": 0, "title": "Opening: who this video is for", "rows": [
+    {"voice": "क्या आपका अपना boutique या clothing store है,", "picture": "Three outfits from the store, side by side, on screen from the first frame. Our mark in the corner. Soft music starts.", "screen": "Own a boutique or clothing store?"},
+    {"voice": "या आप घर से कपड़े बेचते हैं?", "picture": "The same outfits, drifting slowly.", "screen": "Or sell clothes from home?"},
+    {"voice": "सोचिए, आपकी अपनी एक website हो,", "picture": "The outfits make way for a phone showing the store's home page, its banner video playing.", "screen": "Imagine your own website"},
+    {"voice": "जहाँ customers दिन हो या रात, कभी भी order कर सकें।", "picture": "The room turns to night around the phone. The store stays lit on its screen.", "screen": "Open for orders, day and night"},
+    {"voice": "तो आपका एक दिन कुछ ऐसा हो सकता है।", "picture": "Night lifts into morning light and the line of the day appears.", "screen": "A day with your own online store"} ]},
+  {"scene": 1, "title": "7:30 AM: Orders came in overnight", "rows": [
+    {"voice": "Good morning! सुबह के साढ़े सात बजे हैं, और चाय अभी हाथ में है।", "picture": "Morning light. A phone on a table beside a steaming cup of chai. Music starts softly.", "screen": "7:30 AM"},
+    {"voice": "Store खुलने में देर है, लेकिन रात में तीन orders आ चुके हैं।", "picture": "A thumb taps the Shop admin icon and the dashboard opens like an app. Its home screen shows three new orders waiting.", "screen": "3 new orders overnight"},
+    {"voice": "Payment भी हो चुका है, और हर order का email आपके inbox में आपका इंतज़ार कर रहा है।", "picture": "The three orders in the list, each with its amount paid. Then the inbox, with one email for each order.", "screen": "Already paid · One email for every order"} ]},
+  {"scene": 2, "title": "Meet the store", "rows": [
+    {"voice": "मिलिए The Drape Room से।", "picture": "The home page banner video fills a laptop screen and holds.", "screen": "The Drape Room"},
+    {"voice": "ये एक online clothing store है, जिसे हमने, यानी WebsiteMadeRight ने, बनाया है।", "picture": "The banner keeps playing. Our logo sits small in a corner.", "screen": "A website we built"},
+    {"voice": "आइए, आज का पूरा दिन इसके साथ बिताते हैं, और देखते हैं कि ऐसी website आपका काम कितना आसान कर देती है।", "picture": "A slow scroll down the home page, past shop by occasion, new arrivals and the collections.", "screen": "One day with this website"} ]},
+  {"scene": 3, "title": "10:00 AM: Orders out the door", "rows": [
+    {"voice": "दस बज गए। चलिए, रात में आए orders भेज देते हैं।", "picture": "Orders in the dashboard, on a phone. The three overnight orders sit in the Active list.", "screen": "10:00 AM · Time to ship"},
+    {"voice": "Confirm, pack, ship। हर step, बस एक tap।", "picture": "Close on one order. A tap on Confirm and the order glows. A tap on Pack and it glows again. Ship is next.", "screen": "Confirm · Pack · Ship"},
+    {"voice": "Packing slip print कीजिए,", "picture": "The packing slip opens, ready to print.", "screen": "Packing slip"},
+    {"voice": "courier का tracking number डालिए, और बाक़ी website पर छोड़ दीजिए।", "picture": "A tap on Ship. The courier is picked and the tracking number typed. The order glides into the Shipped tab.", "screen": "Tracking number"},
+    {"voice": "Customer को email अपने आप चला जाता है, tracking link के साथ।", "picture": "A customer’s phone. The shipping email arrives, and its tracking link is highlighted.", "screen": "Shipping email, sent by itself"},
+    {"voice": "अब किसी को पूछना नहीं पड़ता, “मेरा parcel कहाँ है?”", "picture": "Hold on the email, with the tracking link glowing.", "screen": "No more “Where is my parcel?”"} ]},
+  {"scene": 4, "title": "12:30 PM: New stock arrives", "rows": [
+    {"voice": "साढ़े बारह बजे हैं, और आज products का नया stock आया है। चलिए, website पर डालते हैं।", "picture": "The dashboard on a phone. Products opens, and a thumb taps Add a product.", "screen": "12:30 PM · New stock"},
+    {"voice": "नाम और दाम लिखिए, photos upload कीजिए।", "picture": "The name and price are typed. Several photos are picked at once.", "screen": "Name · Price · Photos"},
+    {"voice": "Crop और resize की फ़िक्र मत कीजिए, वो website ख़ुद कर लेती है।", "picture": "The photos crop themselves to one shape and line up in a row.", "screen": "Photos fitted for you"},
+    {"voice": "हर रंग और हर size का अपना stock डालिए।", "picture": "The stock boxes, with a number for every colour and size.", "screen": "Stock for every colour and size"},
+    {"voice": "अब shop में दिखा दीजिए, और outfit आपके customers के सामने है।", "picture": "The product is set to show in the shop. Cut to the store, where the outfit is first under New arrivals.", "screen": "Live in your store"},
+    {"voice": "और आख़िरी piece बिकते ही, वो size अपने आप sold out दिखने लगता है।", "picture": "The product page on a customer’s phone. One size is switched off.", "screen": "Sold-out sizes switch off by themselves"} ]},
+  {"scene": 5, "title": "1:30 PM: Meanwhile, a customer is browsing", "rows": [
+    {"voice": "डेढ़ बजे, आप आराम से lunch कीजिए। आपकी website काम पर है।", "picture": "The owner’s phone rests beside a lunch plate. Cut to a customer’s phone, opening the store’s home page.", "screen": "1:30 PM · Your website is at work"},
+    {"voice": "कोई शादी के लिए कुछ ढूँढ रहा है,", "picture": "Shop by occasion, and a tap on Weddings.", "screen": "Shop by occasion"},
+    {"voice": "कोई अपने budget में,", "picture": "The three price cards, from under ₹10,000 to above ₹20,000.", "screen": "Shop by budget"},
+    {"voice": "और किसी को बस हरे रंग का ही outfit ख़रीदना है।", "picture": "What’s your colour? A tap on Green, and the row fills with green outfits.", "screen": "Shop by colour"},
+    {"voice": "तीनों को रास्ता home page पर ही मिल जाता है।", "picture": "One smooth scroll up the home page, past all three sections.", "screen": "All on the home page"},
+    {"voice": "और spelling ग़लत हो जाए, तो कोई बात नहीं। Search सही शब्द ख़ुद सुझा देती है।", "picture": "“velvt” is typed into search. “Did you mean velvet?” appears, and one tap shows the velvet outfits.", "screen": "Search that forgives spelling"} ]},
+  {"scene": 6, "title": "The outfit, up close", "rows": [
+    {"voice": "और customer photo zoom करके outfit को क़रीब से भी देख सकते हैं।", "picture": "A product page on the customer’s phone. A tap on the photo opens it full screen, and a gentle zoom brings the embroidery closer.", "screen": "Zoom in for a closer look"},
+    {"voice": "Standard size में outfit नहीं चाहिए? तो कोई बात नहीं, custom stitched चुन लीजिए।", "picture": "Back on the page, the sizes from XS to XXL. A tap on Custom stitched.", "screen": "Custom stitched"},
+    {"voice": "Stitching का charge price में अपने आप add हो जाएगा।", "picture": "The price changes to include the stitching charge.", "screen": "Stitching charge added by itself"} ]},
+  {"scene": 7, "title": "The order", "rows": [
+    {"voice": "Customer को outfit पसंद आ गया? बस एक tap, और वो सीधा bag में।", "picture": "A tap on Add to bag. The bag slides in with the outfit inside.", "screen": "One tap to the bag"},
+    {"voice": "आपके offers वहाँ अपने आप लग जाते हैं।", "picture": "In the bag, the running offer is already applied and the total has come down.", "screen": "Offers apply by themselves"},
+    {"voice": "और कई offers चल रहे हों, तो website वही चुनती है जिसमें customer का सबसे ज़्यादा फ़ायदा हो। ताकि आपका customer ख़ुश रहे।", "picture": "A discount code is typed as well. The bag keeps whichever saves more, says so in plain words, and shows the amount saved.", "screen": "The best offer wins"},
+    {"voice": "Customer को account बनाने की भी ज़रूरत नहीं।", "picture": "Checkout opens straight away, with no sign-in.", "screen": "No account needed"},
+    {"voice": "Address डाला, online payment किया, और हो गया order। Simple!", "picture": "A made-up address is typed, then a tap on Continue to payment.", "screen": "Address · Pay online · Done"},
+    {"voice": "और उसी पल, आपके dashboard पर एक नया order आ गया। बधाई हो!", "picture": "The owner’s phone. The new-order alert glows at the top of the dashboard.", "screen": "New order!"} ]},
+  {"scene": 8, "title": "3:00 PM: A customer has a question", "rows": [
+    {"voice": "तीन बजे, एक customer को कुछ पूछना है।", "picture": "A product page on a customer’s phone, with the green WhatsApp icon in the corner.", "screen": "3:00 PM · A customer has a question"},
+    {"voice": "Customer WhatsApp icon पर tap करते हैं, और message में outfit का नाम और रंग पहले से लिखा आ जाता है।", "picture": "A tap on the icon. WhatsApp opens with the message already typed: the outfit’s name, its colour and its link.", "screen": "Outfit and colour, already typed"},
+    {"voice": "तो आपको पूछना नहीं पड़ता कि सवाल कौन से outfit के बारे में है।", "picture": "The owner’s phone. The message arrives with the outfit named, and the owner starts a reply.", "screen": "You know which outfit"} ]},
+  {"scene": 9, "title": "5:00 PM: A festival offer", "rows": [
+    {"voice": "शाम हो गई, और त्योहारों के दिन भी हैं। चलिए, एक नया offer बना लेते हैं।", "picture": "Offers in the dashboard, and a tap to add a new offer.", "screen": "5:00 PM · A festival offer"},
+    {"voice": "कितना discount, किन collections पर, और कब से कब तक valid?", "picture": "The form is filled in: the discount, the collections it covers, and its start and end dates.", "screen": "How much · Which collections · Which dates"},
+    {"voice": "बस तीन आसान सवाल, और offer तैयार।", "picture": "The three questions in one view, with the line shoppers will see underneath. A tap on Save.", "screen": "Three simple questions"},
+    {"voice": "वो website के सबसे ऊपर ख़ुद-ब-ख़ुद दिखने लगता है।", "picture": "The store’s home page. The new offer is on the strip at the very top.", "screen": "Live at the top of your store"},
+    {"voice": "और जिन customers ने offers के लिए हाँ कहा है, उन्हें discount code भी यहीं से email हो जाता है।", "picture": "Back in the dashboard, a discount code is opened and Email this offer is tapped. The choice between all subscribers and chosen customers shows, with a few made-up customers ticked.", "screen": "Email a discount code · To everyone, or a chosen few"},
+    {"voice": "और पता है ना? हाथ में discount code हो, तो customer का दोबारा आने का मन बन ही जाता है।", "picture": "A customer’s phone. The offer email opens with the code inside, and a tap goes to the store.", "screen": "A reason to come back"} ]},
+  {"scene": 10, "title": "8:00 PM: A review comes in", "rows": [
+    {"voice": "आठ बजे, एक अच्छी ख़बर। एक review आया है।", "picture": "The dashboard on a phone. Reviews shows one waiting. It opens: five stars, a few words and a photo.", "screen": "8:00 PM · A new review"},
+    {"voice": "Order ship होने के सात दिन बाद, website ख़ुद customer से review माँग लेती है। आपको याद भी नहीं रखना पड़ता।", "picture": "A quick look back at how it came in: the review request email on the customer’s phone, a tap, the stars picked and the review sent.", "screen": "Asked for by the website, 7 days after shipping"},
+    {"voice": "आप बस approve कीजिए, और तय कीजिए कि वो home page पर दिखे या नहीं।", "picture": "Back in the dashboard. One tap on Approve, then the On home page switch is turned on. Cut to the review gliding past on the home page.", "screen": "You approve · You choose the home page"} ]},
+  {"scene": 11, "title": "10:00 PM: The day’s numbers", "rows": [
+    {"voice": "रात के दस बजे। चलिए देखते हैं, आज कितनी sale हुई, और पिछले हफ़्ते के मुक़ाबले कैसी रही।", "picture": "Signed in as the owner. The dashboard’s home screen, then close on Today’s sales: the day’s total, and how it compares with the same time last week.", "screen": "10:00 PM · Today’s sales, against last week"},
+    {"voice": "ये reports बड़े काम की चीज़ हैं।", "picture": "Reports opens on the sales chart.", "screen": "Reports"},
+    {"voice": "ये बताती हैं कि कौन सा product, collection, size और रंग सबसे ज़्यादा बिकता है, ताकि आप वैसी चीज़ें थोड़ी ज़्यादा रख सकें।", "picture": "A slow scroll through the top products, collections, sizes and colours. The first row of each list is highlighted as its word is spoken.", "screen": "What sells most: Product · Collection · Size · Colour"},
+    {"voice": "कौन से customers सबसे ज़्यादा ख़रीदते हैं, ताकि आप उन्हें special discount code भेज सकें।", "picture": "The Customers tab, with the list of top customers. Every name is made up.", "screen": "Your top customers"},
+    {"voice": "और कौन सा offer कितनी sale लाया।", "picture": "The Offers tab: what each offer gave away, and what it brought in.", "screen": "What each offer brought in"},
+    {"voice": "ये reports सिर्फ़ आपके, यानी owner के, लिए हैं।", "picture": "Pull back to the whole Reports page.", "screen": "Reports are for the owner only"} ]},
+  {"scene": 12, "title": "11:00 PM: Closed, and still open", "rows": [
+    {"voice": "ग्यारह बजे। अब आप आराम कीजिए।", "picture": "The owner’s phone is put down, screen off. The room goes dark.", "screen": "11:00 PM"},
+    {"voice": "क्योंकि कोई, कहीं, अभी भी आपका नया collection देख रहा है।", "picture": "Somewhere else in the dark, one phone is lit. A thumb scrolls through New arrivals.", "screen": "Someone is still browsing"},
+    {"voice": "अपना रंग चुन रहा है। Order कर रहा है।", "picture": "Close on the screen: a tap on a colour, then Add to bag and checkout.", "screen": "Choosing · Ordering"},
+    {"voice": "Store बंद है। लेकिन आपकी website खुली है।", "picture": "Pull back to the one lit phone in the dark room, and hold.", "screen": "Your store is closed. Your website is open."} ]},
+  {"scene": 13, "title": "Your store", "rows": [
+    {"voice": "तो ये था, आपकी website के साथ एक दिन।", "picture": "The day replays in three quick flashes, each with its clock time: the morning orders, the new stock, the day’s numbers.", "screen": "One day. One website."},
+    {"voice": "अब सोचिए, इसी website पर आपके store का नाम हो, आपका logo हो, और आपके अपने products हों। मज़ा आ जाए, है ना?", "picture": "The home page. The store’s name fades into “Your store name”, the logo into an empty space, and the outfit photos into empty frames, each on its own word.", "screen": "Your name. Your logo. Your products."},
+    {"voice": "अपनी website का free preview देखना चाहते हैं? तो हमें contact कीजिए।", "picture": "The store on a phone, a tablet and a laptop together. Our WhatsApp number and website slide in below.", "screen": "Free preview of your website · WhatsApp +91 94672 80004 · websitemaderight.com"},
+    {"voice": "पहले preview देखिए, फिर आराम से फ़ैसला कीजिए।", "picture": "The three screens and the contact details stay.", "screen": "Free preview of your website"},
+    {"voice": "Business आपका, website बनाने की ज़िम्मेदारी हमारी। WebsiteMadeRight.", "picture": "The end card: logo, then the tagline. As our name is said, a small line and the contacts appear. The music finishes here.", "screen": "Business aapka, website banane ki zimmedaari hamari.", "take": "tagline"} ]}
+]

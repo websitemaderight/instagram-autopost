@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 21711,
+      "chars": 26870,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -254,6 +254,244 @@
           "try": 1
         },
         {
+          "at": "2026-12-24T11:19:09+05:30",
+          "id": "ending-1",
+          "voice": "Sulafat",
+          "chars": 59,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:19:10+05:30",
+          "id": "ending-2",
+          "voice": "Sulafat",
+          "chars": 68,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:19:43+05:30",
+          "id": "ending-3",
+          "voice": "Sulafat",
+          "chars": 59,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:21:46+05:30",
+          "id": "ending-4",
+          "voice": "Sulafat",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:23:35+05:30",
+          "id": "ending-5",
+          "voice": "Sulafat",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:24:51+05:30",
+          "id": "ending-6",
+          "voice": "Sulafat",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:24:52+05:30",
+          "id": "ending-7",
+          "voice": "Sulafat",
+          "chars": 59,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:25:42+05:30",
+          "id": "ending-8",
+          "voice": "Sulafat",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:27:22+05:30",
+          "id": "ending-9",
+          "voice": "Sulafat",
+          "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:27:23+05:30",
+          "id": "ending-10",
+          "voice": "Achernar",
+          "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:27:24+05:30",
+          "id": "ending-11",
+          "voice": "Vindemiatrix",
+          "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:30:16+05:30",
+          "id": "ending-12",
+          "voice": "Sulafat",
+          "chars": 51,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:31:32+05:30",
+          "id": "ending-13",
+          "voice": "Sulafat",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:33:01+05:30",
+          "id": "ending-14",
+          "voice": "Sulafat",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:33:39+05:30",
+          "id": "ending-15",
+          "voice": "Sulafat",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:16+05:30",
+          "id": "ending-16",
+          "voice": "Sulafat",
+          "chars": 46,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:17+05:30",
+          "id": "ending-17",
+          "voice": "Sulafat",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:55+05:30",
+          "id": "ending-18",
+          "voice": "Sulafat",
+          "chars": 50,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:56+05:30",
+          "id": "ending-19",
+          "voice": "Sulafat",
+          "chars": 49,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:35:50+05:30",
+          "id": "ending-20",
+          "voice": "Sulafat",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:38:34+05:30",
+          "id": "ending-21",
+          "voice": "Sulafat",
+          "chars": 68,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:48+05:30",
+          "id": "ending-22",
+          "voice": "Sulafat",
+          "chars": 53,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:49+05:30",
+          "id": "ending-23",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:50+05:30",
+          "id": "ending-24",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:52+05:30",
+          "id": "ending-25",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:53+05:30",
+          "id": "ending-26",
+          "voice": "Sulafat",
+          "chars": 53,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:54+05:30",
+          "id": "ending-27",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:41:49+05:30",
+          "id": "ending-28",
+          "voice": "Sulafat",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:41:50+05:30",
+          "id": "ending-29",
+          "voice": "Sulafat",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:41:50+05:30",
+          "id": "ending-30",
+          "voice": "Sulafat",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:45:00+05:30",
+          "id": "ending-31",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:45:01+05:30",
+          "id": "ending-32",
+          "voice": "Sulafat",
+          "chars": 53,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:45:02+05:30",
+          "id": "ending-33",
+          "voice": "Sulafat",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:45:03+05:30",
+          "id": "ending-34",
+          "voice": "Sulafat",
+          "chars": 73,
+          "try": 1
+        },
+        {
           "at": "2026-12-25T10:55:55+05:30",
           "id": "demo-sample-sulafat",
           "voice": "Sulafat",
@@ -394,6 +632,90 @@
           "try": 1
         },
         {
+          "at": "2026-12-25T11:19:47+05:30",
+          "id": "r12-01",
+          "voice": "Umbriel",
+          "chars": 72,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:47+05:30",
+          "id": "r12-02",
+          "voice": "Umbriel",
+          "chars": 82,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:49+05:30",
+          "id": "r12-03",
+          "voice": "Umbriel",
+          "chars": 122,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:49+05:30",
+          "id": "r12-04",
+          "voice": "Umbriel",
+          "chars": 67,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:50+05:30",
+          "id": "r12-05",
+          "voice": "Umbriel",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:51+05:30",
+          "id": "r12-06",
+          "voice": "Umbriel",
+          "chars": 56,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:51+05:30",
+          "id": "r12-07",
+          "voice": "Umbriel",
+          "chars": 43,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:52+05:30",
+          "id": "r12-08",
+          "voice": "Umbriel",
+          "chars": 35,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:53+05:30",
+          "id": "r12-09",
+          "voice": "Umbriel",
+          "chars": 51,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:53+05:30",
+          "id": "r12-10",
+          "voice": "Umbriel",
+          "chars": 37,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:54+05:30",
+          "id": "r12-11",
+          "voice": "Umbriel",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:19:54+05:30",
+          "id": "r12-12",
+          "voice": "Umbriel",
+          "chars": 50,
+          "try": 1
+        },
+        {
           "at": "2026-12-25T11:23:56+05:30",
           "id": "demo-final-s06-b",
           "voice": "Iapetus",
@@ -405,6 +727,244 @@
           "id": "demo-final-s06-c",
           "voice": "Iapetus",
           "chars": 196,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:19+05:30",
+          "id": "r12-01a",
+          "voice": "Algieba",
+          "chars": 72,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:20+05:30",
+          "id": "r12-02a",
+          "voice": "Algieba",
+          "chars": 82,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:29+05:30",
+          "id": "r12-03a",
+          "voice": "Algieba",
+          "chars": 122,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:30+05:30",
+          "id": "r12-04a",
+          "voice": "Algieba",
+          "chars": 67,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:32+05:30",
+          "id": "r12-05a",
+          "voice": "Algieba",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:33+05:30",
+          "id": "r12-06a",
+          "voice": "Algieba",
+          "chars": 56,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:33+05:30",
+          "id": "r12-07a",
+          "voice": "Algieba",
+          "chars": 43,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:34+05:30",
+          "id": "r12-08a",
+          "voice": "Algieba",
+          "chars": 35,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:36+05:30",
+          "id": "r12-09a",
+          "voice": "Algieba",
+          "chars": 51,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:38+05:30",
+          "id": "r12-10a",
+          "voice": "Algieba",
+          "chars": 37,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:39+05:30",
+          "id": "r12-11a",
+          "voice": "Algieba",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:41+05:30",
+          "id": "r12-12a",
+          "voice": "Algieba",
+          "chars": 50,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:43+05:30",
+          "id": "r12-01i",
+          "voice": "Iapetus",
+          "chars": 72,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:45+05:30",
+          "id": "r12-02i",
+          "voice": "Iapetus",
+          "chars": 82,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:47+05:30",
+          "id": "r12-03i",
+          "voice": "Iapetus",
+          "chars": 122,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:49+05:30",
+          "id": "r12-04i",
+          "voice": "Iapetus",
+          "chars": 67,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:50+05:30",
+          "id": "r12-05i",
+          "voice": "Iapetus",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:51+05:30",
+          "id": "r12-06i",
+          "voice": "Iapetus",
+          "chars": 56,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:52+05:30",
+          "id": "r12-07i",
+          "voice": "Iapetus",
+          "chars": 43,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:54+05:30",
+          "id": "r12-08i",
+          "voice": "Iapetus",
+          "chars": 35,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:56+05:30",
+          "id": "r12-09i",
+          "voice": "Iapetus",
+          "chars": 51,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:57+05:30",
+          "id": "r12-10i",
+          "voice": "Iapetus",
+          "chars": 37,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:57+05:30",
+          "id": "r12-11i",
+          "voice": "Iapetus",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:32:58+05:30",
+          "id": "r12-12i",
+          "voice": "Iapetus",
+          "chars": 50,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:42:58+05:30",
+          "id": "r13-01",
+          "voice": "Iapetus",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:42:59+05:30",
+          "id": "r13-02",
+          "voice": "Iapetus",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:43:00+05:30",
+          "id": "r13-03",
+          "voice": "Iapetus",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:43:01+05:30",
+          "id": "r13-04",
+          "voice": "Iapetus",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:43:02+05:30",
+          "id": "r13-05",
+          "voice": "Iapetus",
+          "chars": 79,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:43:03+05:30",
+          "id": "r13-06",
+          "voice": "Iapetus",
+          "chars": 63,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:43:04+05:30",
+          "id": "r13-07",
+          "voice": "Iapetus",
+          "chars": 97,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:43:05+05:30",
+          "id": "r13-08",
+          "voice": "Iapetus",
+          "chars": 131,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:43:07+05:30",
+          "id": "r13-09",
+          "voice": "Iapetus",
+          "chars": 103,
+          "try": 1
+        },
+        {
+          "at": "2026-12-25T11:43:07+05:30",
+          "id": "r13-10",
+          "voice": "Iapetus",
+          "chars": 68,
           "try": 1
         },
         {
