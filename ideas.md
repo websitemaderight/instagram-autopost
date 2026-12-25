@@ -167,6 +167,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** a useful, non-selling checklist that answers an owner's question. Don't copy the 3 minutes, the free hosting and SSL, the Google promise or the marketing tools.
 - **Used in:** r10-v1, queued for Mon 4 Jan 2027
 
+### 12. "We'll get a website later" in moving text
+
+- **Link:** https://www.instagram.com/p/DfVjd5GgZw_/ (@alphaagency1)
+- **Sent by Anu:** 25 Dec 2026, as a sample Reel.
+- **What it is:** 62 second Reel in Hinglish made only of moving text and simple drawings, with a voice. No people, photos or real websites.
+- **Hook:** you think the business is small now, so the website can wait? A to-do list has two items ticked and "get a website" still open, its date slipping from today to tomorrow, next month, then "later" (0 to 5 s).
+- **Structure:** a growth graph moves the website from the end of the line to the start: it isn't for after you grow, it helps you grow (5 to 10 s); "one minute, do the maths" on a white card, 4 extra orders x Rs 5,000 a month, labelled as an example (11 to 20 s); six bars climb to six months of "later" in one big number (20 to 25 s); the worst part, a customer who can't find you becomes someone else's regular (25 to 32 s); you don't need a big website, a fan of pages shrinks to one (32 to 36 s); three numbered things on one phone: products and prices, an easy way to order, trust (36 to 51 s); small business, professional identity, over a web address (51 to 54 s); comment "WEBSITE" for free advice, small logo at the bottom (54 to 62 s).
+- **Look:** pale grey paper background, heavy black sans mixed with a thin italic serif, key words in black boxes, one blue accent. Words appear blurred and sharpen as they are spoken. A large four-point star turns in the corner of the first and later scenes.
+- **Audio:** a voice speaking Hinglish throughout (original audio).
+- **Why it could work:** it opens on the exact excuse owners use, makes the cost of waiting visible, then makes starting feel small.
+- **Results seen (25 Dec 2026):** 8,803 views, 331 likes and 53 comments, on an account with 2K followers and 15 posts. Healthy for its size, not viral.
+- **Fits us for:** owners who keep putting a website off. Don't copy the extra orders, the "loss" in rupees or the lost customer line, because we can't promise sales. Count time spent answering the same question instead.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
