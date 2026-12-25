@@ -4,6 +4,12 @@ Reads request files in voiceovers/requests/*.json. Each file is a list of
 {"id": "w2-reel1", "voice": "Zephyr", "text": "..."}. A request whose id
 already has an mp3 in voiceovers/audio/ is skipped unless "redo": true.
 
+To shape how a line is spoken, a request may give "markup" in place of "text"
+(the same words with Google's pause tags: [pause short], [pause], [pause long])
+or "ssml" (a <speak> document, for pauses of an exact length), and may add
+"rate" (speaking pace: 1.0 is normal, 0.9 a little slower). Chirp 3 HD takes
+no instruction about tone, so tone comes from the words and their punctuation.
+
 "voice" is the short name of any Chirp 3 HD voice Google offers in Hindi
 (India), such as "Kore" or "Charon"; pick the one that fits the Reel. Run
 `python3 scripts/voiceover.py --list` to print the voices available now. Only
@@ -71,11 +77,22 @@ def short_name(voice):
     return voice if voice.isalpha() else None
 
 
-def synth(text, voice, key):
+INPUT_KINDS = ("text", "markup", "ssml")
+
+
+def spoken_input(r):
+    """The one kind of input a request gives, and its words: ('markup', '...')."""
+    kinds = [k for k in INPUT_KINDS if (r.get(k) or "").strip()]
+    if len(kinds) != 1:
+        raise ValueError(f"give exactly one of {', '.join(INPUT_KINDS)}")
+    return kinds[0], r[kinds[0]].strip()
+
+
+def synth(kind, words, voice, key, rate=None):
     body = {
-        "input": {"text": text},
+        "input": {kind: words},
         "voice": {"languageCode": LANG, "name": PREFIX + voice},
-        "audioConfig": {"audioEncoding": "MP3"},
+        "audioConfig": {"audioEncoding": "MP3", **({"speakingRate": rate} if rate else {})},
     }
     req = urllib.request.Request(
         "https://texttospeech.googleapis.com/v1/text:synthesize",
@@ -109,10 +126,14 @@ def main():
     failed = False
     for path in sorted(glob.glob("voiceovers/requests/*.json")):
         for r in json.load(open(path)):
-            rid, text = r["id"], r["text"].strip()
+            rid = r["id"]
             dest = f"{OUT}/{rid}.mp3"
             if os.path.exists(dest) and not r.get("redo"):
                 continue
+            try:
+                kind, text = spoken_input(r)
+            except ValueError as e:
+                print(f"{rid}: {e}"); failed = True; continue
             voice = short_name(r.get("voice"))
             if not voice:
                 print(f"{rid}: voice {r.get('voice')!r} is not a {MODEL} voice name"); failed = True; continue
@@ -130,9 +151,10 @@ def main():
                 continue
             tries = sum(1 for c in m["calls"] if c["id"] == rid) + 1
             try:
-                audio = synth(text, voice, key)
+                audio = synth(kind, text, voice, key, r.get("rate"))
             except Exception as e:
-                print(f"{rid}: Google TTS failed: {e}"); failed = True; continue
+                detail = e.read().decode(errors="replace")[:300] if hasattr(e, "read") else ""
+                print(f"{rid}: Google TTS failed: {e} {detail}"); failed = True; continue
             open(dest, "wb").write(audio)
             m["chars"] += n
             m["calls"].append({"at": datetime.now(IST).isoformat(timespec="seconds"),
