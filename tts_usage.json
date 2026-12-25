@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 17324,
+      "chars": 18892,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -489,6 +489,48 @@
           "id": "demo-tag-10",
           "voice": "Iapetus",
           "chars": 154,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T01:09:23+05:30",
+          "id": "demo-open-01",
+          "voice": "Iapetus",
+          "chars": 193,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T01:09:25+05:30",
+          "id": "demo-open-02",
+          "voice": "Iapetus",
+          "chars": 262,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T01:09:27+05:30",
+          "id": "demo-open-03",
+          "voice": "Iapetus",
+          "chars": 233,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T01:09:30+05:30",
+          "id": "demo-open-04",
+          "voice": "Iapetus",
+          "chars": 339,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T01:09:33+05:30",
+          "id": "demo-open-05",
+          "voice": "Iapetus",
+          "chars": 279,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T01:09:35+05:30",
+          "id": "demo-open-06",
+          "voice": "Iapetus",
+          "chars": 262,
           "try": 1
         }
       ]
