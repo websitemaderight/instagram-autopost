@@ -179,7 +179,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Why it could work:** it opens on the exact excuse owners use, makes the cost of waiting visible, then makes starting feel small.
 - **Results seen (25 Dec 2026):** 8,803 views, 331 likes and 53 comments, on an account with 2K followers and 15 posts. Healthy for its size, not viral.
 - **Fits us for:** owners who keep putting a website off. Don't copy the extra orders, the "loss" in rupees or the lost customer line, because we can't promise sales. Count time spent answering the same question instead.
-- **Used in:** not yet
+- **Used in:** r12-v1, queued for Thu 7 Jan 2027
 
 ## Sample posts
 
