@@ -3,6 +3,7 @@
 Reads request files in voiceovers/requests/*.json. Each file is a list of
 {"id": "w2-reel1", "voice": "Zephyr", "text": "..."}. A request whose id
 already has an mp3 in voiceovers/audio/ is skipped unless "redo": true.
+An optional "rate" sets the speaking speed (1.0 is normal, 0.85 is slower).
 
 "voice" is the short name of any Chirp 3 HD voice Google offers in Hindi
 (India), such as "Kore" or "Charon"; pick the one that fits the Reel. Run
@@ -71,11 +72,11 @@ def short_name(voice):
     return voice if voice.isalpha() else None
 
 
-def synth(text, voice, key):
+def synth(text, voice, key, rate=1.0):
     body = {
         "input": {"text": text},
         "voice": {"languageCode": LANG, "name": PREFIX + voice},
-        "audioConfig": {"audioEncoding": "MP3"},
+        "audioConfig": {"audioEncoding": "MP3", "speakingRate": rate},
     }
     req = urllib.request.Request(
         "https://texttospeech.googleapis.com/v1/text:synthesize",
@@ -130,7 +131,7 @@ def main():
                 continue
             tries = sum(1 for c in m["calls"] if c["id"] == rid) + 1
             try:
-                audio = synth(text, voice, key)
+                audio = synth(text, voice, key, r.get("rate", 1.0))
             except Exception as e:
                 print(f"{rid}: Google TTS failed: {e}"); failed = True; continue
             open(dest, "wb").write(audio)

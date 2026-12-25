@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 10417,
+      "chars": 12439,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -251,6 +251,244 @@
           "id": "r11-08b",
           "voice": "Charon",
           "chars": 113,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:19:09+05:30",
+          "id": "ending-1",
+          "voice": "Sulafat",
+          "chars": 59,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:19:10+05:30",
+          "id": "ending-2",
+          "voice": "Sulafat",
+          "chars": 68,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:19:43+05:30",
+          "id": "ending-3",
+          "voice": "Sulafat",
+          "chars": 59,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:21:46+05:30",
+          "id": "ending-4",
+          "voice": "Sulafat",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:23:35+05:30",
+          "id": "ending-5",
+          "voice": "Sulafat",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:24:51+05:30",
+          "id": "ending-6",
+          "voice": "Sulafat",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:24:52+05:30",
+          "id": "ending-7",
+          "voice": "Sulafat",
+          "chars": 59,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:25:42+05:30",
+          "id": "ending-8",
+          "voice": "Sulafat",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:27:22+05:30",
+          "id": "ending-9",
+          "voice": "Sulafat",
+          "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:27:23+05:30",
+          "id": "ending-10",
+          "voice": "Achernar",
+          "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:27:24+05:30",
+          "id": "ending-11",
+          "voice": "Vindemiatrix",
+          "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:30:16+05:30",
+          "id": "ending-12",
+          "voice": "Sulafat",
+          "chars": 51,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:31:32+05:30",
+          "id": "ending-13",
+          "voice": "Sulafat",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:33:01+05:30",
+          "id": "ending-14",
+          "voice": "Sulafat",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:33:39+05:30",
+          "id": "ending-15",
+          "voice": "Sulafat",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:16+05:30",
+          "id": "ending-16",
+          "voice": "Sulafat",
+          "chars": 46,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:17+05:30",
+          "id": "ending-17",
+          "voice": "Sulafat",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:55+05:30",
+          "id": "ending-18",
+          "voice": "Sulafat",
+          "chars": 50,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:34:56+05:30",
+          "id": "ending-19",
+          "voice": "Sulafat",
+          "chars": 49,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:35:50+05:30",
+          "id": "ending-20",
+          "voice": "Sulafat",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:38:34+05:30",
+          "id": "ending-21",
+          "voice": "Sulafat",
+          "chars": 68,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:48+05:30",
+          "id": "ending-22",
+          "voice": "Sulafat",
+          "chars": 53,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:49+05:30",
+          "id": "ending-23",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:50+05:30",
+          "id": "ending-24",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:52+05:30",
+          "id": "ending-25",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:53+05:30",
+          "id": "ending-26",
+          "voice": "Sulafat",
+          "chars": 53,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:40:54+05:30",
+          "id": "ending-27",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:41:49+05:30",
+          "id": "ending-28",
+          "voice": "Sulafat",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:41:50+05:30",
+          "id": "ending-29",
+          "voice": "Sulafat",
+          "chars": 73,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:41:50+05:30",
+          "id": "ending-30",
+          "voice": "Sulafat",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:45:00+05:30",
+          "id": "ending-31",
+          "voice": "Sulafat",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:45:01+05:30",
+          "id": "ending-32",
+          "voice": "Sulafat",
+          "chars": 53,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:45:02+05:30",
+          "id": "ending-33",
+          "voice": "Sulafat",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-24T11:45:03+05:30",
+          "id": "ending-34",
+          "voice": "Sulafat",
+          "chars": 73,
           "try": 1
         },
         {
