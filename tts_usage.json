@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 18892,
+      "chars": 21711,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -531,6 +531,76 @@
           "id": "demo-open-06",
           "voice": "Iapetus",
           "chars": 262,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:21:45+05:30",
+          "id": "demo-open2-01",
+          "voice": "Iapetus",
+          "chars": 236,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:21:47+05:30",
+          "id": "demo-open2-02",
+          "voice": "Iapetus",
+          "chars": 235,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:21:49+05:30",
+          "id": "demo-open2-03",
+          "voice": "Iapetus",
+          "chars": 236,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:21:51+05:30",
+          "id": "demo-open2-04",
+          "voice": "Iapetus",
+          "chars": 240,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:21:52+05:30",
+          "id": "demo-open2-05",
+          "voice": "Iapetus",
+          "chars": 208,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:21:54+05:30",
+          "id": "demo-open2-06",
+          "voice": "Iapetus",
+          "chars": 224,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:21:56+05:30",
+          "id": "demo-open2-07",
+          "voice": "Iapetus",
+          "chars": 193,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:21:59+05:30",
+          "id": "demo-open2-08",
+          "voice": "Iapetus",
+          "chars": 420,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:22:03+05:30",
+          "id": "demo-open2-09",
+          "voice": "Iapetus",
+          "chars": 392,
+          "try": 1
+        },
+        {
+          "at": "2026-12-26T02:22:06+05:30",
+          "id": "demo-open2-10",
+          "voice": "Iapetus",
+          "chars": 435,
           "try": 1
         }
       ]
