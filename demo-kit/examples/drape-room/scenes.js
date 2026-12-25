@@ -27,11 +27,15 @@ const cue = (scene, row) => { const c = CUES.find(c => c.scene === scene && c.ro
 /** The rows of a scene, numbered from 1 like the script: rows(3)[2] is scene 3, row 2. */
 const rows = n => [null, ...CUES.filter(c => c.scene === n).map(c => ({ s: c.start, e: c.end }))];
 const firstOf = n => CUES.find(c => c.scene === n).start;
-const lastOf = n => Math.max(...CUES.filter(c => c.scene === n).map(c => c.end));
+const lastOf = n => Math.max(...CUES.filter(c => c.scene === n).map(c => c.end + (c.hold || 0)));   // hold: the picture stays a little after the line
 const LAST_SCENE = Math.max(...CUES.map(c => c.scene));
 /** A scene starts halfway through the pause before its first line. */
-const startOf = n => (n <= 1 ? 0 : (lastOf(n - 1) + firstOf(n)) / 2 - 0.15);
-const endOf = n => (n >= LAST_SCENE ? lastOf(n) + 4 : startOf(n + 1));
+/** A scene number can be missing from the film: scene 2, the store's introduction, moved into the opening. */
+const HAS = n => CUES.some(c => c.scene === n);
+const prevOf = n => { let p = n - 1; while (p > 0 && !HAS(p)) p--; return p; };
+const nextOf = n => { let p = n + 1; while (p < LAST_SCENE && !HAS(p)) p++; return p; };
+const startOf = n => (n <= 1 ? 0 : (lastOf(prevOf(n)) + firstOf(n)) / 2 - 0.15);
+const endOf = n => (n >= LAST_SCENE ? lastOf(n) + 4 : startOf(nextOf(n)));
 
 const DAY_BG = `radial-gradient(1100px 900px at ${L.glowAt}, #EAF2EA 0%, rgba(234,242,234,0) 68%), #F9F8F3`;
 const MORNING_BG = `radial-gradient(1200px 900px at ${L.glowAt}, #FFF6E2 0%, rgba(255,246,226,0) 70%), linear-gradient(180deg, #FBF1DE 0%, #F8F1E4 100%)`;
@@ -72,18 +76,15 @@ const orderMail = (n, amount, time, fresh = false) => ({ who: 'The Drape Room', 
 
 // ───────────────────────── 0 · The opening: who this film is for, before the day starts
 const OPEN = window.OPENING || null;
-const T0 = OPEN ? -OPEN.intro : 0;   // the film's first frame. "Good morning!" stays at 0, so no later scene moves.
-const TITLE = OPEN ? rows(0)[5].s : 0;   // when the last opening line starts: the night lifts and the title arrives
-const openNight = t => (OPEN ? ramp(t, OPEN.night - 0.1, 0.8, 'inOut') * (1 - ramp(t, TITLE - 0.65, 0.9, 'inOut')) : 0);
+const T0 = OPEN ? -OPEN.intro : 0;   // the film's first frame. "Good morning!" stays at 0.
+const TITLE = OPEN ? rows(0).at(-1).s : 0;   // when the last opening line starts: the title arrives
 function scene0() {
   const S = new Scene(stage, { id: 0, from: T0, to: 0, bg: DAY_BG, cut: true, hold: 1.0 });
   SCENES.push(S);
-  const [, c1, c2, c3, c4, c5] = rows(0);
-  const swap = c3.s - 0.3, dawn = c5.s - 0.65;   // the night lifts in the pause before the last line, so the title arrives on a light page
-  const nightBg = layer(S, ''), dawnBg = layer(S, '');
-  nightBg.style.background = NIGHT_BG; dawnBg.style.background = MORNING_BG;
-  const { x, y } = L.phone;
-  const glow = el('div', 'glow', S.root); glow.style.cssText = `left:${x - 620}px;top:${y - 620}px;width:1240px;height:1240px`;
+  const [, c1, c2, c3, c4, c5, c6, c7] = rows(0);
+  // four pictures, one for each line: outfits, a phone, the store itself, and the title where the morning's phone will be
+  const swap = c3.s - 0.3, meet = c5.s - 0.25, title = c7.s - 0.4;
+  const dawnBg = layer(S, ''); dawnBg.style.background = MORNING_BG;
 
   // three outfits from the store, set out like a rail
   const P = SHAPE === 'wide'
@@ -96,9 +97,7 @@ function scene0() {
     return { ...p, e, i };
   });
   S.onDraw(t => {
-    const night = openNight(t);
-    nightBg.style.opacity = night; dawnBg.style.opacity = ramp(t, dawn, 0.9, 'inOut');
-    glow.style.opacity = night * (0.85 + 0.15 * Math.sin(t * 1.3));
+    dawnBg.style.opacity = ramp(t, title, 0.9, 'inOut');   // the page warms to morning as the title arrives
     for (const c of cards) {
       const settle = 1 - ramp(t, T0 - 0.2, 1.6, 'outQuint'), out = ramp(t, swap - 0.5 + (2 - c.i) * 0.04, 0.42, 'in');   // gone before the phone arrives
       const drift = (t - T0) * (c.r ? 2.2 : 3.4);
@@ -107,22 +106,35 @@ function scene0() {
     }
   });
 
-  const ph = phone(S, { statusTime: '2:30', wall: 'wall', life: { from: swap, to: S.to + 3, slide: 90 } });
-  ph.image('s05-home', { from: T0 - 1, barBg: SHOP_BAR, barFg: '#fff', video: { prefix: 'hero/p', count: 160, fps: 30, t0: swap } });
-  const far = { ...ph.home, s: 0.94 };   // where the phone of scene 1 sits, so one phone seems to stay
-  ph.camera = [[swap, ph.home], [c4.s, ph.home], [c5.s + 0.6, far, 'inOut']];
-  S.onDraw(t => ph.setStatusTime(openNight(t) > 0.5 ? '11:30' : '2:30'));
-
+  const shop = { barBg: SHOP_BAR, barFg: '#fff' };
   const cap = caption(S);
+  let meetCap = cap;
+  if (SHAPE === 'tall') {
+    // one phone all the way: it comes closer to meet the store, then steps back to where the morning's phone sits
+    const ph = phone(S, { statusTime: '7:30', wall: 'wall', life: { from: swap, to: S.to + 3, slide: 90 } });
+    ph.image('s05-home', { from: T0 - 1, ...shop, video: { prefix: 'hero/p', count: 160, fps: 30, t0: swap }, scroll: [[c6.s + 0.3, 0], [title - 0.2, 470, 'inOut'], [title + 1.3, 0, 'inOut']] });
+    ph.camera = [[swap, ph.home], [meet, ph.home], [meet + 1.3, ph.close, 'inOut'], [title, ph.close], [title + 1.3, { ...ph.home, s: 0.94 }, 'inOut']];
+  } else {
+    const ph = phone(S, { statusTime: '7:30', wall: 'wall', life: { from: swap, to: meet + 0.1, slide: 90 } });   // gone as the laptop comes up
+    ph.image('s05-home', { from: T0 - 1, ...shop, video: { prefix: 'hero/p', count: 160, fps: 30, t0: swap } });
+    ph.camera = [[swap, ph.home]];
+    // the store itself, wide open on a laptop, as scene 2 used to show it
+    const lap = laptop(S, { life: { from: meet, to: title + 0.2 } });
+    lap.image('s02-home-L', { from: T0 - 1, video: { prefix: 'hero/w', count: 160, fps: 30, t0: meet }, scroll: [[c6.s + 0.3, 0], [title + 0.3, 1300, 'inOut']] });
+    lap.pose = [[meet, { y: 30 }], [meet + 1.6, { y: 0 }, 'out']];
+    // and one phone again, where the phone of scene 1 sits, so one phone seems to stay
+    const ph2 = phone(S, { statusTime: '7:30', wall: 'wall', life: { from: title + 0.05, to: S.to + 3, slide: 90 } });
+    ph2.image('s05-home', { from: T0 - 1, ...shop, video: { prefix: 'hero/p', count: 160, fps: 30, t0: title } });
+    ph2.camera = [[title, { ...ph2.home, s: 0.94 }]];
+    meetCap = caption(S, L.lapCap);   // the laptop is wide, so its words sit in a narrower column
+  }
+
   const two = { stack: true };
   cap.say('Own a boutique or clothing store? · Or sell clothes from home?', T0 - 1, swap + 0.1, { ...two, stagger: [T0 - 1, c2.s - 0.1] });
-  cap.say('Imagine your own website · Open for orders, day and night', c3.s, dawn + 0.35, { ...two, stagger: [c3.s, c4.s] });
-  cap.say('A day with your own online store', c5.s - 0.05, -0.08);
+  cap.say('Imagine your own website · How much easier your work could be', c3.s, meet + 0.05, { ...two, stagger: [c3.s, c4.s] });
+  meetCap.say('The Drape Room · A website we built', c5.s, title, { ...two, stagger: [c5.s, c6.s + 1.3] });
+  cap.say('A day with your own online store', c7.s - 0.05, -0.08);
   sound(-0.3, 'door');   // a soft shop bell in the quiet before the morning
-  // the words turn light while the room is dark
-  const INK = [16, 35, 31], LIGHT = [244, 246, 241];
-  S.onDraw(t => { const k = clamp((openNight(t) - 0.35) / 0.3), n = k * k * (3 - 2 * k);   // the words change over quickly in the middle, so they are never grey on grey for long
-    cap.root.style.setProperty('--ink', `rgb(${INK.map((v, i) => Math.round(v + (LIGHT[i] - v) * n)).join(',')})`); });
 }
 
 // ───────────────────────── 1 · 7:30 AM: orders came in overnight
@@ -348,7 +360,7 @@ function scene5() {
   const cus = phone(S, { statusTime: '1:32', wall: 'wall2', life: after(S, swap) });
   const top = { barBg: SHOP_BAR, barFg: '#fff' };
   const GREEN = 4433;
-  const t2 = c[2].s, t3 = c[3].s, t4 = c[4].s, t5 = c[5].s, t6 = c[6].s;
+  const t2 = c[2].s, t3 = c[3].s, t4 = c[4].s, t5 = c[5].s, t6 = c[6].s, t7 = c[7].s;
   const home = cus.image('s05-home', { from: swap - 0.2, ...top, video: { prefix: 'hero/p', count: 160, fps: 30, t0: swap },
     scroll: [[swap, 0], [t2 - 0.25, 0], [t2 + 0.5, 800, 'inOut'], [t3 - 0.25, 800], [t3 + 0.35, 1590, 'inOut'], [t4 - 0.2, 1590], [t4 + 0.6, GREEN, 'inOut']] });
   cus.ringBox(home, t2 + 0.6, t3 - 0.2, 'weddings', { pad: 4, radius: 4 });
@@ -357,15 +369,21 @@ function scene5() {
   cus.tapBox(home, t4 + 0.95, 'green');
   const green = cus.image('s05-home-green', { from: t4 + 1.15, fade: 0.22, ...top, video: { prefix: 'hero/p', count: 160, fps: 30, t0: swap }, scroll: [[t4, GREEN], [t5 + 0.1, GREEN], [t5 + 1.9, 0, 'inOut']] });
   cus.ringBox(green, t4 + 1.3, t5, 'picks', { pad: 6, radius: 8 });
+  // the search, slow enough to read each step: the word typed wrong, the suggestion, then the result
   cus.tap(green, t6 + 0.15, 274, 146);
   const find = cus.image('s05-search-empty', { from: t6 + 0.38, fade: 0.22, slide: true, ...top });
-  cus.ringBox(find, t6 + 0.5, t6 + 1.0, 'q', { pad: 3, radius: 4 });
-  const typed = cus.image('s05-search-typed', { from: t6 + 1.0, fade: 0.2, ...top });
-  cus.tapBox(typed, t6 + 1.45, 'go');
-  const nothing = cus.image('s05-search-nothing', { from: t6 + 1.65, fade: 0.22, ...top });
-  cus.ringBox(nothing, t6 + 1.9, t6 + 3.1, 'did', { pad: 6, radius: 6 });
-  cus.tapBox(nothing, t6 + 3.05, 'did', { fx: 0.6 });
-  cus.image('s05-search-velvet', { from: t6 + 3.25, fade: 0.24, ...top, scroll: [[t6 + 3.3, 0], [t6 + 3.6, 0], [S.to, 240]] });
+  cus.ringBox(find, t6 + 0.5, t6 + 0.95, 'q', { pad: 3, radius: 4 });
+  const typed = cus.image('s05-search-typed', { from: t6 + 0.9, fade: 0.2, ...top });
+  cus.ringBox(typed, t6 + 0.95, t6 + 2.0, 'q', { pad: 3, radius: 4 });
+  cus.tapBox(typed, t6 + 2.1, 'go');
+  const nothing = cus.image('s05-search-nothing', { from: t6 + 2.3, fade: 0.22, ...top });
+  const pick = t7 + 1.1;   // the suggestion is tapped as the voice says the search suggests the word itself
+  cus.ringBox(nothing, t6 + 2.65, pick + 0.1, 'did', { pad: 6, radius: 6 });
+  cus.tapBox(nothing, pick, 'did', { fx: 0.6 });
+  cus.image('s05-search-velvet', { from: pick + 0.2, fade: 0.24, ...top, scroll: [[pick + 0.3, 0], [pick + 1.1, 0], [S.to, 240]] });
+  const onDid = cus.look(nothing, 'did', 1.6, 0, { dx: -90, dy: -75 });   // the search box above the middle, the suggestion below it
+  // closer from the moment the word is typed, so the wrong spelling and the suggestion under it are both easy to read
+  cus.camera = [[t6 + 0.5, cus.close], [t6 + 0.9, cus.close], [t6 + 1.6, onDid, 'inOut'], [pick + 0.15, onDid], [pick + 1.0, cus.close, 'inOut']];
 
   const cap = caption(S);
   cap.clock('1:30 PM', S.from + 0.3);
@@ -796,7 +814,7 @@ function overlays() {
   const end = startOf(13);
   OVERLAYS.push({ draw(t) {
     const leave = 1 - ramp(t, end - 0.3, 0.5);
-    const night = Math.max(ramp(t, startOf(12) + 0.2, 0.9) * leave, openNight(t));
+    const night = ramp(t, startOf(12) + 0.2, 0.9) * leave;
     line.style.opacity = ramp(t, OPEN ? TITLE + 0.35 : 0.6, 0.8) * leave; line.classList.toggle('night', night > 0.5);
     const on = (OPEN ? 1 : ramp(t, 0.3, 0.8)) * leave; light.style.opacity = on * (1 - night); dark.style.opacity = on * night;
     let now = 0; stops.forEach((p, i) => { if (t >= p.at) now = i; });
@@ -811,7 +829,8 @@ function overlays() {
 window.built = (async () => {
   // the hand-made screens are measured as they are built, so the fonts must be in first
   await Promise.all([document.fonts.load('400 16px "DM Sans Variable"', 'A₹'), document.fonts.load('700 16px "DM Sans Variable"', 'A₹'), document.fonts.load('400 16px "Instrument Serif"', 'A'), document.fonts.load('italic 400 16px "Instrument Serif"', 'A')]);
-  const only = new URLSearchParams(location.search).get('only');
-  [scene0, scene1, scene2, scene3, scene4, scene5, scene6, scene7, scene8, scene9, scene10, scene11, scene12, scene13].forEach((build, i) => { if ((i || OPEN) && (!only || only.split(',').includes(String(i)))) build(); });
+  const q = new URLSearchParams(location.search), one = q.get('scene');
+  const only = one != null ? [one, String(prevOf(+one))] : q.get('only') ? q.get('only').split(',') : null;
+  [scene0, scene1, scene2, scene3, scene4, scene5, scene6, scene7, scene8, scene9, scene10, scene11, scene12, scene13].forEach((build, i) => { if ((i ? HAS(i) : OPEN) && (!only || only.includes(String(i)))) build(); });
   overlays();
 })();

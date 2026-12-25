@@ -2,17 +2,15 @@
   {"scene": 0, "title": "Opening: who this video is for", "rows": [
     {"voice": "क्या आपका अपना boutique या clothing store है,", "picture": "Three outfits from the store, side by side, on screen from the first frame. Our mark in the corner. Soft music starts.", "screen": "Own a boutique or clothing store?"},
     {"voice": "या आप घर से कपड़े बेचते हैं?", "picture": "The same outfits, drifting slowly.", "screen": "Or sell clothes from home?"},
-    {"voice": "सोचिए, आपकी अपनी एक website हो,", "picture": "The outfits make way for a phone showing the store's home page, its banner video playing.", "screen": "Imagine your own website"},
-    {"voice": "जहाँ customers दिन हो या रात, कभी भी order कर सकें।", "picture": "The room turns to night around the phone. The store stays lit on its screen.", "screen": "Open for orders, day and night"},
-    {"voice": "तो आपका एक दिन कुछ ऐसा हो सकता है।", "picture": "Night lifts into morning light and the line of the day appears.", "screen": "A day with your own online store"} ]},
+    {"voice": "सोचिए, अगर आपकी अपनी एक website हो,", "picture": "The outfits make way for a phone showing the store's home page, its banner video playing.", "screen": "Imagine your own website"},
+    {"voice": "तो आपका काम कितना आसान हो जाए!", "picture": "The phone holds on the home page while the banner video plays.", "screen": "How much easier your work could be"},
+    {"voice": "मिलिए The Drape Room से।", "picture": "Landscape: the phone gives way to a laptop with the home page banner video filling its screen. Portrait: the same phone comes closer.", "screen": "The Drape Room"},
+    {"voice": "ये एक online clothing store है, जिसे हमने, यानी WebsiteMadeRight ने, बनाया है।", "picture": "A slow scroll down the home page, past shop by occasion to new arrivals.", "screen": "A website we built"},
+    {"voice": "आइए देखते हैं, ऐसी website के साथ आपका एक दिन कैसा हो सकता है।", "picture": "The page warms to morning light and the line of the day appears. One phone with the store on it sits where the morning’s phone will be. The title holds through a pause of about 2 seconds while the opening music fades out, and a soft shop bell rings before “Good morning!”.", "screen": "A day with your own online store"} ]},
   {"scene": 1, "title": "7:30 AM: Orders came in overnight", "rows": [
     {"voice": "Good morning! सुबह के साढ़े सात बजे हैं, और चाय अभी हाथ में है।", "picture": "Morning light. A phone on a table beside a steaming cup of chai. Music starts softly.", "screen": "7:30 AM"},
     {"voice": "Store खुलने में देर है, लेकिन रात में तीन orders आ चुके हैं।", "picture": "A thumb taps the Shop admin icon and the dashboard opens like an app. Its home screen shows three new orders waiting.", "screen": "3 new orders overnight"},
     {"voice": "Payment भी हो चुका है, और हर order का email आपके inbox में आपका इंतज़ार कर रहा है।", "picture": "The three orders in the list, each with its amount paid. Then the inbox, with one email for each order.", "screen": "Already paid · One email for every order"} ]},
-  {"scene": 2, "title": "Meet the store", "rows": [
-    {"voice": "मिलिए The Drape Room से।", "picture": "The home page banner video fills a laptop screen and holds.", "screen": "The Drape Room"},
-    {"voice": "ये एक online clothing store है, जिसे हमने, यानी WebsiteMadeRight ने, बनाया है।", "picture": "The banner keeps playing. Our logo sits small in a corner.", "screen": "A website we built"},
-    {"voice": "आइए, आज का पूरा दिन इसके साथ बिताते हैं, और देखते हैं कि ऐसी website आपका काम कितना आसान कर देती है।", "picture": "A slow scroll down the home page, past shop by occasion, new arrivals and the collections.", "screen": "One day with this website"} ]},
   {"scene": 3, "title": "10:00 AM: Orders out the door", "rows": [
     {"voice": "दस बज गए। चलिए, रात में आए orders भेज देते हैं।", "picture": "Orders in the dashboard, on a phone. The three overnight orders sit in the Active list.", "screen": "10:00 AM · Time to ship"},
     {"voice": "Confirm, pack, ship। हर step, बस एक tap।", "picture": "Close on one order. A tap on Confirm and the order glows. A tap on Pack and it glows again. Ship is next.", "screen": "Confirm · Pack · Ship"},
@@ -33,7 +31,8 @@
     {"voice": "कोई अपने budget में,", "picture": "The three price cards, from under ₹10,000 to above ₹20,000.", "screen": "Shop by budget"},
     {"voice": "और किसी को बस हरे रंग का ही outfit ख़रीदना है।", "picture": "What’s your colour? A tap on Green, and the row fills with green outfits.", "screen": "Shop by colour"},
     {"voice": "तीनों को रास्ता home page पर ही मिल जाता है।", "picture": "One smooth scroll up the home page, past all three sections.", "screen": "All on the home page"},
-    {"voice": "और spelling ग़लत हो जाए, तो कोई बात नहीं। Search सही शब्द ख़ुद सुझा देती है।", "picture": "“velvt” is typed into search. “Did you mean velvet?” appears, and one tap shows the velvet outfits.", "screen": "Search that forgives spelling"} ]},
+    {"voice": "और spelling ग़लत हो जाए, तो कोई बात नहीं।", "picture": "A tap on the search icon, and “velvt” is typed into the search box while the picture moves in closer. Then a tap on Search.", "screen": "Search that forgives spelling", "gap_after": 1.3},
+    {"voice": "Search सही शब्द ख़ुद सुझा देती है।", "picture": "The page finds nothing for “velvt” and asks “Did you mean velvet?”. That line is ringed and held for about two seconds, so it can be read. One tap on “velvet” shows the five velvet styles, which stay on screen for about two more seconds.", "screen": "Search that forgives spelling"} ]},
   {"scene": 6, "title": "The outfit, up close", "rows": [
     {"voice": "और customer photo zoom करके outfit को क़रीब से भी देख सकते हैं।", "picture": "A product page on the customer’s phone. A tap on the photo opens it full screen, and a gentle zoom brings the embroidery closer.", "screen": "Zoom in for a closer look"},
     {"voice": "Standard size में outfit नहीं चाहिए? तो कोई बात नहीं, custom stitched चुन लीजिए।", "picture": "Back on the page, the sizes from XS to XXL. A tap on Custom stitched.", "screen": "Custom stitched"},
