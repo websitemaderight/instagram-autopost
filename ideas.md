@@ -223,4 +223,12 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 - Helping owners decide: Support renewal. "Do you have to renew website support?" / "No, it's optional. Your website stays online while your domain is renewed." End: logo, "Comment PREVIEW to see your future website."
 
+- Series for later (concepts collected by Anu, 25 Dec 2026; none started). Only the concept is agreed: the title, script and on-screen words of every part still need Anu's approval before anything is made.
+  - "Website बनवाने से पहले": one question to ask any website developer in each part, such as who owns the domain or what renewal costs. It builds trust, and people save it.
+  - "एक दुकान, एक website": a different business each time (salon, boutique, sweet shop, coaching class), and what its website should have. Owners share the one about their trade.
+  - "ये गलती मत करना": one common website mistake and its fix, such as blurry photos or a hidden phone number.
+  - "Website बनते देखो": one website built from a blank page to launch, a step per part. People come back to see it finished.
+  - "Customer क्या सोचता है": short, funny scenes from the customer's side, such as asking "price?" and getting no reply.
+  - Website features (Anu's own idea, no title yet): one feature from one of the websites we built in each part, checked on the live site first. The Drape Room feature Reels belong here.
+
 ## Stories
