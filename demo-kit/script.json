@@ -1,0 +1,15 @@
+[
+  { "scene": 1, "title": "Opening: who this film is for", "rows": [
+    { "voice": "क्या आपका अपना jewellery store है?", "picture": "Three pieces from the website, on screen from the first frame.", "screen": "Own a jewellery store?" },
+    { "voice": "सोचिए, आपकी अपनी एक website हो, जो दिन हो या रात, हमेशा खुली रहे।", "picture": "The home page on a phone. The room turns to night around it.", "screen": "Imagine your own website · Open day and night" },
+    { "voice": "आइए, हमारी बनाई एक website देखते हैं।", "picture": "Night lifts.", "screen": "A look inside a website we built" } ] },
+  { "scene": 2, "title": "The customer finds a piece", "gap_before": 2.0, "rows": [
+    { "voice": "Customer आराम से हर piece देख सकते हैं।", "picture": "A slow scroll down the home page on a phone.", "screen": "Every piece, beautifully shown" },
+    { "voice": "कुछ पसंद आया? बस एक tap, और उसी piece के बारे में सवाल पूछ लिया।", "picture": "A tap on a piece, then the enquire button ringed.", "screen": "One tap to ask about it" } ] },
+  { "scene": 3, "title": "Every screen", "rows": [
+    { "voice": "Phone हो या computer, website हर screen पर अच्छी दिखती है।", "picture": "The home page on a laptop, scrolling.", "screen": "Ready for every screen" } ] },
+  { "scene": 4, "title": "Your website", "rows": [
+    { "voice": "अपनी website का free preview देखना चाहते हैं? तो हमें contact कीजिए।", "picture": "The website on three screens, our contacts under them.", "screen": "Free preview of your website" },
+    { "voice": "पहले preview देखिए, फिर आराम से फ़ैसला कीजिए।", "picture": "The three screens stay.", "screen": "Free preview of your website" },
+    { "voice": "Business आपका, website बनाने की ज़िम्मेदारी हमारी। WebsiteMadeRight.", "picture": "The end card.", "screen": "Business aapka, website banane ki zimmedaari hamari.", "take": "tagline" } ] }
+]
