@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T05:49:30.806534+00:00",
+ "collected_at": "2026-12-26T02:48:34.131723+00:00",
  "days": 28,
  "posts": [
   {
@@ -70,7 +70,7 @@
     "shares": 0,
     "post_reactions_by_type_total": 0,
     "post_clicks": 0,
-    "post_media_view": 4,
+    "post_media_view": 5,
     "post_total_media_view_unique": 0
    }
   },
@@ -83,7 +83,7 @@
    "publish_at": "2026-12-20T08:00:00+05:30",
    "metrics": {
     "reach": 0,
-    "views": 1,
+    "views": 3,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -106,9 +106,437 @@
     "shares": 0,
     "post_reactions_by_type_total": 0,
     "post_clicks": 0,
-    "post_media_view": 1,
+    "post_media_view": 3,
     "post_total_media_view_unique": 0
    }
+  },
+  {
+   "id": "w0-04",
+   "platform": "instagram",
+   "title": null,
+   "type": "Engagement (non-selling)",
+   "format": "image",
+   "publish_at": "2026-12-20T13:00:00+05:30",
+   "metrics": {
+    "reach": 1,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w0-04",
+   "platform": "facebook",
+   "title": null,
+   "type": "Engagement (non-selling)",
+   "format": "image",
+   "publish_at": "2026-12-20T13:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 2,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w0-05",
+   "platform": "instagram",
+   "title": null,
+   "type": "Myth buster",
+   "format": "image",
+   "publish_at": "2026-12-20T19:00:00+05:30",
+   "metrics": {
+    "reach": 1,
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w0-05",
+   "platform": "facebook",
+   "title": null,
+   "type": "Myth buster",
+   "format": "image",
+   "publish_at": "2026-12-20T19:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 2,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w1-01",
+   "platform": "instagram",
+   "title": null,
+   "type": "Educational (non-selling)",
+   "format": "carousel",
+   "publish_at": "2026-12-21T08:00:00+05:30",
+   "metrics": {
+    "reach": 0,
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w1-01",
+   "platform": "facebook",
+   "title": null,
+   "type": "Educational (non-selling)",
+   "format": "carousel",
+   "publish_at": "2026-12-21T08:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 1,
+    "post_media_view": 3,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w1-r1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Short Reel (funny, non-selling)",
+   "format": "reel",
+   "publish_at": "2026-12-21T13:00:00+05:30",
+   "error": "GET 1499494695475556 -> HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (shares)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AABpeA0jcDX06WSjuJ5gxt_\"}}"
+  },
+  {
+   "id": "w1-02",
+   "platform": "facebook",
+   "title": null,
+   "type": "Website demo (selling)",
+   "format": "carousel",
+   "publish_at": "2026-12-21T19:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 2,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w1-02",
+   "platform": "instagram",
+   "title": null,
+   "type": "Website demo (selling)",
+   "format": "carousel",
+   "publish_at": "2026-12-21T19:00:00+05:30",
+   "metrics": {
+    "reach": 2,
+    "views": 6,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "profile_visits": 2,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w1-r1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Short Reel (funny, non-selling)",
+   "format": "reel",
+   "publish_at": "2026-12-21T13:00:00+05:30",
+   "metrics": {
+    "reach": 122,
+    "views": 139,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7461,
+    "reels_skip_rate": 60.5
+   }
+  },
+  {
+   "id": "w1-03",
+   "platform": "instagram",
+   "title": null,
+   "type": "Website demo (selling)",
+   "format": "carousel",
+   "publish_at": "2026-12-22T08:00:00+05:30",
+   "metrics": {
+    "reach": 2,
+    "views": 5,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w1-03",
+   "platform": "facebook",
+   "title": null,
+   "type": "Website demo (selling)",
+   "format": "carousel",
+   "publish_at": "2026-12-22T08:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 0,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w1-10",
+   "platform": "instagram",
+   "title": null,
+   "type": "Funny (non-selling)",
+   "format": "image",
+   "publish_at": "2026-12-22T19:00:00+05:30",
+   "metrics": {
+    "reach": 3,
+    "views": 5,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w1-10",
+   "platform": "facebook",
+   "title": null,
+   "type": "Funny (non-selling)",
+   "format": "image",
+   "publish_at": "2026-12-22T19:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 0,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w1-05",
+   "platform": "instagram",
+   "title": null,
+   "type": "Educational (non-selling)",
+   "format": "carousel",
+   "publish_at": "2026-12-23T08:00:00+05:30",
+   "metrics": {
+    "reach": 2,
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w1-05",
+   "platform": "facebook",
+   "title": null,
+   "type": "Educational (non-selling)",
+   "format": "carousel",
+   "publish_at": "2026-12-23T08:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 0,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w1-r2",
+   "platform": "instagram",
+   "title": null,
+   "type": "Short Reel (interactive, non-selling)",
+   "format": "reel",
+   "publish_at": "2026-12-23T13:00:00+05:30",
+   "metrics": {
+    "reach": 74,
+    "views": 88,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4686,
+    "reels_skip_rate": 62
+   }
+  },
+  {
+   "id": "w1-r2",
+   "platform": "facebook",
+   "title": null,
+   "type": "Short Reel (interactive, non-selling)",
+   "format": "reel",
+   "publish_at": "2026-12-23T13:00:00+05:30",
+   "error": "GET 2101389930540341 -> HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (shares)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AskOuyai0xP9BizxlxrO_Wc\"}}"
+  },
+  {
+   "id": "w1-06",
+   "platform": "instagram",
+   "title": null,
+   "type": "Promotional (selling)",
+   "format": "image",
+   "publish_at": "2026-12-23T19:00:00+05:30",
+   "metrics": {
+    "reach": 2,
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "w1-06",
+   "platform": "facebook",
+   "title": null,
+   "type": "Promotional (selling)",
+   "format": "image",
+   "publish_at": "2026-12-23T19:00:00+05:30",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "post_reactions_by_type_total": 0,
+    "post_clicks": 0,
+    "post_media_view": 0,
+    "post_total_media_view_unique": 0
+   }
+  },
+  {
+   "id": "w2-r1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Short Reel (selling)",
+   "format": "reel",
+   "publish_at": "2026-12-24T19:00:00+05:30",
+   "metrics": {
+    "reach": 10,
+    "views": 13,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8250,
+    "reels_skip_rate": 70
+   }
+  },
+  {
+   "id": "w2-r1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Short Reel (selling)",
+   "format": "reel",
+   "publish_at": "2026-12-24T19:00:00+05:30",
+   "error": "GET 1726009775628240 -> HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (shares)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ANRM3pX9-fVqkQHL8YbRxBU\"}}"
+  },
+  {
+   "id": "w1-v1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Voiceover Reel (selling)",
+   "format": "reel",
+   "publish_at": "2026-12-25T19:00:00+05:30",
+   "metrics": {
+    "reach": 39,
+    "views": 46,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2821,
+    "reels_skip_rate": 75
+   }
+  },
+  {
+   "id": "w1-v1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Voiceover Reel (selling)",
+   "format": "reel",
+   "publish_at": "2026-12-25T19:00:00+05:30",
+   "error": "GET 1199895579141029 -> HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (shares)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AGiZ30Gzw0jA28CFoFUOdK0\"}}"
+  },
+  {
+   "id": "w5-v1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Voiceover Reel (selling)",
+   "format": "reel",
+   "publish_at": "2026-12-26T08:00:00+05:30",
+   "metrics": {
+    "reach": 0,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   }
+  },
+  {
+   "id": "w5-v1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Voiceover Reel (selling)",
+   "format": "reel",
+   "publish_at": "2026-12-26T08:00:00+05:30",
+   "error": "GET 1413426510695257 -> HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (shares)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AriFL5wBMaevjOvSmnhxt4Z\"}}"
   }
  ]
 }
