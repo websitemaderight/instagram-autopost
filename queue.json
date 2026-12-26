@@ -294,7 +294,7 @@
  },
  {
   "id": "w1-v2",
-  "publish_at": "2026-12-27T19:00:00+05:30",
+  "publish_at": "2026-12-27T08:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "w1-v2.mp4",
@@ -335,7 +335,7 @@
  },
  {
   "id": "w2-r3",
-  "publish_at": "2026-12-30T19:00:00+05:30",
+  "publish_at": "2026-12-30T08:00:00+05:30",
   "type": "Short Reel (selling)",
   "format": "reel",
   "video": "w2-r3.mp4",
@@ -350,7 +350,7 @@
  },
  {
   "id": "w2-r2",
-  "publish_at": "2027-01-01T19:00:00+05:30",
+  "publish_at": "2027-01-01T08:00:00+05:30",
   "type": "Short Reel (selling)",
   "format": "reel",
   "video": "w2-r2.mp4",
@@ -365,7 +365,7 @@
  },
  {
   "id": "w3-r1",
-  "publish_at": "2026-12-28T19:00:00+05:30",
+  "publish_at": "2026-12-28T08:00:00+05:30",
   "type": "Short Reel (selling)",
   "format": "reel",
   "video": "w3-r1.mp4",
@@ -380,7 +380,7 @@
  },
  {
   "id": "w3-v1",
-  "publish_at": "2026-12-29T19:00:00+05:30",
+  "publish_at": "2026-12-29T08:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "w3-v1.mp4",
@@ -395,7 +395,7 @@
  },
  {
   "id": "w4-v1",
-  "publish_at": "2026-12-31T19:00:00+05:30",
+  "publish_at": "2026-12-31T08:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "w4-v1.mp4",
@@ -410,7 +410,7 @@
  },
  {
   "id": "w5-v1",
-  "publish_at": "2026-12-26T19:00:00+05:30",
+  "publish_at": "2026-12-26T08:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "w5-v1.mp4",
@@ -425,7 +425,7 @@
  },
  {
   "id": "r11-v1",
-  "publish_at": "2027-01-02T19:00:00+05:30",
+  "publish_at": "2027-01-02T08:00:00+05:30",
   "type": "Voiceover Reel (non-selling)",
   "format": "reel",
   "video": "r11-v1.mp4",
@@ -440,7 +440,7 @@
  },
  {
   "id": "r8-v1",
-  "publish_at": "2027-01-03T19:00:00+05:30",
+  "publish_at": "2027-01-03T08:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "r8-v1.mp4",
@@ -455,7 +455,7 @@
  },
  {
   "id": "r10-v1",
-  "publish_at": "2027-01-04T19:00:00+05:30",
+  "publish_at": "2027-01-04T08:00:00+05:30",
   "type": "Voiceover Reel (non-selling)",
   "format": "reel",
   "video": "r10-v1.mp4",
@@ -469,7 +469,7 @@
  },
  {
   "id": "r9-v1",
-  "publish_at": "2027-01-05T19:00:00+05:30",
+  "publish_at": "2027-01-05T08:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "r9-v1.mp4",
@@ -484,7 +484,7 @@
  },
  {
   "id": "r12-v1",
-  "publish_at": "2027-01-07T19:00:00+05:30",
+  "publish_at": "2027-01-07T08:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "r12-v1.mp4",
@@ -499,7 +499,7 @@
  },
  {
   "id": "r13-v1",
-  "publish_at": "2027-01-06T19:00:00+05:30",
+  "publish_at": "2027-01-06T08:00:00+05:30",
   "type": "Voiceover Reel (non-selling)",
   "format": "reel",
   "video": "r13-v1.mp4",
