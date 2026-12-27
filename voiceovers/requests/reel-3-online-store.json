@@ -1,0 +1,84 @@
+[
+ {
+  "id": "r3-achird-1",
+  "voice": "Achird",
+  "markup": "Online store, उनतीस हज़ार नौ सौ निन्यानवे रुपये से। [pause] इसमें आपकी दुकान को क्या-क्या मिलता है?"
+ },
+ {
+  "id": "r3-achird-2",
+  "voice": "Achird",
+  "markup": "Customers products देख सकें, cart में डालें, और online checkout करें।"
+ },
+ {
+  "id": "r3-achird-3",
+  "voice": "Achird",
+  "markup": "कपड़ों की दुकान हो, [pause short] jewellery की, [pause short] मिठाई की, [pause short] या चश्मों की। [pause short] ये stores हमने बनाए हैं।"
+ },
+ {
+  "id": "r3-achird-4",
+  "voice": "Achird",
+  "markup": "Dashboard से products, prices और stock, खुद संभालिए।"
+ },
+ {
+  "id": "r3-achird-5",
+  "voice": "Achird",
+  "markup": "पहले पचास products, हम upload करेंगे।"
+ },
+ {
+  "id": "r3-achird-6",
+  "voice": "Achird",
+  "markup": "Hosting free है। [pause short] एक साल का support शामिल है। [pause short] Domain और लागू GST अलग हैं।"
+ },
+ {
+  "id": "r3-achird-7",
+  "voice": "Achird",
+  "markup": "तीनों plans की details चाहिए? [pause short] Comment कीजिए, PRICE।"
+ },
+ {
+  "id": "r3-achird-8",
+  "voice": "Achird",
+  "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight.",
+  "rate": 0.92
+ },
+ {
+  "id": "r3-sadaltager-1",
+  "voice": "Sadaltager",
+  "markup": "Online store, उनतीस हज़ार नौ सौ निन्यानवे रुपये से। [pause] इसमें आपकी दुकान को क्या-क्या मिलता है?"
+ },
+ {
+  "id": "r3-sadaltager-2",
+  "voice": "Sadaltager",
+  "markup": "Customers products देख सकें, cart में डालें, और online checkout करें।"
+ },
+ {
+  "id": "r3-sadaltager-3",
+  "voice": "Sadaltager",
+  "markup": "कपड़ों की दुकान हो, [pause short] jewellery की, [pause short] मिठाई की, [pause short] या चश्मों की। [pause short] ये stores हमने बनाए हैं।"
+ },
+ {
+  "id": "r3-sadaltager-4",
+  "voice": "Sadaltager",
+  "markup": "Dashboard से products, prices और stock, खुद संभालिए।"
+ },
+ {
+  "id": "r3-sadaltager-5",
+  "voice": "Sadaltager",
+  "markup": "पहले पचास products, हम upload करेंगे।"
+ },
+ {
+  "id": "r3-sadaltager-6",
+  "voice": "Sadaltager",
+  "markup": "Hosting free है। [pause short] एक साल का support शामिल है। [pause short] Domain और लागू GST अलग हैं।"
+ },
+ {
+  "id": "r3-sadaltager-7",
+  "voice": "Sadaltager",
+  "markup": "तीनों plans की details चाहिए? [pause short] Comment कीजिए, PRICE।"
+ },
+ {
+  "id": "r3-sadaltager-8",
+  "voice": "Sadaltager",
+  "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight.",
+  "rate": 0.92
+ }
+]
