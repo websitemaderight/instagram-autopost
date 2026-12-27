@@ -1,0 +1,16 @@
+[
+ {"id": "r6-sulafat-1", "voice": "Sulafat", "markup": "Customer को ये गहना पसंद आया? [pause long] बस, Enquire दबाना है।"},
+ {"id": "r6-sulafat-2", "voice": "Sulafat", "markup": "और देखिए, [pause short] form में उसी piece का नाम पहले से लिखा है।"},
+ {"id": "r6-sulafat-3", "voice": "Sulafat", "markup": "ये है Aurelle, [pause short] हमारी बनाई हुई jewellery website."},
+ {"id": "r6-sulafat-4", "voice": "Sulafat", "markup": "Bridal, kundan, earrings, rings, [pause short] सब अपनी-अपनी जगह।"},
+ {"id": "r6-sulafat-5", "voice": "Sulafat", "markup": "न कार्ट, न online payment. [pause] Customer पूछेगा, बात आप करेंगे।"},
+ {"id": "r6-sulafat-6", "voice": "Sulafat", "markup": "आप भी jewellery बेचते हैं? [pause] Comment कीजिए JEWELLERY, [pause short] हम website का link भेज देंगे।"},
+ {"id": "r6-sulafat-7", "voice": "Sulafat", "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight.", "rate": 0.92},
+ {"id": "r6-zephyr-1", "voice": "Zephyr", "markup": "Customer को ये गहना पसंद आया? [pause long] बस, Enquire दबाना है।"},
+ {"id": "r6-zephyr-2", "voice": "Zephyr", "markup": "और देखिए, [pause short] form में उसी piece का नाम पहले से लिखा है।"},
+ {"id": "r6-zephyr-3", "voice": "Zephyr", "markup": "ये है Aurelle, [pause short] हमारी बनाई हुई jewellery website."},
+ {"id": "r6-zephyr-4", "voice": "Zephyr", "markup": "Bridal, kundan, earrings, rings, [pause short] सब अपनी-अपनी जगह।"},
+ {"id": "r6-zephyr-5", "voice": "Zephyr", "markup": "न कार्ट, न online payment. [pause] Customer पूछेगा, बात आप करेंगे।"},
+ {"id": "r6-zephyr-6", "voice": "Zephyr", "markup": "आप भी jewellery बेचते हैं? [pause] Comment कीजिए JEWELLERY, [pause short] हम website का link भेज देंगे।"},
+ {"id": "r6-zephyr-7", "voice": "Zephyr", "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight.", "rate": 0.92}
+]

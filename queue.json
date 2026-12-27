@@ -336,15 +336,15 @@
  {
   "id": "w2-r3",
   "publish_at": "2026-12-30T21:30:00+05:30",
-  "type": "Short Reel (selling)",
+  "type": "Voiceover Reel (selling)",
   "format": "reel",
-  "video": "w2-r3.mp4",
-  "cover": "w2-r3-cover.jpg",
+  "video": "r3-v1.mp4",
+  "cover": "r3-v1-cover.jpg",
   "trial": true,
   "ai_label": true,
   "audio_name": "WebsiteMadeRight original",
-  "caption": "An online store where customers can browse, order and check out, even while you’re busy with someone else.\n\nComment PRICE to see all three plans.\n\n#WebsiteMadeRight #SmallBusiness #EcommerceWebsite #OnlineStore #SellOnline",
-  "caption_fb": "An online store where customers can browse, order and check out, even while you’re busy with someone else.\n\nSee all three plans: https://websitemaderight.com\n\n#WebsiteMadeRight #SmallBusiness #EcommerceWebsite #OnlineStore #SellOnline",
+  "caption": "अपनी दुकान का online store? From ₹29,999.\n\nOur Online Store plan includes:\n✓ Cart and online checkout\n✓ Your own dashboard for products, prices and stock\n✓ First 50 products uploaded by us\n✓ Free hosting\n✓ 1 year of support\n\nDomain and applicable GST are extra. After the first year, support is optional at ₹4,999 a year.\n\nComment PRICE and we'll DM you all three plans.\n\n#WebsiteMadeRight #SmallBusinessIndia #OnlineStore #EcommerceWebsite #SellOnline",
+  "caption_fb": "अपनी दुकान का online store? From ₹29,999.\n\nOur Online Store plan includes:\n✓ Cart and online checkout\n✓ Your own dashboard for products, prices and stock\n✓ First 50 products uploaded by us\n✓ Free hosting\n✓ 1 year of support\n\nDomain and applicable GST are extra. After the first year, support is optional at ₹4,999 a year.\n\nSee all three plans: https://websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #SmallBusinessIndia #OnlineStore #EcommerceWebsite #SellOnline",
   "keyword": "PRICE",
   "approved": true
  },
@@ -365,7 +365,7 @@
  },
  {
   "id": "w3-r1",
-  "publish_at": "2027-01-06T14:00:00+05:30",
+  "publish_at": "2026-12-28T14:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "r5-v1.mp4",
@@ -395,7 +395,7 @@
  },
  {
   "id": "w4-v1",
-  "publish_at": "2026-12-28T14:00:00+05:30",
+  "publish_at": "2027-01-06T14:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "w4-v1.mp4",
@@ -406,7 +406,7 @@
   "caption": "A jewellery website we built: clean design, every collection easy to find, and an enquiry that already names the piece.\n\nComment JEWELLERY and we’ll DM you the link.\n\n#WebsiteMadeRight #JewelleryBusiness #SmallBusiness #WebsiteDesign #BusinessWebsite",
   "caption_fb": "A jewellery website we built: clean design, every collection easy to find, and an enquiry that already names the piece.\n\nSee it here: https://jewellerystore.websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #JewelleryBusiness #SmallBusiness #WebsiteDesign #BusinessWebsite",
   "keyword": "JEWELLERY",
-  "approved": true
+  "approved": false
  },
  {
   "id": "w5-v1",
@@ -557,7 +557,7 @@
  },
  {
   "id": "r18-v1",
-  "publish_at": "2027-01-09T21:30:00+05:30",
+  "publish_at": "2027-01-11T21:30:00+05:30",
   "type": "Voiceover Reel (non-selling)",
   "format": "reel",
   "video": "r18-v1.mp4",
@@ -567,6 +567,49 @@
   "audio_name": "WebsiteMadeRight original",
   "caption": "Website की ABC, Part 4: Hosting\n\nTwo questions for whoever built your website: what does the hosting cost each year, and who renews it? Write the answers down.\n\nFollow for Part 5: speed.\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #WebHosting #SmallBusinessTips #WebsiteTips",
   "caption_fb": "Website की ABC, Part 4: Hosting\n\nTwo questions for whoever built your website: what does the hosting cost each year, and who renews it? Write the answers down.\n\nSee websites we’ve built: https://websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #WebHosting #SmallBusinessTips #WebsiteTips",
+  "approved": true
+ },
+ {
+  "id": "r19-v1",
+  "publish_at": "2027-01-09T18:00:00+05:30",
+  "type": "Voiceover Reel (non-selling)",
+  "format": "reel",
+  "video": "r19-v1.mp4",
+  "cover": "r19-v1-cover.jpg",
+  "trial": true,
+  "ai_label": true,
+  "audio_name": "WebsiteMadeRight original",
+  "caption": "कुछ तो गड़बड़ है, Board 2\n\nइस menu में एक गलती है. 5 seconds में मिली?\n\nComment में बताओ. अगले board के लिए follow कर लो.\n\n#WebsiteMadeRight #SmallBusinessIndia #SpotTheMistake #KuchTohGadbadHai #DukaanWale",
+  "caption_fb": "कुछ तो गड़बड़ है, Board 2\n\nइस menu में एक गलती है. 5 seconds में मिली? Comment में बताओ.\n\nMenu हो या website, छोटी गलती customer को सबसे पहले दिखती है. See websites we’ve built: https://websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #SmallBusinessIndia #SpotTheMistake #KuchTohGadbadHai #DukaanWale",
+  "approved": true
+ },
+ {
+  "id": "r15-v1",
+  "publish_at": "2027-01-03T18:00:00+05:30",
+  "type": "Voiceover Reel (non-selling)",
+  "format": "reel",
+  "video": "r15-v1.mp4",
+  "cover": "r15-v1-cover.jpg",
+  "trial": true,
+  "ai_label": true,
+  "audio_name": "WebsiteMadeRight original",
+  "caption": "दुकानदारी का जादू 1: ₹499 or ₹549?\n\nIt works only when the first digit changes. ₹500 to ₹499, yes. ₹550 to ₹549, not really.\n\nFollow for जादू 2.\n\n#WebsiteMadeRight #SmallBusinessIndia #BusinessTips #PricingTips #DukaandaariKaJaadu",
+  "caption_fb": "दुकानदारी का जादू 1: ₹499 or ₹549?\n\nIt works only when the first digit changes. ₹500 to ₹499, yes. ₹550 to ₹549, not really. Try it on one price tomorrow.\n\nSee websites we’ve built: https://websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #SmallBusinessIndia #BusinessTips #PricingTips #DukaandaariKaJaadu",
+  "approved": true
+ },
+ {
+  "id": "r20-v1",
+  "publish_at": "2027-01-12T18:00:00+05:30",
+  "type": "Voiceover Reel (selling)",
+  "format": "reel",
+  "video": "r20-v1.mp4",
+  "cover": "r20-v1-cover.jpg",
+  "trial": true,
+  "ai_label": true,
+  "audio_name": "WebsiteMadeRight original",
+  "caption": "झुमका, नथ, हार, चूड़ी, कमरबंध, पायल… सोलह श्रृंगार में से और कौन से याद आए?\n\nइसी सोच से हमने बनाई Solah, an artificial jewellery website where customers shop by where each piece is worn. Sell jewellery? Comment JEWELLERY and we’ll send you the link.\n\n#WebsiteMadeRight #ArtificialJewellery #SolahShringar #JewelleryBusiness #SmallBusinessIndia",
+  "caption_fb": "झुमका, नथ, हार… बाकी कौन से याद हैं?\n\nOur newest jewellery website is arranged by where each piece is worn, so customers find it quickly. Have a look: https://artificialjewellery.websitemaderight.com\n\nVoiceover made with AI.",
+  "keyword": "JEWELLERY",
   "approved": true
  }
 ]

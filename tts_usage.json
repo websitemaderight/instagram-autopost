@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 37008,
+      "chars": 45161,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1332,6 +1332,62 @@
           "try": 1
         },
         {
+          "at": "2026-12-27T12:29:26+05:30",
+          "id": "r15-01",
+          "voice": "Sadachbia",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:28+05:30",
+          "id": "r15-02",
+          "voice": "Sadachbia",
+          "chars": 93,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:29+05:30",
+          "id": "r15-03",
+          "voice": "Sadachbia",
+          "chars": 98,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:30+05:30",
+          "id": "r15-04",
+          "voice": "Sadachbia",
+          "chars": 85,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:31+05:30",
+          "id": "r15-05",
+          "voice": "Sadachbia",
+          "chars": 96,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:31+05:30",
+          "id": "r15-06",
+          "voice": "Sadachbia",
+          "chars": 56,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:32+05:30",
+          "id": "r15-07",
+          "voice": "Sadachbia",
+          "chars": 77,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:33+05:30",
+          "id": "r15-08",
+          "voice": "Sadachbia",
+          "chars": 39,
+          "try": 1
+        },
+        {
           "at": "2026-12-27T12:30:28+05:30",
           "id": "r16-1",
           "voice": "Sadachbia",
@@ -1528,6 +1584,62 @@
           "try": 1
         },
         {
+          "at": "2026-12-27T12:42:57+05:30",
+          "id": "r15b-01",
+          "voice": "Sulafat",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:42:58+05:30",
+          "id": "r15b-02",
+          "voice": "Sulafat",
+          "chars": 125,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:43:00+05:30",
+          "id": "r15b-03",
+          "voice": "Sulafat",
+          "chars": 121,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:43:01+05:30",
+          "id": "r15b-04",
+          "voice": "Sulafat",
+          "chars": 100,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:43:03+05:30",
+          "id": "r15b-05",
+          "voice": "Sulafat",
+          "chars": 131,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:43:03+05:30",
+          "id": "r15b-06",
+          "voice": "Sulafat",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:43:05+05:30",
+          "id": "r15b-07",
+          "voice": "Sulafat",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:43:05+05:30",
+          "id": "r15b-08",
+          "voice": "Sulafat",
+          "chars": 47,
+          "try": 1
+        },
+        {
           "at": "2026-12-27T12:43:58+05:30",
           "id": "r16v3-a",
           "voice": "Achird",
@@ -1640,6 +1752,230 @@
           "try": 1
         },
         {
+          "at": "2026-12-27T12:52:22+05:30",
+          "id": "r15-achird-01",
+          "voice": "Achird",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:23+05:30",
+          "id": "r15-achird-02",
+          "voice": "Achird",
+          "chars": 107,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:24+05:30",
+          "id": "r15-achird-03",
+          "voice": "Achird",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:26+05:30",
+          "id": "r15-achird-04",
+          "voice": "Achird",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:27+05:30",
+          "id": "r15-achird-05",
+          "voice": "Achird",
+          "chars": 124,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:27+05:30",
+          "id": "r15-achird-06",
+          "voice": "Achird",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:28+05:30",
+          "id": "r15-achird-07",
+          "voice": "Achird",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:29+05:30",
+          "id": "r15-achird-08",
+          "voice": "Achird",
+          "chars": 39,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:29+05:30",
+          "id": "r15-puck-01",
+          "voice": "Puck",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:31+05:30",
+          "id": "r15-puck-02",
+          "voice": "Puck",
+          "chars": 107,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:32+05:30",
+          "id": "r15-puck-03",
+          "voice": "Puck",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:33+05:30",
+          "id": "r15-puck-04",
+          "voice": "Puck",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:34+05:30",
+          "id": "r15-puck-05",
+          "voice": "Puck",
+          "chars": 124,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:35+05:30",
+          "id": "r15-puck-06",
+          "voice": "Puck",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:36+05:30",
+          "id": "r15-puck-07",
+          "voice": "Puck",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:36+05:30",
+          "id": "r15-puck-08",
+          "voice": "Puck",
+          "chars": 39,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:37+05:30",
+          "id": "r15-laomedeia-01",
+          "voice": "Laomedeia",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:38+05:30",
+          "id": "r15-laomedeia-02",
+          "voice": "Laomedeia",
+          "chars": 107,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:39+05:30",
+          "id": "r15-laomedeia-03",
+          "voice": "Laomedeia",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:40+05:30",
+          "id": "r15-laomedeia-04",
+          "voice": "Laomedeia",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:42+05:30",
+          "id": "r15-laomedeia-05",
+          "voice": "Laomedeia",
+          "chars": 124,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:42+05:30",
+          "id": "r15-laomedeia-06",
+          "voice": "Laomedeia",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:43+05:30",
+          "id": "r15-laomedeia-07",
+          "voice": "Laomedeia",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:44+05:30",
+          "id": "r15-laomedeia-08",
+          "voice": "Laomedeia",
+          "chars": 39,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:44+05:30",
+          "id": "r15-aoede-01",
+          "voice": "Aoede",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:45+05:30",
+          "id": "r15-aoede-02",
+          "voice": "Aoede",
+          "chars": 107,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:47+05:30",
+          "id": "r15-aoede-03",
+          "voice": "Aoede",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:48+05:30",
+          "id": "r15-aoede-04",
+          "voice": "Aoede",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:49+05:30",
+          "id": "r15-aoede-05",
+          "voice": "Aoede",
+          "chars": 124,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:50+05:30",
+          "id": "r15-aoede-06",
+          "voice": "Aoede",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:51+05:30",
+          "id": "r15-aoede-07",
+          "voice": "Aoede",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:52+05:30",
+          "id": "r15-aoede-08",
+          "voice": "Aoede",
+          "chars": 39,
+          "try": 1
+        },
+        {
           "at": "2026-12-27T12:54:45+05:30",
           "id": "r16n-puck-1",
           "voice": "Puck",
@@ -1742,6 +2078,13 @@
           "id": "r16n-sulafat-5",
           "voice": "Sulafat",
           "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:57:48+05:30",
+          "id": "r15-laomedeia-05b",
+          "voice": "Laomedeia",
+          "chars": 134,
           "try": 1
         },
         {
@@ -1871,6 +2214,69 @@
           "try": 1
         },
         {
+          "at": "2026-12-27T21:13:53+05:30",
+          "id": "r15-laomedeia-05c",
+          "voice": "Laomedeia",
+          "chars": 147,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T22:05:49+05:30",
+          "id": "r15-laomedeia-03b",
+          "voice": "Laomedeia",
+          "chars": 169,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T22:05:50+05:30",
+          "id": "r15-laomedeia-08b",
+          "voice": "Laomedeia",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T22:08:12+05:30",
+          "id": "r15-laomedeia-08c",
+          "voice": "Laomedeia",
+          "chars": 74,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T00:07:03+05:30",
+          "id": "r15-laomedeia-01b",
+          "voice": "Laomedeia",
+          "chars": 43,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T00:07:04+05:30",
+          "id": "r15-laomedeia-05d",
+          "voice": "Laomedeia",
+          "chars": 164,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T00:07:06+05:30",
+          "id": "r15-laomedeia-05e",
+          "voice": "Laomedeia",
+          "chars": 164,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T00:07:07+05:30",
+          "id": "r15-laomedeia-07b",
+          "voice": "Laomedeia",
+          "chars": 94,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T00:43:57+05:30",
+          "id": "r15-laomedeia-01c",
+          "voice": "Laomedeia",
+          "chars": 61,
+          "try": 1
+        },
+        {
           "at": "2026-12-28T01:04:06+05:30",
           "id": "r5-callirrhoe-1",
           "voice": "Callirrhoe",
@@ -1923,6 +2329,118 @@
           "at": "2026-12-28T01:04:14+05:30",
           "id": "r5-aoede-4",
           "voice": "Aoede",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:03+05:30",
+          "id": "r3-achird-1",
+          "voice": "Achird",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:04+05:30",
+          "id": "r3-achird-2",
+          "voice": "Achird",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:05+05:30",
+          "id": "r3-achird-3",
+          "voice": "Achird",
+          "chars": 138,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:05+05:30",
+          "id": "r3-achird-4",
+          "voice": "Achird",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:06+05:30",
+          "id": "r3-achird-5",
+          "voice": "Achird",
+          "chars": 37,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:07+05:30",
+          "id": "r3-achird-6",
+          "voice": "Achird",
+          "chars": 100,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:07+05:30",
+          "id": "r3-achird-7",
+          "voice": "Achird",
+          "chars": 65,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:08+05:30",
+          "id": "r3-achird-8",
+          "voice": "Achird",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:09+05:30",
+          "id": "r3-sadaltager-1",
+          "voice": "Sadaltager",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:10+05:30",
+          "id": "r3-sadaltager-2",
+          "voice": "Sadaltager",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:11+05:30",
+          "id": "r3-sadaltager-3",
+          "voice": "Sadaltager",
+          "chars": 138,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:11+05:30",
+          "id": "r3-sadaltager-4",
+          "voice": "Sadaltager",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:12+05:30",
+          "id": "r3-sadaltager-5",
+          "voice": "Sadaltager",
+          "chars": 37,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:13+05:30",
+          "id": "r3-sadaltager-6",
+          "voice": "Sadaltager",
+          "chars": 100,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:13+05:30",
+          "id": "r3-sadaltager-7",
+          "voice": "Sadaltager",
+          "chars": 65,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:14+05:30",
+          "id": "r3-sadaltager-8",
+          "voice": "Sadaltager",
           "chars": 104,
           "try": 1
         },
@@ -2053,6 +2571,83 @@
           "try": 1
         },
         {
+          "at": "2026-12-28T01:36:30+05:30",
+          "id": "r15-laomedeia-01d",
+          "voice": "Laomedeia",
+          "chars": 96,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:46:32+05:30",
+          "id": "r15-laomedeia-01e",
+          "voice": "Laomedeia",
+          "chars": 90,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:08:25+05:30",
+          "id": "r16t-2",
+          "voice": "Laomedeia",
+          "chars": 85,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:08:26+05:30",
+          "id": "r19t-1",
+          "voice": "Laomedeia",
+          "chars": 77,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:08:27+05:30",
+          "id": "r19t-2",
+          "voice": "Laomedeia",
+          "chars": 88,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:21:04+05:30",
+          "id": "r15-laomedeia-01q1",
+          "voice": "Laomedeia",
+          "chars": 14,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:21:04+05:30",
+          "id": "r15-laomedeia-01q2",
+          "voice": "Laomedeia",
+          "chars": 15,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:21:05+05:30",
+          "id": "r15-laomedeia-01q3",
+          "voice": "Laomedeia",
+          "chars": 19,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:21:05+05:30",
+          "id": "r15-laomedeia-01q4",
+          "voice": "Laomedeia",
+          "chars": 15,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:21:06+05:30",
+          "id": "r15-laomedeia-01q5",
+          "voice": "Laomedeia",
+          "chars": 20,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:21:06+05:30",
+          "id": "r15-laomedeia-01r",
+          "voice": "Laomedeia",
+          "chars": 61,
+          "try": 1
+        },
+        {
           "at": "2026-12-28T02:25:40+05:30",
           "id": "r20-aoede-4b",
           "voice": "Aoede",
@@ -2148,6 +2743,104 @@
           "id": "r20-aoede-4o",
           "voice": "Aoede",
           "chars": 117,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:20+05:30",
+          "id": "r6-sulafat-1",
+          "voice": "Sulafat",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:20+05:30",
+          "id": "r6-sulafat-2",
+          "voice": "Sulafat",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:21+05:30",
+          "id": "r6-sulafat-3",
+          "voice": "Sulafat",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:22+05:30",
+          "id": "r6-sulafat-4",
+          "voice": "Sulafat",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:22+05:30",
+          "id": "r6-sulafat-5",
+          "voice": "Sulafat",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:23+05:30",
+          "id": "r6-sulafat-6",
+          "voice": "Sulafat",
+          "chars": 103,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:24+05:30",
+          "id": "r6-sulafat-7",
+          "voice": "Sulafat",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:25+05:30",
+          "id": "r6-zephyr-1",
+          "voice": "Zephyr",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:26+05:30",
+          "id": "r6-zephyr-2",
+          "voice": "Zephyr",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:26+05:30",
+          "id": "r6-zephyr-3",
+          "voice": "Zephyr",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:27+05:30",
+          "id": "r6-zephyr-4",
+          "voice": "Zephyr",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:28+05:30",
+          "id": "r6-zephyr-5",
+          "voice": "Zephyr",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:28+05:30",
+          "id": "r6-zephyr-6",
+          "voice": "Zephyr",
+          "chars": 103,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:29+05:30",
+          "id": "r6-zephyr-7",
+          "voice": "Zephyr",
+          "chars": 104,
           "try": 1
         },
         {
