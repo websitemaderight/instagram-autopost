@@ -17,6 +17,30 @@ class Matching(unittest.TestCase):
         for t in ["Grand opening spelling", "10 बजे", "", "free gift?", "फ़र्क नहीं दिखा"]:
             self.assertFalse(R.is_right(t, ANSWERS), t)
 
+    def test_number_must_be_whole(self):
+        for t in ["25 hona chahiye", "₹25", "15+10=25!"]:
+            self.assertTrue(R.is_right(t, ["25"]), t)
+        for t in ["250", "1250 likes", "2 5"]:
+            self.assertFalse(R.is_right(t, ["25"]), t)
+
+
+class Rules(unittest.TestCase):
+    """The real answers in replies.json against comments people are likely to write."""
+    CASES = {
+        "r16-v1": (["30 Feb hota hi nahi", "30feb", "Febuary me 30 din nahi hote", "Date galat hai", "tarikh 😂", "तारीख गलत है", "फ़रवरी", "फेब्रुवारी"],
+                   ["mil gayi!", "Naya Fashion Point", "spelling?", "50 customers", "10 बजे", "5 sec me mil gaya", "nice update bro"]),
+        "r19-v1": (["Combo mehnga hai", "कॉम्बो", "कोम्बो का price", "15+10 = 25", "Rs25", "25 rs hona chahiye", "₹30 galat", "special wala", "पच्चीस", "samosa chai alag lo to sasta"],
+                   ["mil gayi!", "Vada pav 20", "chai ₹10?", "samosa 15 ka", "spelling?", "5 seconds me mil gaya", "250 likes"]),
+    }
+
+    def test_real_answers(self):
+        rules = json.load(open(os.path.join(P.ROOT, "replies.json")))
+        for qid, (right, wrong) in self.CASES.items():
+            for t in right:
+                self.assertTrue(R.is_right(t, rules[qid]["answers"]), (qid, t))
+            for t in wrong:
+                self.assertFalse(R.is_right(t, rules[qid]["answers"]), (qid, t))
+
 
 class Run(unittest.TestCase):
     def setUp(self):
