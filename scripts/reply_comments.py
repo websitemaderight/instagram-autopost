@@ -14,6 +14,7 @@ replied.json:  {"<queue id>": ["<comment id>", ...]}           what has been ans
 Instagram needs instagram_manage_comments on the token. Set IG_COMMENTS_TOKEN to use
 a separate token for this job; otherwise IG_ACCESS_TOKEN is used.
 Env: DRY_RUN "1" prints what would be replied. MAX_REPLIES caps replies per run (default 20).
+     CHECK "1" only tests the token: it reads the comments of our newest post and replies to nothing.
 """
 import json, os, sys, unicodedata
 from datetime import datetime, timedelta, timezone
@@ -52,7 +53,23 @@ def comments(media_id):
             return
 
 
+def check():
+    """Can this token read comments? Reads the newest Instagram post's comments and posts nothing."""
+    newest = [e for e in json.load(open(P.LOG)) if e.get("platform", "instagram") == "instagram"][-1]
+    try:
+        me = P.call("GET", P.get_ig_id(), _token=TOKEN, fields="username").get("username", "")
+        n = sum(1 for _ in comments(newest["media_id"]))
+    except RuntimeError as e:
+        print(f"::error::The token cannot read comments (it needs instagram_manage_comments). {e}", file=sys.stderr)
+        return 1
+    which = "IG_COMMENTS_TOKEN" if os.environ.get("IG_COMMENTS_TOKEN") else "IG_ACCESS_TOKEN"
+    print(f"Comments OK with {which}: @{me}, newest post {newest['id']} has {n} comment(s). Nothing was posted.")
+    return 0
+
+
 def main():
+    if os.environ.get("CHECK") == "1":
+        return check()
     if not os.path.exists(RULES):
         print("No replies.json, nothing to do.")
         return 0
