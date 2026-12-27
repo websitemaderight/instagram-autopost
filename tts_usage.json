@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 31037,
+      "chars": 31184,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1504,6 +1504,13 @@
           "id": "r15-laomedeia-05b",
           "voice": "Laomedeia",
           "chars": 134,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:13:53+05:30",
+          "id": "r15-laomedeia-05c",
+          "voice": "Laomedeia",
+          "chars": 147,
           "try": 1
         }
       ]
