@@ -1,0 +1,22 @@
+[
+ {"id": "r12b-aoede-1", "voice": "Aoede", "markup": "Business अभी छोटा है। [pause short] Website? [pause short] बाद में।"},
+ {"id": "r12b-aoede-1b", "voice": "Aoede", "text": "अरे, business अभी छोटा है। Website... बाद में!"},
+ {"id": "r12b-callirrhoe-1", "voice": "Callirrhoe", "markup": "Business अभी छोटा है। [pause short] Website? [pause short] बाद में।"},
+ {"id": "r12b-callirrhoe-1b", "voice": "Callirrhoe", "text": "अरे, business अभी छोटा है। Website... बाद में!"},
+ {"id": "r12b-vindemiatrix-1", "voice": "Vindemiatrix", "markup": "Business अभी छोटा है। [pause short] Website? [pause short] बाद में।"},
+ {"id": "r12b-vindemiatrix-1b", "voice": "Vindemiatrix", "text": "अरे, business अभी छोटा है। Website... बाद में!"},
+ {"id": "r12b-algieba-2", "voice": "Algieba", "markup": "महीना बदल गया। [pause] “बाद में” नहीं बदला।"},
+ {"id": "r12b-algieba-3", "voice": "Algieba", "markup": "मान लीजिए, रोज़ दस लोग price पूछते हैं। [pause short] हर जवाब में दो minute। [pause] तीस दिन में, दस घंटे।"},
+ {"id": "r12b-algieba-4", "voice": "Algieba", "markup": "Website से हर सवाल खत्म नहीं होगा। [pause] पर price सामने हो, तो customer खुद भी देख सकता है।"},
+ {"id": "r12b-algieba-5", "voice": "Algieba", "markup": "शुरुआत छोटी रखिए। [pause short] कुछ products और उनके price, [pause short] order या enquiry का तरीका, [pause short] और आपकी photos और contact details।"},
+ {"id": "r12b-algieba-6", "voice": "Algieba", "markup": "Website बड़ी होना ज़रूरी नहीं। [pause short] छोटी शुरुआत भी ठीक है।"},
+ {"id": "r12b-algieba-7", "voice": "Algieba", "markup": "अपनी website का free preview चाहिए? [pause] Comment कीजिए PREVIEW।"},
+ {"id": "r12b-algieba-8", "voice": "Algieba", "rate": 0.92, "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight."},
+ {"id": "r12b-zubenelgenubi-2", "voice": "Zubenelgenubi", "markup": "महीना बदल गया। [pause] “बाद में” नहीं बदला।"},
+ {"id": "r12b-zubenelgenubi-3", "voice": "Zubenelgenubi", "markup": "मान लीजिए, रोज़ दस लोग price पूछते हैं। [pause short] हर जवाब में दो minute। [pause] तीस दिन में, दस घंटे।"},
+ {"id": "r12b-zubenelgenubi-4", "voice": "Zubenelgenubi", "markup": "Website से हर सवाल खत्म नहीं होगा। [pause] पर price सामने हो, तो customer खुद भी देख सकता है।"},
+ {"id": "r12b-zubenelgenubi-5", "voice": "Zubenelgenubi", "markup": "शुरुआत छोटी रखिए। [pause short] कुछ products और उनके price, [pause short] order या enquiry का तरीका, [pause short] और आपकी photos और contact details।"},
+ {"id": "r12b-zubenelgenubi-6", "voice": "Zubenelgenubi", "markup": "Website बड़ी होना ज़रूरी नहीं। [pause short] छोटी शुरुआत भी ठीक है।"},
+ {"id": "r12b-zubenelgenubi-7", "voice": "Zubenelgenubi", "markup": "अपनी website का free preview चाहिए? [pause] Comment कीजिए PREVIEW।"},
+ {"id": "r12b-zubenelgenubi-8", "voice": "Zubenelgenubi", "rate": 0.92, "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight."}
+]
