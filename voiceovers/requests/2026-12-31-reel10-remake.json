@@ -1,0 +1,13 @@
+[
+ {"id": "r10b-1", "voice": "Achird", "markup": "Website बनवानी है। [pause short] क्या-क्या तैयार रखूँ?"},
+ {"id": "r10b-2", "voice": "Leda", "text": "बस पाँच चीज़ें।"},
+ {"id": "r10b-3", "voice": "Leda", "markup": "पहली, business का नाम और logo। [pause] Logo नहीं है? [pause short] नाम से भी शुरू कर सकते हैं।"},
+ {"id": "r10b-4", "voice": "Leda", "markup": "दूसरी, अपने products या काम की साफ़ photos। [pause short] दिन की रोशनी में, plain background पर।"},
+ {"id": "r10b-5", "voice": "Leda", "markup": "तीसरी, products के prices। [pause short] और जहाँ ज़रूरी हो, sizes भी।"},
+ {"id": "r10b-6", "voice": "Leda", "text": "चौथी, business का phone number और address।"},
+ {"id": "r10b-7", "voice": "Leda", "markup": "पाँचवीं, दो-तीन websites जो आपको पसंद हैं। [pause short] इससे design चुनना आसान होगा।"},
+ {"id": "r10b-8", "voice": "Achird", "text": "और coding?"},
+ {"id": "r10b-9", "voice": "Leda", "text": "वो हमारा काम है।"},
+ {"id": "r10b-10", "voice": "Leda", "markup": "जब website बनवानी हो, ये list काम आएगी। [pause short] Save कर लीजिए।"},
+ {"id": "r10b-11", "voice": "Leda", "rate": 0.92, "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight."}
+]
