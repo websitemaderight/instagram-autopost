@@ -302,5 +302,11 @@
   "voice": "Laomedeia",
   "markup": "अगला जादू: एक छोटा सा card, जो customer को बार-बार वापस लाए। [pause short] देखना है? तो follow कर लीजिए।",
   "rate": 0.96
+ },
+ {
+  "id": "r15-laomedeia-08c",
+  "voice": "Laomedeia",
+  "markup": "अगली बार: वो card, जो customer को वापस लाए। [pause short] Follow कर लीजिए!",
+  "rate": 0.96
  }
 ]
