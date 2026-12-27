@@ -332,5 +332,11 @@
   "voice": "Laomedeia",
   "markup": "तो एक रुपया वहाँ कम कीजिए, जहाँ पहला अंक बदले। [pause short] कल अपनी दुकान में आज़मा कर देखिए!",
   "rate": 0.96
+ },
+ {
+  "id": "r15-laomedeia-01c",
+  "voice": "Laomedeia",
+  "markup": "हमारी series, दुकानदारी का जादू! [pause short] आज, पहला जादू!",
+  "rate": 0.96
  }
 ]
