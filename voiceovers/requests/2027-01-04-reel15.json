@@ -284,5 +284,11 @@
   "voice": "Laomedeia",
   "markup": "जवाब है: हरी वाली! [pause short] वो इसलिए, क्योंकि हम price बाएँ से पढ़ते हैं। [pause short] पाँच की जगह चार दिखा, तो काफ़ी सस्ती लगी।",
   "rate": 0.96
+ },
+ {
+  "id": "r15-laomedeia-05c",
+  "voice": "Laomedeia",
+  "markup": "जवाब है: हरी वाली! [pause short] वो इसलिए, क्योंकि हमारा brain numbers को बाएँ से पढ़ता है। [pause short] पाँच की जगह चार दिखा, तो काफ़ी सस्ती लगी।",
+  "rate": 0.96
  }
 ]
