@@ -1,0 +1,134 @@
+{
+ "reels": {
+  "w1-r1": {
+   "checkpoints": {},
+   "type": "Short Reel (funny, non-selling)",
+   "planned": "2026-12-21T13:00:00+05:30",
+   "live_ist": "Mon 2026-12-21 22:13",
+   "latest": {
+    "age_h": 146,
+    "reach": 122,
+    "views": 139,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7435,
+    "reels_skip_rate": 60.5
+   }
+  },
+  "w1-r2": {
+   "checkpoints": {},
+   "type": "Short Reel (interactive, non-selling)",
+   "planned": "2026-12-23T13:00:00+05:30",
+   "live_ist": "Wed 2026-12-23 13:58",
+   "latest": {
+    "age_h": 107,
+    "reach": 75,
+    "views": 90,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4613,
+    "reels_skip_rate": 62.5
+   }
+  },
+  "w2-r1": {
+   "checkpoints": {
+    "72h": {
+     "age_h": 74,
+     "reach": 11,
+     "views": 14,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 7397,
+     "reels_skip_rate": 72.7
+    }
+   },
+   "type": "Short Reel (selling)",
+   "planned": "2026-12-24T19:00:00+05:30",
+   "live_ist": "Thu 2026-12-24 19:49",
+   "latest": {
+    "age_h": 77,
+    "reach": 11,
+    "views": 14,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7397,
+    "reels_skip_rate": 72.7
+   }
+  },
+  "w1-v1": {
+   "checkpoints": {},
+   "type": "Voiceover Reel (selling)",
+   "planned": "2026-12-25T19:00:00+05:30",
+   "live_ist": "Fri 2026-12-25 19:44",
+   "latest": {
+    "age_h": 53,
+    "reach": 77,
+    "views": 84,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 3580,
+    "reels_skip_rate": 70.4
+   }
+  },
+  "w5-v1": {
+   "checkpoints": {},
+   "type": "Voiceover Reel (selling)",
+   "planned": "2026-12-26T08:00:00+05:30",
+   "live_ist": "Sat 2026-12-26 08:16",
+   "latest": {
+    "age_h": 40,
+    "reach": 6,
+    "views": 7,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 14163,
+    "reels_skip_rate": 85.7
+   }
+  },
+  "w1-v2": {
+   "checkpoints": {},
+   "type": "Voiceover Reel (selling)",
+   "planned": "2026-12-27T08:00:00+05:30",
+   "live_ist": "Sun 2026-12-27 08:49",
+   "latest": {
+    "age_h": 16,
+    "reach": 45,
+    "views": 50,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3064,
+    "reels_skip_rate": 93.8
+   }
+  }
+ },
+ "account": {
+  "2026-12-27": {
+   "followers": 4,
+   "reach_24h": {
+    "NON_FOLLOWER": 7
+   }
+  }
+ },
+ "updated_at": "2026-12-27T19:04:19.811207+00:00"
+}

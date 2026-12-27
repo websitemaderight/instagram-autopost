@@ -207,9 +207,9 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 - Included in every plan: SEO. "How does Google know what you sell?" / "Like a clear signboard, so Google can read your business." End: logo, "Comment PREVIEW to see a website with this included." Made as Reel 13 (r13-v1, queued for Wed 6 Jan 2027), Part 1 of the series "Website की ABC" (its script and ending have their own approved wording), so don't make it again.
 
-- Included in every plan: Hosting. "Where does your website actually live?" / "Like rent for your business space. With us, standard hosting is free." End: logo, "Comment PREVIEW to see a website with this included."
+- Included in every plan: Hosting. "Where does your website actually live?" / "Like rent for your business space. With us, standard hosting is free." End: logo, "Comment PREVIEW to see a website with this included." Made as Reel 18 (r18-v1, queued for Mon 11 Jan 2027), Part 4 of the series "Website की ABC" (its script and ending have their own approved wording), so don't make it again.
 
-- Included in every plan: Domain. "Who owns your website's address?" / "Registered in your name, like your business's own board." End: logo, "Comment PREVIEW to see a website with this included."
+- Included in every plan: Domain. "Who owns your website's address?" / "Registered in your name, like your business's own board." End: logo, "Comment PREVIEW to see a website with this included." Made as Reel 17 (r17-v1, queued for Sat 9 Jan 2027), Part 3 of the series "Website की ABC" (its script and ending have their own approved wording), so don't make it again.
 
 - Included in every plan: Speed. "Why do some websites open so slowly?" / "Heavy photos are like a heavy suitcase. We pack yours light." End: logo, "Comment PREVIEW to see a website with this included."
 
