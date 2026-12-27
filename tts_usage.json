@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 46617,
+      "chars": 46664,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -2974,6 +2974,13 @@
           "id": "r4a-6",
           "voice": "Achird",
           "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:55:48+05:30",
+          "id": "r4u-1b",
+          "voice": "Umbriel",
+          "chars": 47,
           "try": 1
         }
       ]
