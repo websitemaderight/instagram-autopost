@@ -7,6 +7,7 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 - `scripts/publish.py`: publishes due, approved posts with the Instagram API (Instagram Login) and records them in `published.json`.
 - `.github/workflows/publish.yml`: runs at 08:00 and 19:00 IST. Run it manually with "dry run" to test.
 - `scripts/insights.py` + `.github/workflows/insights.yml`: every Saturday 09:00 IST, saves the last 28 days of post stats to `insights.json` for the weekly content run.
+- `scripts/reply_comments.py` + `.github/workflows/reply-comments.yml`: every hour, replies under comments that give the right answer to a puzzle Reel (the series "ढूँढो, क्या गलत है?"). `replies.json` holds one rule per queue id (`answers`, `replies` to rotate, `days` to keep answering, default 14), so a rule only ever touches its own Reel. It posts a visible reply and never sends a private message. `replied.json` records the comments already answered. At most 20 replies a run. Run it by hand with "dry run" to see what it would answer. Needs `instagram_manage_comments` on the token.
 - `ai_label: true` on a Reel sets Instagram's AI disclosure (`is_ai_generated`) when it is created; used for AI-voiced Reels. If Meta rejects the flag the Reel still posts and the log prints a warning. Facebook has no such flag on this endpoint, so the Facebook caption says the voiceover is AI-made.
 - Formats in `queue.json`: `carousel`/`image` (images), `reel` (video + cover), `story` (one image or video, no caption; stickers must be added by hand).
 - `.github/workflows/refresh-token.yml`: manual only; needed just for an Instagram Login token (IG_API_HOST=instagram).
@@ -18,7 +19,8 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 ## Secrets (Settings → Secrets and variables → Actions)
 Instagram and Facebook use separate tokens; the accounts do not need to be linked.
 
-- `IG_ACCESS_TOKEN`: system-user access token from the Meta app's Instagram "API setup with Unified login" (Facebook Login for Business configuration). Never expires. Permissions: instagram_basic, instagram_content_publish, instagram_manage_insights. Calls go to graph.facebook.com; the Instagram account is not linked to the Facebook Page.
+- `IG_ACCESS_TOKEN`: system-user access token from the Meta app's Instagram "API setup with Unified login" (Facebook Login for Business configuration). Never expires. Permissions: instagram_basic, instagram_content_publish, instagram_manage_insights, and instagram_manage_comments for the comment replies. Calls go to graph.facebook.com; the Instagram account is not linked to the Facebook Page.
+- `IG_COMMENTS_TOKEN` (optional): a separate token for the comment replies, if `IG_ACCESS_TOKEN` should stay as it is.
 - `IG_USER_ID` (optional): the Instagram account id. If missing, the job looks it up with `me/assigned_instagram_accounts`.
 - `FB_PAGE_ID` and `FB_PAGE_TOKEN`: the Facebook Page id and a long-lived Page access token (permissions pages_show_list, pages_read_engagement, pages_manage_posts, read_insights). Page tokens made from a long-lived user token do not expire.
 - `GH_SECRETS_TOKEN` (optional, Instagram Login tokens only): fine-grained GitHub token with "Secrets: read and write" so the refresh job can save a new token.
