@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 33072,
+      "chars": 34400,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1923,6 +1923,118 @@
           "at": "2026-12-28T01:04:14+05:30",
           "id": "r5-aoede-4",
           "voice": "Aoede",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:03+05:30",
+          "id": "r3-achird-1",
+          "voice": "Achird",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:04+05:30",
+          "id": "r3-achird-2",
+          "voice": "Achird",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:05+05:30",
+          "id": "r3-achird-3",
+          "voice": "Achird",
+          "chars": 138,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:05+05:30",
+          "id": "r3-achird-4",
+          "voice": "Achird",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:06+05:30",
+          "id": "r3-achird-5",
+          "voice": "Achird",
+          "chars": 37,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:07+05:30",
+          "id": "r3-achird-6",
+          "voice": "Achird",
+          "chars": 100,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:07+05:30",
+          "id": "r3-achird-7",
+          "voice": "Achird",
+          "chars": 65,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:08+05:30",
+          "id": "r3-achird-8",
+          "voice": "Achird",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:09+05:30",
+          "id": "r3-sadaltager-1",
+          "voice": "Sadaltager",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:10+05:30",
+          "id": "r3-sadaltager-2",
+          "voice": "Sadaltager",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:11+05:30",
+          "id": "r3-sadaltager-3",
+          "voice": "Sadaltager",
+          "chars": 138,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:11+05:30",
+          "id": "r3-sadaltager-4",
+          "voice": "Sadaltager",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:12+05:30",
+          "id": "r3-sadaltager-5",
+          "voice": "Sadaltager",
+          "chars": 37,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:13+05:30",
+          "id": "r3-sadaltager-6",
+          "voice": "Sadaltager",
+          "chars": 100,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:13+05:30",
+          "id": "r3-sadaltager-7",
+          "voice": "Sadaltager",
+          "chars": 65,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:26:14+05:30",
+          "id": "r3-sadaltager-8",
+          "voice": "Sadaltager",
           "chars": 104,
           "try": 1
         }
