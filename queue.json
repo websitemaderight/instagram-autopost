@@ -366,17 +366,17 @@
  {
   "id": "w3-r1",
   "publish_at": "2027-01-06T14:00:00+05:30",
-  "type": "Short Reel (selling)",
+  "type": "Voiceover Reel (selling)",
   "format": "reel",
-  "video": "w3-r1.mp4",
-  "cover": "w3-r1-cover.jpg",
+  "video": "r5-v1.mp4",
+  "cover": "r5-v1-cover.jpg",
   "trial": true,
   "ai_label": true,
   "audio_name": "WebsiteMadeRight original",
-  "caption": "A clothing website we built, on a laptop and a phone side by side. Which one would your customers use?\n\nComment CLOTHING and we’ll DM you the link.\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #OnlineStore #WebsiteDesign",
-  "caption_fb": "A clothing website we built, on a laptop and a phone side by side. Which one would your customers use?\n\nSee it here: https://clothingstore.websitemaderight.com\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #OnlineStore #WebsiteDesign",
-  "keyword": "CLOTHING",
-  "approved": false
+  "caption": "Imagine this is your boutique. ✨\n\nA clothing website we built, on a computer and a phone.\n\nआपके customers सबसे ज़्यादा क्या पूछते हैं: colour या size? Comment में बताइए।\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #SmallBusinessIndia #OnlineStore",
+  "caption_fb": "Imagine this is your boutique. ✨\n\nA clothing website we built, on a computer and a phone. Customers browse by occasion, pick a colour and size, and add it to their bag.\n\nआपके customers सबसे ज़्यादा क्या पूछते हैं: colour या size? Comment में बताइए।\n\nSee the website: https://clothingstore.websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #SmallBusinessIndia #OnlineStore",
+  "keyword": "COLOUR",
+  "approved": true
  },
  {
   "id": "w3-v1",
