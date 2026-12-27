@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 31089,
+      "chars": 31764,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1784,6 +1784,62 @@
           "id": "r16n-laomedeia-t3",
           "voice": "Laomedeia",
           "chars": 15,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:03:42+05:30",
+          "id": "r18-01",
+          "voice": "Iapetus",
+          "chars": 34,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:03:43+05:30",
+          "id": "r18-02",
+          "voice": "Iapetus",
+          "chars": 71,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:03:44+05:30",
+          "id": "r18-03",
+          "voice": "Iapetus",
+          "chars": 101,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:03:45+05:30",
+          "id": "r18-04",
+          "voice": "Iapetus",
+          "chars": 80,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:03:46+05:30",
+          "id": "r18-05",
+          "voice": "Iapetus",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:03:47+05:30",
+          "id": "r18-06",
+          "voice": "Iapetus",
+          "chars": 68,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:03:48+05:30",
+          "id": "r18-07",
+          "voice": "Iapetus",
+          "chars": 120,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T21:03:49+05:30",
+          "id": "r18-08",
+          "voice": "Iapetus",
+          "chars": 139,
           "try": 1
         }
       ]
