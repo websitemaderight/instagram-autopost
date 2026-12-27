@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 28507,
+      "chars": 28910,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1301,6 +1301,34 @@
           "id": "r17-07b",
           "voice": "Iapetus",
           "chars": 178,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:21:57+05:30",
+          "id": "tagline-1",
+          "voice": "Iapetus",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:21:58+05:30",
+          "id": "tagline-2",
+          "voice": "Iapetus",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:21:59+05:30",
+          "id": "tagline-3",
+          "voice": "Achird",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:22:00+05:30",
+          "id": "tagline-4",
+          "voice": "Sulafat",
+          "chars": 104,
           "try": 1
         }
       ]
