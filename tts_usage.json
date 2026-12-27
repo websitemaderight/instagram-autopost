@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 26870,
+      "chars": 27565,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1161,6 +1161,69 @@
           "id": "demo-open2-10",
           "voice": "Iapetus",
           "chars": 435,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:33+05:30",
+          "id": "r14-01",
+          "voice": "Iapetus",
+          "chars": 47,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:34+05:30",
+          "id": "r14-02",
+          "voice": "Iapetus",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:35+05:30",
+          "id": "r14-03",
+          "voice": "Iapetus",
+          "chars": 102,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:35+05:30",
+          "id": "r14-04",
+          "voice": "Iapetus",
+          "chars": 49,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:36+05:30",
+          "id": "r14-05",
+          "voice": "Iapetus",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:37+05:30",
+          "id": "r14-06",
+          "voice": "Iapetus",
+          "chars": 84,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:38+05:30",
+          "id": "r14-07",
+          "voice": "Iapetus",
+          "chars": 92,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:40+05:30",
+          "id": "r14-08",
+          "voice": "Iapetus",
+          "chars": 118,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:04:40+05:30",
+          "id": "r14-09",
+          "voice": "Iapetus",
+          "chars": 68,
           "try": 1
         }
       ]
