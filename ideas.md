@@ -165,7 +165,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Why it could work:** it starts as a real conversation, asks for a save early, changes the picture every second or two, and ends where it began.
 - **Results seen (23 Dec 2026):** 138,329 likes and 1,468 comments, on an account with 825K followers, so the audience explains part of it.
 - **Fits us for:** a useful, non-selling checklist that answers an owner's question. Don't copy the 3 minutes, the free hosting and SSL, the Google promise or the marketing tools.
-- **Used in:** r10-v1, remade 27 Dec as r10-v2.mp4, posts Thu 31 Dec 2026, 2 PM IST
+- **Used in:** r10-v1, remade 27 Dec, now r10-v3.mp4 (new jewellery website), posts Thu 31 Dec 2026, 2 PM IST
 
 ### 12. "We'll get a website later" in moving text
 
