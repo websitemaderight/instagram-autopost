@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 50389,
+      "chars": 50857,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3401,6 +3401,34 @@
           "id": "r4u-1b",
           "voice": "Umbriel",
           "chars": 47,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T04:17:25+05:30",
+          "id": "r8b-autonoe-6b",
+          "voice": "Autonoe",
+          "chars": 140,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T04:17:26+05:30",
+          "id": "r8b-autonoe-6c",
+          "voice": "Autonoe",
+          "chars": 147,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T04:17:26+05:30",
+          "id": "r3-achird-6b",
+          "voice": "Achird",
+          "chars": 87,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T04:17:27+05:30",
+          "id": "r3-achird-6c",
+          "voice": "Achird",
+          "chars": 94,
           "try": 1
         }
       ]
