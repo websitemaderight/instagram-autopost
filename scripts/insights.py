@@ -4,6 +4,10 @@
 Writes insights.json: one record per post and platform, with the queue's title,
 type, format and publish time, so the weekly content run can plan from results.
 Instagram needs instagram_manage_insights on IG_ACCESS_TOKEN.
+
+Also keeps reel_results.json, the history the scheduling decisions use: for every
+Instagram Reel, when it really went live and its numbers at about 1, 3 and 7 days
+old, so posting times are compared at the same age; plus one account reading a day.
 """
 import json, os, sys
 from datetime import datetime, timedelta, timezone
@@ -49,6 +53,14 @@ def fb_post_insights(post_id):
     return out
 
 
+def fb_video_stats(video_id):
+    """Reels go to the Page as videos, which have no shares field."""
+    r = P.fb("GET", video_id, fields="views,likes.summary(true).limit(0),comments.summary(true).limit(0)")
+    return {"views": r.get("views"),
+            "likes": r.get("likes", {}).get("summary", {}).get("total_count"),
+            "comments": r.get("comments", {}).get("summary", {}).get("total_count")}
+
+
 def fb_stats(post_id):
     """Reading the post itself (reactions, comments, shares) needs
     pages_read_user_content; without it, fall back to post insights."""
@@ -66,6 +78,48 @@ def fb_stats(post_id):
     return stats
 
 
+RESULTS = os.path.join(P.ROOT, "reel_results.json")
+CHECKPOINTS = {"24h": 24, "72h": 72, "168h": 168}
+LATE = 12  # hours after a checkpoint that a reading still counts for it
+
+
+def update_results(results, posts, now):
+    """Add this run's Reel readings to the history. A checkpoint is written once."""
+    reels = results.setdefault("reels", {})
+    for r in posts:
+        if r["platform"] != "instagram" or r["format"] != "reel" or "metrics" not in r:
+            continue
+        live = datetime.fromisoformat(r["published_at"])
+        age = (now - live).total_seconds() / 3600
+        ist = live.astimezone(timezone(timedelta(hours=5, minutes=30)))
+        rec = reels.setdefault(r["id"], {"checkpoints": {}})
+        rec.update(type=r["type"], planned=r["publish_at"], live_ist=ist.strftime("%a %Y-%m-%d %H:%M"),
+                   latest=dict(age_h=round(age), **r["metrics"]))
+        for name, h in CHECKPOINTS.items():
+            if h <= age <= h + LATE:
+                rec["checkpoints"].setdefault(name, dict(age_h=round(age), **r["metrics"]))
+    return results
+
+
+def account_reading(now):
+    """Followers now, and yesterday's reach split by followers and non-followers.
+    Each part is optional: Meta hides some numbers below 100 followers."""
+    ig, out = P.get_ig_id(), {}
+    try:
+        out["followers"] = P.call("GET", ig, _token=INSIGHTS_TOKEN, fields="followers_count").get("followers_count")
+    except RuntimeError as ex:
+        out["followers_error"] = str(ex)[:200]
+    try:
+        data = P.call("GET", f"{ig}/insights", _token=INSIGHTS_TOKEN, metric="reach", period="day",
+                      metric_type="total_value", breakdown="follow_type",
+                      since=int((now - timedelta(days=1)).timestamp()), until=int(now.timestamp()))["data"]
+        for b in data[0]["total_value"].get("breakdowns", []):
+            out["reach_24h"] = {x["dimension_values"][0]: x["value"] for x in b.get("results", [])}
+    except (RuntimeError, KeyError, IndexError) as ex:
+        out["reach_error"] = str(ex)[:200]
+    return out
+
+
 def main():
     queue = {p["id"]: p for p in json.load(open(P.QUEUE))}
     log = json.load(open(P.LOG))
@@ -77,12 +131,13 @@ def main():
         q = queue.get(e["id"], {})
         fmt = q.get("format") or ("carousel" if len(q.get("images", [])) > 1 else "image")
         rec = dict(id=e["id"], platform=e.get("platform", "instagram"), title=q.get("title"),
-                   type=q.get("type"), format=fmt, publish_at=q.get("publish_at"))
+                   type=q.get("type"), format=fmt, publish_at=q.get("publish_at"),
+                   published_at=e["published_at"])
         try:
             if rec["platform"] == "instagram" and INSIGHTS_TOKEN:
                 rec["metrics"] = ig_insights(e["media_id"], fmt)
             elif rec["platform"] == "facebook" and P.FB_TOKEN:
-                rec["metrics"] = fb_stats(e["media_id"])
+                rec["metrics"] = fb_video_stats(e["media_id"]) if fmt == "reel" else fb_stats(e["media_id"])
             else:
                 continue
         except Exception as ex:
@@ -90,6 +145,16 @@ def main():
         out.append(rec)
     json.dump(dict(collected_at=datetime.now(timezone.utc).isoformat(), days=DAYS, posts=out),
               open(os.path.join(P.ROOT, "insights.json"), "w"), indent=1)
+    now = datetime.now(timezone.utc)
+    results = json.load(open(RESULTS)) if os.path.exists(RESULTS) else {}
+    update_results(results, out, now)
+    if INSIGHTS_TOKEN:
+        try:
+            results.setdefault("account", {})[now.date().isoformat()] = account_reading(now)
+        except Exception as ex:  # never lose the Reel readings over the account ones
+            print("Account reading failed:", ex)
+    results["updated_at"] = now.isoformat()
+    json.dump(results, open(RESULTS, "w"), indent=1, ensure_ascii=False)
     print(f"Collected insights for {len(out)} post/platform entries.")
     return 0
 
