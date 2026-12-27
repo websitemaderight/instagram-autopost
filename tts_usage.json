@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 29187,
+      "chars": 29408,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1392,6 +1392,27 @@
           "id": "r16-5",
           "voice": "Sadachbia",
           "chars": 58,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:35:59+05:30",
+          "id": "r16-1b",
+          "voice": "Sadachbia",
+          "chars": 68,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:36:00+05:30",
+          "id": "r16-1c",
+          "voice": "Sadachbia",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:36:01+05:30",
+          "id": "r16-1d",
+          "voice": "Sadachbia",
+          "chars": 83,
           "try": 1
         }
       ]
