@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 34761,
+      "chars": 35011,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -2064,6 +2064,27 @@
           "id": "r19-2",
           "voice": "Laomedeia",
           "chars": 128,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:08:25+05:30",
+          "id": "r16t-2",
+          "voice": "Laomedeia",
+          "chars": 85,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:08:26+05:30",
+          "id": "r19t-1",
+          "voice": "Laomedeia",
+          "chars": 77,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:08:27+05:30",
+          "id": "r19t-2",
+          "voice": "Laomedeia",
+          "chars": 88,
           "try": 1
         }
       ]
