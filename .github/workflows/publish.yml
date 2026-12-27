@@ -2,12 +2,19 @@ name: Publish to Instagram and Facebook
 
 on:
   schedule:
-    - cron: '30 2 * * *'   # 08:00 IST
-    - cron: '30 7 * * *'   # 13:00 IST (only posts if something is due)
-    # 18:00 IST Reels: GitHub often starts late, so one run is asked for early (it posts nothing before the time) and one on time
-    - cron: '10 12 * * *'  # 17:40 IST
-    - cron: '33 12 * * *'  # 18:03 IST
-    - cron: '30 13 * * *'  # 19:00 IST
+    # Five posting slots, IST. GitHub starts scheduled runs 15 to 60 minutes late, so each slot has a run
+    # asked for about an hour early, which waits for the Reel's exact time (scripts/wait_for_slot.py),
+    # and a backup close to the slot. A run posts nothing unless something in queue.json is due.
+    - cron: '32 1 * * *'    # 08:00 IST
+    - cron: '12 2 * * *'
+    - cron: '32 4 * * *'    # 11:00 IST
+    - cron: '12 5 * * *'
+    - cron: '32 7 * * *'    # 14:00 IST
+    - cron: '12 8 * * *'
+    - cron: '32 11 * * *'   # 18:00 IST
+    - cron: '12 12 * * *'
+    - cron: '2 15 * * *'    # 21:30 IST
+    - cron: '42 15 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -29,13 +36,17 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Get the latest publish log
+      - name: Wait for the posting time
+        if: github.event_name == 'schedule'
+        run: python3 scripts/wait_for_slot.py
+      - name: Get the latest queue and publish log
         # A queued run must see what the run before it just published, or it posts the same thing twice.
+        # It also picks up any change made to the queue while this run was waiting.
         run: git pull --ff-only origin main
       - name: Publish due posts
         env:
