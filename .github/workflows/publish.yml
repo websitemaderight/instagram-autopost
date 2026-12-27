@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '30 2 * * *'   # 08:00 IST
     - cron: '30 7 * * *'   # 13:00 IST (only posts if something is due)
+    # 18:00 IST Reels: GitHub often starts late, so one run is asked for early (it posts nothing before the time) and one on time
+    - cron: '10 12 * * *'  # 17:40 IST
+    - cron: '33 12 * * *'  # 18:03 IST
     - cron: '30 13 * * *'  # 19:00 IST
   workflow_dispatch:
     inputs:
