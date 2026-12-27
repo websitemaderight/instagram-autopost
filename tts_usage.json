@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 28910,
+      "chars": 29187,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1329,6 +1329,69 @@
           "id": "tagline-4",
           "voice": "Sulafat",
           "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:28+05:30",
+          "id": "r16-1",
+          "voice": "Sadachbia",
+          "chars": 67,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:29+05:30",
+          "id": "r16-2",
+          "voice": "Sadachbia",
+          "chars": 88,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:29+05:30",
+          "id": "r16-c5",
+          "voice": "Sadachbia",
+          "chars": 5,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:29+05:30",
+          "id": "r16-c4",
+          "voice": "Sadachbia",
+          "chars": 4,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:30+05:30",
+          "id": "r16-c3",
+          "voice": "Sadachbia",
+          "chars": 4,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:30+05:30",
+          "id": "r16-c2",
+          "voice": "Sadachbia",
+          "chars": 3,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:30+05:30",
+          "id": "r16-c1",
+          "voice": "Sadachbia",
+          "chars": 3,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:31+05:30",
+          "id": "r16-4",
+          "voice": "Sadachbia",
+          "chars": 45,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:30:32+05:30",
+          "id": "r16-5",
+          "voice": "Sadachbia",
+          "chars": 58,
           "try": 1
         }
       ]
