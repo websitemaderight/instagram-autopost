@@ -308,5 +308,29 @@
   "voice": "Laomedeia",
   "markup": "अगली बार: वो card, जो customer को वापस लाए। [pause short] Follow कर लीजिए!",
   "rate": 0.96
+ },
+ {
+  "id": "r15-laomedeia-01b",
+  "voice": "Laomedeia",
+  "markup": "दुकानदारी का जादू! [pause short] पहला जादू!",
+  "rate": 0.96
+ },
+ {
+  "id": "r15-laomedeia-05d",
+  "voice": "Laomedeia",
+  "markup": "जवाब है... [pause short] हरी वाली!! [pause short] वो इसलिए, क्योंकि हमारा brain numbers को बाएँ से पढ़ता है। [pause short] पाँच की जगह चार दिखा, तो काफ़ी सस्ती लगी।",
+  "rate": 0.96
+ },
+ {
+  "id": "r15-laomedeia-05e",
+  "voice": "Laomedeia",
+  "markup": "और जवाब है: [pause short] हरी वाली! [pause short] वो इसलिए, क्योंकि हमारा brain numbers को बाएँ से पढ़ता है। [pause short] पाँच की जगह चार दिखा, तो काफ़ी सस्ती लगी।",
+  "rate": 0.96
+ },
+ {
+  "id": "r15-laomedeia-07b",
+  "voice": "Laomedeia",
+  "markup": "तो एक रुपया वहाँ कम कीजिए, जहाँ पहला अंक बदले। [pause short] कल अपनी दुकान में आज़मा कर देखिए!",
+  "rate": 0.96
  }
 ]
