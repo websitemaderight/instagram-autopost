@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 41586,
+      "chars": 45161,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -2473,6 +2473,104 @@
           "try": 1
         },
         {
+          "at": "2026-12-28T01:30:01+05:30",
+          "id": "r20-aoede-1",
+          "voice": "Aoede",
+          "chars": 45,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:02+05:30",
+          "id": "r20-aoede-2",
+          "voice": "Aoede",
+          "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:03+05:30",
+          "id": "r20-aoede-3",
+          "voice": "Aoede",
+          "chars": 137,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:05+05:30",
+          "id": "r20-aoede-4",
+          "voice": "Aoede",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:05+05:30",
+          "id": "r20-aoede-5",
+          "voice": "Aoede",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:06+05:30",
+          "id": "r20-aoede-6",
+          "voice": "Aoede",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:07+05:30",
+          "id": "r20-aoede-7",
+          "voice": "Aoede",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:07+05:30",
+          "id": "r20-vindemiatrix-1",
+          "voice": "Vindemiatrix",
+          "chars": 45,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:08+05:30",
+          "id": "r20-vindemiatrix-2",
+          "voice": "Vindemiatrix",
+          "chars": 76,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:10+05:30",
+          "id": "r20-vindemiatrix-3",
+          "voice": "Vindemiatrix",
+          "chars": 137,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:11+05:30",
+          "id": "r20-vindemiatrix-4",
+          "voice": "Vindemiatrix",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:11+05:30",
+          "id": "r20-vindemiatrix-5",
+          "voice": "Vindemiatrix",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:12+05:30",
+          "id": "r20-vindemiatrix-6",
+          "voice": "Vindemiatrix",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:30:13+05:30",
+          "id": "r20-vindemiatrix-7",
+          "voice": "Vindemiatrix",
+          "chars": 104,
+          "try": 1
+        },
+        {
           "at": "2026-12-28T01:36:30+05:30",
           "id": "r15-laomedeia-01d",
           "voice": "Laomedeia",
@@ -2547,6 +2645,104 @@
           "id": "r15-laomedeia-01r",
           "voice": "Laomedeia",
           "chars": 61,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:40+05:30",
+          "id": "r20-aoede-4b",
+          "voice": "Aoede",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:41+05:30",
+          "id": "r20-aoede-4c",
+          "voice": "Aoede",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:42+05:30",
+          "id": "r20-aoede-4d",
+          "voice": "Aoede",
+          "chars": 127,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:43+05:30",
+          "id": "r20-aoede-4e",
+          "voice": "Aoede",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:44+05:30",
+          "id": "r20-aoede-4f",
+          "voice": "Aoede",
+          "chars": 127,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:45+05:30",
+          "id": "r20-aoede-4g",
+          "voice": "Aoede",
+          "chars": 113,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:44+05:30",
+          "id": "r20-aoede-4h",
+          "voice": "Aoede",
+          "chars": 117,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:45+05:30",
+          "id": "r20-aoede-4i",
+          "voice": "Aoede",
+          "chars": 118,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:47+05:30",
+          "id": "r20-aoede-4j",
+          "voice": "Aoede",
+          "chars": 118,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:48+05:30",
+          "id": "r20-aoede-4k",
+          "voice": "Aoede",
+          "chars": 118,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:50+05:30",
+          "id": "r20-aoede-4l",
+          "voice": "Aoede",
+          "chars": 120,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:51+05:30",
+          "id": "r20-aoede-4m",
+          "voice": "Aoede",
+          "chars": 133,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:52+05:30",
+          "id": "r20-aoede-4n",
+          "voice": "Aoede",
+          "chars": 117,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:54+05:30",
+          "id": "r20-aoede-4o",
+          "voice": "Aoede",
+          "chars": 117,
           "try": 1
         },
         {
@@ -2645,6 +2841,34 @@
           "id": "r6-zephyr-7",
           "voice": "Zephyr",
           "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:55:22+05:30",
+          "id": "r20-aoede-6b",
+          "voice": "Aoede",
+          "chars": 163,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:55:23+05:30",
+          "id": "r20-aoede-6c",
+          "voice": "Aoede",
+          "chars": 172,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:55:25+05:30",
+          "id": "r20-aoede-6d",
+          "voice": "Aoede",
+          "chars": 165,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:55:26+05:30",
+          "id": "r20-aoede-6e",
+          "voice": "Aoede",
+          "chars": 164,
           "try": 1
         }
       ]
