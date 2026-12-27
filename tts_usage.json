@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 40528,
+      "chars": 41586,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -2547,6 +2547,104 @@
           "id": "r15-laomedeia-01r",
           "voice": "Laomedeia",
           "chars": 61,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:20+05:30",
+          "id": "r6-sulafat-1",
+          "voice": "Sulafat",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:20+05:30",
+          "id": "r6-sulafat-2",
+          "voice": "Sulafat",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:21+05:30",
+          "id": "r6-sulafat-3",
+          "voice": "Sulafat",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:22+05:30",
+          "id": "r6-sulafat-4",
+          "voice": "Sulafat",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:22+05:30",
+          "id": "r6-sulafat-5",
+          "voice": "Sulafat",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:23+05:30",
+          "id": "r6-sulafat-6",
+          "voice": "Sulafat",
+          "chars": 103,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:24+05:30",
+          "id": "r6-sulafat-7",
+          "voice": "Sulafat",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:25+05:30",
+          "id": "r6-zephyr-1",
+          "voice": "Zephyr",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:26+05:30",
+          "id": "r6-zephyr-2",
+          "voice": "Zephyr",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:26+05:30",
+          "id": "r6-zephyr-3",
+          "voice": "Zephyr",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:27+05:30",
+          "id": "r6-zephyr-4",
+          "voice": "Zephyr",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:28+05:30",
+          "id": "r6-zephyr-5",
+          "voice": "Zephyr",
+          "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:28+05:30",
+          "id": "r6-zephyr-6",
+          "voice": "Zephyr",
+          "chars": 103,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:48:29+05:30",
+          "id": "r6-zephyr-7",
+          "voice": "Zephyr",
+          "chars": 104,
           "try": 1
         }
       ]
