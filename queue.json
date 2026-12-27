@@ -365,7 +365,7 @@
  },
  {
   "id": "w3-r1",
-  "publish_at": "2027-01-06T14:00:00+05:30",
+  "publish_at": "2026-12-28T14:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "r5-v1.mp4",
@@ -395,7 +395,7 @@
  },
  {
   "id": "w4-v1",
-  "publish_at": "2026-12-28T14:00:00+05:30",
+  "publish_at": "2027-01-06T14:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "w4-v1.mp4",
@@ -406,7 +406,7 @@
   "caption": "A jewellery website we built: clean design, every collection easy to find, and an enquiry that already names the piece.\n\nComment JEWELLERY and we’ll DM you the link.\n\n#WebsiteMadeRight #JewelleryBusiness #SmallBusiness #WebsiteDesign #BusinessWebsite",
   "caption_fb": "A jewellery website we built: clean design, every collection easy to find, and an enquiry that already names the piece.\n\nSee it here: https://jewellerystore.websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #JewelleryBusiness #SmallBusiness #WebsiteDesign #BusinessWebsite",
   "keyword": "JEWELLERY",
-  "approved": true
+  "approved": false
  },
  {
   "id": "w5-v1",
