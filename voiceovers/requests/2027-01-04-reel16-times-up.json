@@ -1,0 +1,38 @@
+[
+ {
+  "id": "r16n-puck-t1",
+  "voice": "Puck",
+  "rate": 0.8,
+  "text": "Time's up!"
+ },
+ {
+  "id": "r16n-puck-t2",
+  "voice": "Puck",
+  "rate": 0.7,
+  "text": "Time's up!"
+ },
+ {
+  "id": "r16n-puck-t3",
+  "voice": "Puck",
+  "rate": 0.8,
+  "text": "And… time's up!"
+ },
+ {
+  "id": "r16n-laomedeia-t1",
+  "voice": "Laomedeia",
+  "rate": 0.8,
+  "text": "Time's up!"
+ },
+ {
+  "id": "r16n-laomedeia-t2",
+  "voice": "Laomedeia",
+  "rate": 0.7,
+  "text": "Time's up!"
+ },
+ {
+  "id": "r16n-laomedeia-t3",
+  "voice": "Laomedeia",
+  "rate": 0.8,
+  "text": "And… time's up!"
+ }
+]
