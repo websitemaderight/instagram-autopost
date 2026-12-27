@@ -338,5 +338,11 @@
   "voice": "Laomedeia",
   "markup": "हमारी series, दुकानदारी का जादू! [pause short] आज, पहला जादू!",
   "rate": 0.96
+ },
+ {
+  "id": "r15-laomedeia-01d",
+  "voice": "Laomedeia",
+  "markup": "जादू देखना है? [pause short] ये है हमारी series, दुकानदारी का जादू। [pause short] आज, पहला जादू!",
+  "rate": 0.96
  }
 ]
