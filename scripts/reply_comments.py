@@ -16,7 +16,7 @@ a separate token for this job; otherwise IG_ACCESS_TOKEN is used.
 Env: DRY_RUN "1" prints what would be replied. MAX_REPLIES caps replies per run (default 20).
      CHECK "1" only tests the token: it reads the comments of our newest post and replies to nothing.
 """
-import json, os, sys, unicodedata
+import json, os, re, sys, unicodedata
 from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publish as P  # reuse call() and settings
@@ -35,8 +35,15 @@ def norm(text):
 
 
 def is_right(text, answers):
+    """An answer may sit anywhere in the comment, but only at the start of a word, so
+    "date" does not match "update" ("30feb" still matches "feb"). An answer that is
+    only a number must be the whole number, so 25 does not match 250 or 1250."""
     t = norm(text)
-    return any(norm(a) in t for a in answers if a.strip())
+    for a in map(norm, answers):
+        a = a.strip()
+        if a and re.search(rf"(?<!\d){a}(?!\d)" if a.isdigit() else rf"(?<![^\W\d_]){re.escape(a)}", t):
+            return True
+    return False
 
 
 def comments(media_id):
