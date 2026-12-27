@@ -9,6 +9,10 @@ on:
         description: 'Only print which comments would get a reply'
         type: boolean
         default: true
+      check:
+        description: 'Only test that the token can read comments (replies to nothing)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +36,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_API_HOST: facebook
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+          CHECK: ${{ github.event_name == 'workflow_dispatch' && inputs.check && '1' || '0' }}
         run: python3 scripts/reply_comments.py
       - name: Save what was answered
         if: always()

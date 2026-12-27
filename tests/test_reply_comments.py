@@ -65,6 +65,15 @@ class Run(unittest.TestCase):
         self.assertEqual(self.sent, [])
         self.assertFalse(os.path.exists(R.STATE))
 
+    def test_check_reads_and_posts_nothing(self):
+        os.environ["CHECK"] = "1"
+        try:
+            self.assertEqual(R.main(), 0)
+        finally:
+            del os.environ["CHECK"]
+        self.assertEqual(self.sent, [])
+        self.assertEqual(self.asked, ["M9/comments", "M9/comments"])  # the newest post, both pages
+
     def test_cap(self):
         R.MAX_REPLIES = 1
         R.main()
