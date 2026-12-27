@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 46940,
+      "chars": 47977,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3100,6 +3100,97 @@
           "id": "r2o-schedar",
           "voice": "Schedar",
           "chars": 15,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:43:58+05:30",
+          "id": "r4u-1",
+          "voice": "Umbriel",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:43:58+05:30",
+          "id": "r4u-2",
+          "voice": "Umbriel",
+          "chars": 106,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:43:59+05:30",
+          "id": "r4u-3",
+          "voice": "Umbriel",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:00+05:30",
+          "id": "r4u-4",
+          "voice": "Umbriel",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:01+05:30",
+          "id": "r4u-5",
+          "voice": "Umbriel",
+          "chars": 92,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:02+05:30",
+          "id": "r4u-6",
+          "voice": "Umbriel",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:02+05:30",
+          "id": "r4a-1",
+          "voice": "Achird",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:03+05:30",
+          "id": "r4a-2",
+          "voice": "Achird",
+          "chars": 106,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:04+05:30",
+          "id": "r4a-3",
+          "voice": "Achird",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:05+05:30",
+          "id": "r4a-4",
+          "voice": "Achird",
+          "chars": 62,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:05+05:30",
+          "id": "r4a-5",
+          "voice": "Achird",
+          "chars": 92,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:44:06+05:30",
+          "id": "r4a-6",
+          "voice": "Achird",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:55:48+05:30",
+          "id": "r4u-1b",
+          "voice": "Umbriel",
+          "chars": 47,
           "try": 1
         }
       ]
