@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 32112,
+      "chars": 33072,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1868,6 +1868,62 @@
           "id": "r16n-laomedeia-4b",
           "voice": "Laomedeia",
           "chars": 49,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:04:06+05:30",
+          "id": "r5-callirrhoe-1",
+          "voice": "Callirrhoe",
+          "chars": 58,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:04:08+05:30",
+          "id": "r5-callirrhoe-2",
+          "voice": "Callirrhoe",
+          "chars": 236,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:04:09+05:30",
+          "id": "r5-callirrhoe-3",
+          "voice": "Callirrhoe",
+          "chars": 82,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:04:10+05:30",
+          "id": "r5-callirrhoe-4",
+          "voice": "Callirrhoe",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:04:10+05:30",
+          "id": "r5-aoede-1",
+          "voice": "Aoede",
+          "chars": 58,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:04:13+05:30",
+          "id": "r5-aoede-2",
+          "voice": "Aoede",
+          "chars": 236,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:04:13+05:30",
+          "id": "r5-aoede-3",
+          "voice": "Aoede",
+          "chars": 82,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T01:04:14+05:30",
+          "id": "r5-aoede-4",
+          "voice": "Aoede",
+          "chars": 104,
           "try": 1
         }
       ]
