@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 34683,
+      "chars": 35386,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -2050,6 +2050,48 @@
           "id": "r20-vindemiatrix-7",
           "voice": "Vindemiatrix",
           "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:40+05:30",
+          "id": "r20-aoede-4b",
+          "voice": "Aoede",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:41+05:30",
+          "id": "r20-aoede-4c",
+          "voice": "Aoede",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:42+05:30",
+          "id": "r20-aoede-4d",
+          "voice": "Aoede",
+          "chars": 127,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:43+05:30",
+          "id": "r20-aoede-4e",
+          "voice": "Aoede",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:44+05:30",
+          "id": "r20-aoede-4f",
+          "voice": "Aoede",
+          "chars": 127,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:25:45+05:30",
+          "id": "r20-aoede-4g",
+          "voice": "Aoede",
+          "chars": 113,
           "try": 1
         }
       ]
