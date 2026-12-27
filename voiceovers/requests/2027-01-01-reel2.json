@@ -1,0 +1,97 @@
+[
+ {
+  "id": "r2n-sulafat-1",
+  "voice": "Sulafat",
+  "markup": "रात के बारह बजे। [pause short] दुकानदार का, साल का पहला message।"
+ },
+ {
+  "id": "r2n-sulafat-2",
+  "voice": "Sulafat",
+  "markup": "साल नया। [pause] सवाल वही।"
+ },
+ {
+  "id": "r2n-sulafat-3",
+  "voice": "Sulafat",
+  "text": "अपने दुकानदार दोस्त को भेजो।"
+ },
+ {
+  "id": "r2n-callirrhoe-1",
+  "voice": "Callirrhoe",
+  "markup": "रात के बारह बजे। [pause short] दुकानदार का, साल का पहला message।"
+ },
+ {
+  "id": "r2n-callirrhoe-2",
+  "voice": "Callirrhoe",
+  "markup": "साल नया। [pause] सवाल वही।"
+ },
+ {
+  "id": "r2n-callirrhoe-3",
+  "voice": "Callirrhoe",
+  "text": "अपने दुकानदार दोस्त को भेजो।"
+ },
+ {
+  "id": "r2n-vindemiatrix-1",
+  "voice": "Vindemiatrix",
+  "markup": "रात के बारह बजे। [pause short] दुकानदार का, साल का पहला message।"
+ },
+ {
+  "id": "r2n-vindemiatrix-2",
+  "voice": "Vindemiatrix",
+  "markup": "साल नया। [pause] सवाल वही।"
+ },
+ {
+  "id": "r2n-vindemiatrix-3",
+  "voice": "Vindemiatrix",
+  "text": "अपने दुकानदार दोस्त को भेजो।"
+ },
+ {
+  "id": "r2c-puck-1",
+  "voice": "Puck",
+  "text": "भैया, सुबह दुकान खुलेगी ना?"
+ },
+ {
+  "id": "r2c-puck-2",
+  "voice": "Puck",
+  "text": "अच्छा! Happy New Year भी!"
+ },
+ {
+  "id": "r2c-puck-2b",
+  "voice": "Puck",
+  "markup": "अरे हाँ! [pause short] अच्छा! Happy New Year भी!"
+ },
+ {
+  "id": "r2c-puck-3",
+  "voice": "Puck",
+  "markup": "वैसे… [pause short] exchange हो जाएगा?"
+ },
+ {
+  "id": "r2c-zubenelgenubi-1",
+  "voice": "Zubenelgenubi",
+  "text": "भैया, सुबह दुकान खुलेगी ना?"
+ },
+ {
+  "id": "r2c-zubenelgenubi-2",
+  "voice": "Zubenelgenubi",
+  "text": "अच्छा! Happy New Year भी!"
+ },
+ {
+  "id": "r2c-zubenelgenubi-2b",
+  "voice": "Zubenelgenubi",
+  "markup": "अरे हाँ! [pause short] अच्छा! Happy New Year भी!"
+ },
+ {
+  "id": "r2c-zubenelgenubi-3",
+  "voice": "Zubenelgenubi",
+  "markup": "वैसे… [pause short] exchange हो जाएगा?"
+ },
+ {
+  "id": "r2o-algieba",
+  "voice": "Algieba",
+  "text": "हाँ जी, खुलेगी।"
+ },
+ {
+  "id": "r2o-schedar",
+  "voice": "Schedar",
+  "text": "हाँ जी, खुलेगी।"
+ }
+]

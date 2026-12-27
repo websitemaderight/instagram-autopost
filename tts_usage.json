@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 45627,
+      "chars": 46287,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -2890,6 +2890,139 @@
           "id": "r5e-callirrhoe-3",
           "voice": "Callirrhoe",
           "chars": 130,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:53+05:30",
+          "id": "r2n-sulafat-1",
+          "voice": "Sulafat",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:53+05:30",
+          "id": "r2n-sulafat-2",
+          "voice": "Sulafat",
+          "chars": 26,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:54+05:30",
+          "id": "r2n-sulafat-3",
+          "voice": "Sulafat",
+          "chars": 28,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:54+05:30",
+          "id": "r2n-callirrhoe-1",
+          "voice": "Callirrhoe",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:55+05:30",
+          "id": "r2n-callirrhoe-2",
+          "voice": "Callirrhoe",
+          "chars": 26,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:55+05:30",
+          "id": "r2n-callirrhoe-3",
+          "voice": "Callirrhoe",
+          "chars": 28,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:56+05:30",
+          "id": "r2n-vindemiatrix-1",
+          "voice": "Vindemiatrix",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:57+05:30",
+          "id": "r2n-vindemiatrix-2",
+          "voice": "Vindemiatrix",
+          "chars": 26,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:57+05:30",
+          "id": "r2n-vindemiatrix-3",
+          "voice": "Vindemiatrix",
+          "chars": 28,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:58+05:30",
+          "id": "r2c-puck-1",
+          "voice": "Puck",
+          "chars": 27,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:58+05:30",
+          "id": "r2c-puck-2",
+          "voice": "Puck",
+          "chars": 25,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:59+05:30",
+          "id": "r2c-puck-2b",
+          "voice": "Puck",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:23:59+05:30",
+          "id": "r2c-puck-3",
+          "voice": "Puck",
+          "chars": 38,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:24:00+05:30",
+          "id": "r2c-zubenelgenubi-1",
+          "voice": "Zubenelgenubi",
+          "chars": 27,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:24:00+05:30",
+          "id": "r2c-zubenelgenubi-2",
+          "voice": "Zubenelgenubi",
+          "chars": 25,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:24:01+05:30",
+          "id": "r2c-zubenelgenubi-2b",
+          "voice": "Zubenelgenubi",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:24:01+05:30",
+          "id": "r2c-zubenelgenubi-3",
+          "voice": "Zubenelgenubi",
+          "chars": 38,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:24:02+05:30",
+          "id": "r2o-algieba",
+          "voice": "Algieba",
+          "chars": 15,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:24:02+05:30",
+          "id": "r2o-schedar",
+          "voice": "Schedar",
+          "chars": 15,
           "try": 1
         }
       ]
