@@ -351,16 +351,15 @@
  {
   "id": "w2-r2",
   "publish_at": "2027-01-01T11:00:00+05:30",
-  "type": "Short Reel (selling)",
+  "type": "Voiceover Reel (funny, non-selling)",
   "format": "reel",
-  "video": "w2-r2.mp4",
-  "cover": "w2-r2-cover.jpg",
+  "video": "r2-v1.mp4",
+  "cover": "r2-v1-cover.jpg",
   "trial": true,
   "ai_label": true,
   "audio_name": "WebsiteMadeRight original",
-  "caption": "If a website is on your list this year, start by seeing what yours could look like.\n\nComment PREVIEW to see how to get a free preview.\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #BoutiqueBusiness #NewYear2027",
-  "caption_fb": "If a website is on your list this year, start by seeing what yours could look like.\n\nGet a free preview before you pay: https://websitemaderight.com\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #BoutiqueBusiness #NewYear2027",
-  "keyword": "PREVIEW",
+  "caption": "साल का पहला message: पहले दुकान का timing, फिर Happy New Year. 😂\n\nसाल नया, सवाल वही। अपने दुकानदार दोस्त को भेजो।\n\n#WebsiteMadeRight #दुकानदारी #SmallBusinessIndia #ShopkeeperLife #NewYear2027",
+  "caption_fb": "साल का पहला message: पहले दुकान का timing, फिर Happy New Year. 😂\n\nसाल नया, सवाल वही। अपने दुकानदार दोस्त को भेजो।\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #दुकानदारी #SmallBusinessIndia #ShopkeeperLife #NewYear2027",
   "approved": true
  },
  {
@@ -368,14 +367,14 @@
   "publish_at": "2026-12-28T14:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
-  "video": "r5-v1.mp4",
+  "video": "r5-v2.mp4",
   "cover": "r5-v1-cover.jpg",
   "trial": true,
   "ai_label": true,
   "audio_name": "WebsiteMadeRight original",
-  "caption": "Imagine this is your boutique. ✨\n\nA clothing website we built, on a computer and a phone.\n\nआपके customers सबसे ज़्यादा क्या पूछते हैं: colour या size? Comment में बताइए।\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #SmallBusinessIndia #OnlineStore",
-  "caption_fb": "Imagine this is your boutique. ✨\n\nA clothing website we built, on a computer and a phone. Customers browse by occasion, pick a colour and size, and add it to their bag.\n\nआपके customers सबसे ज़्यादा क्या पूछते हैं: colour या size? Comment में बताइए।\n\nSee the website: https://clothingstore.websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #SmallBusinessIndia #OnlineStore",
-  "keyword": "COLOUR",
+  "caption": "Imagine this is your boutique. ✨\n\nA clothing website we built, on a computer and a phone.\n\nआप भी कपड़े बेचते हैं? Comment CLOTHING and we'll DM you this website. We can make a free preview of yours too.\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #SmallBusinessIndia #OnlineStore",
+  "caption_fb": "Imagine this is your boutique. ✨\n\nA clothing website we built, on a computer and a phone. Customers browse by occasion, pick a colour and size, and add it to their bag.\n\nआप भी कपड़े बेचते हैं? Comment CLOTHING and we'll send you this website. We can make a free preview of yours too.\n\nSee the website: https://clothingstore.websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #BoutiqueBusiness #ClothingBrand #SmallBusinessIndia #OnlineStore",
+  "keyword": "CLOTHING",
   "approved": true
  },
  {
@@ -392,21 +391,6 @@
   "caption_fb": "One team for the design, the build, the hosting and the support. You just send your photos and details.\n\nGet a free preview before you pay: https://websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #SmallBusiness #WebsiteDesign #BusinessWebsite #LocalBusiness",
   "keyword": "PREVIEW",
   "approved": true
- },
- {
-  "id": "w4-v1",
-  "publish_at": "2027-01-06T14:00:00+05:30",
-  "type": "Voiceover Reel (selling)",
-  "format": "reel",
-  "video": "w4-v1.mp4",
-  "cover": "w4-v1-cover.jpg",
-  "trial": true,
-  "ai_label": true,
-  "audio_name": "WebsiteMadeRight original",
-  "caption": "A jewellery website we built: clean design, every collection easy to find, and an enquiry that already names the piece.\n\nComment JEWELLERY and we’ll DM you the link.\n\n#WebsiteMadeRight #JewelleryBusiness #SmallBusiness #WebsiteDesign #BusinessWebsite",
-  "caption_fb": "A jewellery website we built: clean design, every collection easy to find, and an enquiry that already names the piece.\n\nSee it here: https://jewellerystore.websitemaderight.com\n\nVoiceover made with AI.\n\n#WebsiteMadeRight #JewelleryBusiness #SmallBusiness #WebsiteDesign #BusinessWebsite",
-  "keyword": "JEWELLERY",
-  "approved": false
  },
  {
   "id": "w5-v1",
@@ -469,7 +453,7 @@
  },
  {
   "id": "r9-v1",
-  "publish_at": "2027-01-08T21:30:00+05:30",
+  "publish_at": "2027-01-06T21:30:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "r9-v1.mp4",
@@ -484,7 +468,7 @@
  },
  {
   "id": "r12-v1",
-  "publish_at": "2027-01-10T18:00:00+05:30",
+  "publish_at": "2027-01-09T18:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "r12-v1.mp4",
@@ -557,7 +541,7 @@
  },
  {
   "id": "r18-v1",
-  "publish_at": "2027-01-11T21:30:00+05:30",
+  "publish_at": "2027-01-10T21:30:00+05:30",
   "type": "Voiceover Reel (non-selling)",
   "format": "reel",
   "video": "r18-v1.mp4",
@@ -571,7 +555,7 @@
  },
  {
   "id": "r19-v1",
-  "publish_at": "2027-01-09T18:00:00+05:30",
+  "publish_at": "2027-01-08T18:00:00+05:30",
   "type": "Voiceover Reel (non-selling)",
   "format": "reel",
   "video": "r19-v1.mp4",
@@ -599,7 +583,7 @@
  },
  {
   "id": "r20-v1",
-  "publish_at": "2027-01-12T18:00:00+05:30",
+  "publish_at": "2027-01-11T18:00:00+05:30",
   "type": "Voiceover Reel (selling)",
   "format": "reel",
   "video": "r20-v1.mp4",
