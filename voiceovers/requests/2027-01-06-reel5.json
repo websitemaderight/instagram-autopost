@@ -1,0 +1,10 @@
+[
+ {"id": "r5-callirrhoe-1", "voice": "Callirrhoe", "markup": "सोचिए, [pause short] अगर ये आपकी boutique की website होती?"},
+ {"id": "r5-callirrhoe-2", "voice": "Callirrhoe", "markup": "Wedding हो, festive wear हो, या everyday fashion, [pause short] customers आराम से आपका पूरा collection देख सकें। [pause] अपनी पसंद का outfit, colour और size चुन सकें। [pause] और सीधे shopping bag में डाल सकें। [pause] कितना आसान, है ना?"},
+ {"id": "r5-callirrhoe-3", "voice": "Callirrhoe", "markup": "आपके customers सबसे ज़्यादा क्या पूछते हैं? [pause] Colour, [pause short] या size?"},
+ {"id": "r5-callirrhoe-4", "voice": "Callirrhoe", "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight.", "rate": 0.92},
+ {"id": "r5-aoede-1", "voice": "Aoede", "markup": "सोचिए, [pause short] अगर ये आपकी boutique की website होती?"},
+ {"id": "r5-aoede-2", "voice": "Aoede", "markup": "Wedding हो, festive wear हो, या everyday fashion, [pause short] customers आराम से आपका पूरा collection देख सकें। [pause] अपनी पसंद का outfit, colour और size चुन सकें। [pause] और सीधे shopping bag में डाल सकें। [pause] कितना आसान, है ना?"},
+ {"id": "r5-aoede-3", "voice": "Aoede", "markup": "आपके customers सबसे ज़्यादा क्या पूछते हैं? [pause] Colour, [pause short] या size?"},
+ {"id": "r5-aoede-4", "voice": "Aoede", "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight.", "rate": 0.92}
+]
