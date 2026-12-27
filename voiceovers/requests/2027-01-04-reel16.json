@@ -43,5 +43,20 @@
   "id": "r16-5",
   "voice": "Sadachbia",
   "text": "अगला board थोड़ा मुश्किल होगा। Follow कर लो, miss मत करना।"
+ },
+ {
+  "id": "r16-1b",
+  "voice": "Sadachbia",
+  "text": "कुछ तो गड़बड़ है! ये है हमारी नयी series, और ये है board number one।"
+ },
+ {
+  "id": "r16-1c",
+  "voice": "Sadachbia",
+  "text": "कुछ तो गड़बड़ है! ये है हमारी नई-नई series, और ये है board number one।"
+ },
+ {
+  "id": "r16-1d",
+  "voice": "Sadachbia",
+  "markup": "कुछ तो गड़बड़ है! [pause short] ये है हमारी, नई, series, और ये है board number one।"
  }
 ]
