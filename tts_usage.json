@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 31019,
+      "chars": 31089,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1742,6 +1742,48 @@
           "id": "r16n-sulafat-5",
           "voice": "Sulafat",
           "chars": 66,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:59:41+05:30",
+          "id": "r16n-puck-t1",
+          "voice": "Puck",
+          "chars": 10,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:59:41+05:30",
+          "id": "r16n-puck-t2",
+          "voice": "Puck",
+          "chars": 10,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:59:41+05:30",
+          "id": "r16n-puck-t3",
+          "voice": "Puck",
+          "chars": 15,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:59:42+05:30",
+          "id": "r16n-laomedeia-t1",
+          "voice": "Laomedeia",
+          "chars": 10,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:59:42+05:30",
+          "id": "r16n-laomedeia-t2",
+          "voice": "Laomedeia",
+          "chars": 10,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:59:43+05:30",
+          "id": "r16n-laomedeia-t3",
+          "voice": "Laomedeia",
+          "chars": 15,
           "try": 1
         }
       ]
