@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 28159,
+      "chars": 30903,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1273,6 +1273,230 @@
           "id": "r15b-08",
           "voice": "Sulafat",
           "chars": 47,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:22+05:30",
+          "id": "r15-achird-01",
+          "voice": "Achird",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:23+05:30",
+          "id": "r15-achird-02",
+          "voice": "Achird",
+          "chars": 107,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:24+05:30",
+          "id": "r15-achird-03",
+          "voice": "Achird",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:26+05:30",
+          "id": "r15-achird-04",
+          "voice": "Achird",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:27+05:30",
+          "id": "r15-achird-05",
+          "voice": "Achird",
+          "chars": 124,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:27+05:30",
+          "id": "r15-achird-06",
+          "voice": "Achird",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:28+05:30",
+          "id": "r15-achird-07",
+          "voice": "Achird",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:29+05:30",
+          "id": "r15-achird-08",
+          "voice": "Achird",
+          "chars": 39,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:29+05:30",
+          "id": "r15-puck-01",
+          "voice": "Puck",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:31+05:30",
+          "id": "r15-puck-02",
+          "voice": "Puck",
+          "chars": 107,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:32+05:30",
+          "id": "r15-puck-03",
+          "voice": "Puck",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:33+05:30",
+          "id": "r15-puck-04",
+          "voice": "Puck",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:34+05:30",
+          "id": "r15-puck-05",
+          "voice": "Puck",
+          "chars": 124,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:35+05:30",
+          "id": "r15-puck-06",
+          "voice": "Puck",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:36+05:30",
+          "id": "r15-puck-07",
+          "voice": "Puck",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:36+05:30",
+          "id": "r15-puck-08",
+          "voice": "Puck",
+          "chars": 39,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:37+05:30",
+          "id": "r15-laomedeia-01",
+          "voice": "Laomedeia",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:38+05:30",
+          "id": "r15-laomedeia-02",
+          "voice": "Laomedeia",
+          "chars": 107,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:39+05:30",
+          "id": "r15-laomedeia-03",
+          "voice": "Laomedeia",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:40+05:30",
+          "id": "r15-laomedeia-04",
+          "voice": "Laomedeia",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:42+05:30",
+          "id": "r15-laomedeia-05",
+          "voice": "Laomedeia",
+          "chars": 124,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:42+05:30",
+          "id": "r15-laomedeia-06",
+          "voice": "Laomedeia",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:43+05:30",
+          "id": "r15-laomedeia-07",
+          "voice": "Laomedeia",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:44+05:30",
+          "id": "r15-laomedeia-08",
+          "voice": "Laomedeia",
+          "chars": 39,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:44+05:30",
+          "id": "r15-aoede-01",
+          "voice": "Aoede",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:45+05:30",
+          "id": "r15-aoede-02",
+          "voice": "Aoede",
+          "chars": 107,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:47+05:30",
+          "id": "r15-aoede-03",
+          "voice": "Aoede",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:48+05:30",
+          "id": "r15-aoede-04",
+          "voice": "Aoede",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:49+05:30",
+          "id": "r15-aoede-05",
+          "voice": "Aoede",
+          "chars": 124,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:50+05:30",
+          "id": "r15-aoede-06",
+          "voice": "Aoede",
+          "chars": 70,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:51+05:30",
+          "id": "r15-aoede-07",
+          "voice": "Aoede",
+          "chars": 91,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:52:52+05:30",
+          "id": "r15-aoede-08",
+          "voice": "Aoede",
+          "chars": 39,
           "try": 1
         }
       ]
