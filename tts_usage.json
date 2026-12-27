@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 35386,
+      "chars": 36344,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -2092,6 +2092,62 @@
           "id": "r20-aoede-4g",
           "voice": "Aoede",
           "chars": 113,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:44+05:30",
+          "id": "r20-aoede-4h",
+          "voice": "Aoede",
+          "chars": 117,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:45+05:30",
+          "id": "r20-aoede-4i",
+          "voice": "Aoede",
+          "chars": 118,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:47+05:30",
+          "id": "r20-aoede-4j",
+          "voice": "Aoede",
+          "chars": 118,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:48+05:30",
+          "id": "r20-aoede-4k",
+          "voice": "Aoede",
+          "chars": 118,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:50+05:30",
+          "id": "r20-aoede-4l",
+          "voice": "Aoede",
+          "chars": 120,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:51+05:30",
+          "id": "r20-aoede-4m",
+          "voice": "Aoede",
+          "chars": 133,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:52+05:30",
+          "id": "r20-aoede-4n",
+          "voice": "Aoede",
+          "chars": 117,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T02:35:54+05:30",
+          "id": "r20-aoede-4o",
+          "voice": "Aoede",
+          "chars": 117,
           "try": 1
         }
       ]
