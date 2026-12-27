@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 46287,
+      "chars": 48699,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3023,6 +3023,216 @@
           "id": "r2o-schedar",
           "voice": "Schedar",
           "chars": 15,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:13+05:30",
+          "id": "r8b-despina-1",
+          "voice": "Despina",
+          "chars": 11,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:14+05:30",
+          "id": "r8b-despina-2",
+          "voice": "Despina",
+          "chars": 114,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:15+05:30",
+          "id": "r8b-despina-3",
+          "voice": "Despina",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:16+05:30",
+          "id": "r8b-despina-4",
+          "voice": "Despina",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:17+05:30",
+          "id": "r8b-despina-5",
+          "voice": "Despina",
+          "chars": 103,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:18+05:30",
+          "id": "r8b-despina-6",
+          "voice": "Despina",
+          "chars": 158,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:19+05:30",
+          "id": "r8b-despina-7",
+          "voice": "Despina",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:20+05:30",
+          "id": "r8b-despina-8",
+          "voice": "Despina",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:20+05:30",
+          "id": "r8b-autonoe-1",
+          "voice": "Autonoe",
+          "chars": 11,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:21+05:30",
+          "id": "r8b-autonoe-2",
+          "voice": "Autonoe",
+          "chars": 114,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:22+05:30",
+          "id": "r8b-autonoe-3",
+          "voice": "Autonoe",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:23+05:30",
+          "id": "r8b-autonoe-4",
+          "voice": "Autonoe",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:24+05:30",
+          "id": "r8b-autonoe-5",
+          "voice": "Autonoe",
+          "chars": 103,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:25+05:30",
+          "id": "r8b-autonoe-6",
+          "voice": "Autonoe",
+          "chars": 158,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:26+05:30",
+          "id": "r8b-autonoe-7",
+          "voice": "Autonoe",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:27+05:30",
+          "id": "r8b-autonoe-8",
+          "voice": "Autonoe",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:27+05:30",
+          "id": "r8b-kore-1",
+          "voice": "Kore",
+          "chars": 11,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:28+05:30",
+          "id": "r8b-kore-2",
+          "voice": "Kore",
+          "chars": 114,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:29+05:30",
+          "id": "r8b-kore-3",
+          "voice": "Kore",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:30+05:30",
+          "id": "r8b-kore-4",
+          "voice": "Kore",
+          "chars": 112,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:30+05:30",
+          "id": "r8b-kore-5",
+          "voice": "Kore",
+          "chars": 103,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:32+05:30",
+          "id": "r8b-kore-6",
+          "voice": "Kore",
+          "chars": 158,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:32+05:30",
+          "id": "r8b-kore-7",
+          "voice": "Kore",
+          "chars": 69,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:33+05:30",
+          "id": "r8b-kore-8",
+          "voice": "Kore",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:34+05:30",
+          "id": "r8b-rasalgethi-1",
+          "voice": "Rasalgethi",
+          "chars": 17,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:34+05:30",
+          "id": "r8b-rasalgethi-2",
+          "voice": "Rasalgethi",
+          "chars": 12,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:35+05:30",
+          "id": "r8b-umbriel-1",
+          "voice": "Umbriel",
+          "chars": 17,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:35+05:30",
+          "id": "r8b-umbriel-2",
+          "voice": "Umbriel",
+          "chars": 12,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:35+05:30",
+          "id": "r8b-alnilam-1",
+          "voice": "Alnilam",
+          "chars": 17,
+          "try": 1
+        },
+        {
+          "at": "2026-12-28T03:53:36+05:30",
+          "id": "r8b-alnilam-2",
+          "voice": "Alnilam",
+          "chars": 12,
           "try": 1
         }
       ]
