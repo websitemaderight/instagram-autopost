@@ -1,0 +1,47 @@
+[
+ {
+  "id": "r14-01",
+  "voice": "Iapetus",
+  "text": "कुछ websites पर “Not secure” क्यों लिखा आता है?"
+ },
+ {
+  "id": "r14-02",
+  "voice": "Iapetus",
+  "text": "ये है हमारी series, “Website की ABC”, का part two। आज की बात, SSL।"
+ },
+ {
+  "id": "r14-03",
+  "voice": "Iapetus",
+  "text": "SSL के बिना, आपकी website पर भरी गई जानकारी एक postcard की तरह जाती है। रास्ते में कोई भी पढ़ सकता है।"
+ },
+ {
+  "id": "r14-04",
+  "voice": "Iapetus",
+  "text": "SSL के साथ, वही जानकारी बंद लिफ़ाफ़े में जाती है।"
+ },
+ {
+  "id": "r14-05",
+  "voice": "Iapetus",
+  "text": "SSL नहीं होगा, तो browser आपके customer को बता देता है: “Not secure”।"
+ },
+ {
+  "id": "r14-06",
+  "voice": "Iapetus",
+  "text": "तो अपनी website का address देखिए। शुरू में https है? वो “s” बताता है कि SSL चालू है।"
+ },
+ {
+  "id": "r14-07",
+  "voice": "Iapetus",
+  "text": "नहीं है? तो जिसने आपकी website बनाई है, उनसे कहिए कि SSL चालू कर दें। ये अक्सर free होता है।"
+ },
+ {
+  "id": "r14-08",
+  "voice": "Iapetus",
+  "text": "हमारी बनाई हर website में SSL पहले दिन से शामिल है। हमारी websites देखने के लिए comment कीजिए BOUTIQUE, SALON या FOOD।"
+ },
+ {
+  "id": "r14-09",
+  "voice": "Iapetus",
+  "text": "Business आपका। Website बनाने की ज़िम्मेदारी हमारी। WebsiteMadeRight."
+ }
+]
