@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 26870,
+      "chars": 27444,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -1161,6 +1161,62 @@
           "id": "demo-open2-10",
           "voice": "Iapetus",
           "chars": 435,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:26+05:30",
+          "id": "r15-01",
+          "voice": "Sadachbia",
+          "chars": 30,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:28+05:30",
+          "id": "r15-02",
+          "voice": "Sadachbia",
+          "chars": 93,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:29+05:30",
+          "id": "r15-03",
+          "voice": "Sadachbia",
+          "chars": 98,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:30+05:30",
+          "id": "r15-04",
+          "voice": "Sadachbia",
+          "chars": 85,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:31+05:30",
+          "id": "r15-05",
+          "voice": "Sadachbia",
+          "chars": 96,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:31+05:30",
+          "id": "r15-06",
+          "voice": "Sadachbia",
+          "chars": 56,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:32+05:30",
+          "id": "r15-07",
+          "voice": "Sadachbia",
+          "chars": 77,
+          "try": 1
+        },
+        {
+          "at": "2026-12-27T12:29:33+05:30",
+          "id": "r15-08",
+          "voice": "Sadachbia",
+          "chars": 39,
           "try": 1
         }
       ]
