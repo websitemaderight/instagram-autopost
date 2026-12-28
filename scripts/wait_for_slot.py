@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Hold a scheduled publish run until the next Reel's own posting time.
 
-GitHub starts scheduled jobs 15 to 60 minutes late, so publish.yml asks for a run
-about an hour before each posting slot and this script waits out the rest. It only
+GitHub starts scheduled jobs 15 to 80 minutes late, so publish.yml asks for runs
+up to 2h15 before each posting slot and this script waits out the rest. It only
 waits when an approved, unposted item is due within MAX_WAIT_MIN minutes, and never
 when something from the last day is already late.
 """
@@ -10,7 +10,7 @@ import json, os, sys, time
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MAX_WAIT_MIN = int(os.environ.get("MAX_WAIT_MIN", "75"))
+MAX_WAIT_MIN = int(os.environ.get("MAX_WAIT_MIN", "150"))
 
 
 def seconds_to_wait(queue, log, now, max_wait_min=MAX_WAIT_MIN):

@@ -2,18 +2,24 @@ name: Publish to Instagram and Facebook
 
 on:
   schedule:
-    # Five posting slots, IST. GitHub starts scheduled runs 15 to 60 minutes late, so each slot has a run
-    # asked for about an hour early, which waits for the Reel's exact time (scripts/wait_for_slot.py),
-    # and a backup close to the slot. A run posts nothing unless something in queue.json is due.
-    - cron: '32 1 * * *'    # 08:00 IST
+    # Five posting slots, IST. GitHub starts scheduled runs late, up to 80 minutes on 28 Dec 2026, so each
+    # slot has runs asked for about 2h15 and 1h20 early, which wait for the Reel's exact time
+    # (scripts/wait_for_slot.py), and a backup close to the slot. A run posts nothing unless something in
+    # queue.json is due.
+    - cron: '17 0 * * *'      # 08:00 IST
+    - cron: '8 1 * * *'
     - cron: '12 2 * * *'
-    - cron: '32 4 * * *'    # 11:00 IST
+    - cron: '17 3 * * *'      # 11:00 IST
+    - cron: '8 4 * * *'
     - cron: '12 5 * * *'
-    - cron: '32 7 * * *'    # 14:00 IST
+    - cron: '17 6 * * *'      # 14:00 IST
+    - cron: '8 7 * * *'
     - cron: '12 8 * * *'
-    - cron: '32 11 * * *'   # 18:00 IST
+    - cron: '17 10 * * *'     # 18:00 IST
+    - cron: '8 11 * * *'
     - cron: '12 12 * * *'
-    - cron: '2 15 * * *'    # 21:30 IST
+    - cron: '47 13 * * *'     # 21:30 IST
+    - cron: '38 14 * * *'
     - cron: '42 15 * * *'
   workflow_dispatch:
     inputs:
@@ -36,7 +42,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 175
     steps:
       - uses: actions/checkout@v4
         with:
