@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-28T07:51:16.854668+00:00",
+ "collected_at": "2026-12-28T13:30:40.768124+00:00",
  "days": 28,
  "posts": [
   {
@@ -618,6 +618,40 @@
    "format": "reel",
    "publish_at": "2026-12-27T08:00:00+05:30",
    "published_at": "2026-12-27T03:19:16.119563+00:00",
+   "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "id": "w3-r1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Voiceover Reel (selling)",
+   "format": "reel",
+   "publish_at": "2026-12-28T14:00:00+05:30",
+   "published_at": "2026-12-28T08:45:46.579545+00:00",
+   "metrics": {
+    "reach": 9,
+    "views": 13,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2915,
+    "reels_skip_rate": 72.7
+   }
+  },
+  {
+   "id": "w3-r1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Voiceover Reel (selling)",
+   "format": "reel",
+   "publish_at": "2026-12-28T14:00:00+05:30",
+   "published_at": "2026-12-28T08:45:51.234615+00:00",
    "metrics": {
     "views": 0,
     "likes": 0,
