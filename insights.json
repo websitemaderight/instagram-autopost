@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-29T13:25:19.062125+00:00",
+ "collected_at": "2026-12-29T19:17:37.531252+00:00",
  "days": 28,
  "posts": [
   {
@@ -538,7 +538,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3611,
+    "ig_reels_avg_watch_time": 3746,
     "reels_skip_rate": 70.4
    }
   },
@@ -572,7 +572,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 12888,
+    "ig_reels_avg_watch_time": 12469,
     "reels_skip_rate": 75
    }
   },
@@ -606,7 +606,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3622,
+    "ig_reels_avg_watch_time": 3683,
     "reels_skip_rate": 90
    }
   },
@@ -640,7 +640,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6601,
+    "ig_reels_avg_watch_time": 6498,
     "reels_skip_rate": 73.3
    }
   },
@@ -652,6 +652,40 @@
    "format": "reel",
    "publish_at": "2026-12-28T14:00:00+05:30",
    "published_at": "2026-12-28T08:45:51.234615+00:00",
+   "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "id": "r11-v1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Voiceover Reel (non-selling)",
+   "format": "reel",
+   "publish_at": "2026-12-29T21:30:00+05:30",
+   "published_at": "2026-12-29T16:01:08.408789+00:00",
+   "metrics": {
+    "reach": 11,
+    "views": 13,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7516,
+    "reels_skip_rate": 66.7
+   }
+  },
+  {
+   "id": "r11-v1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Voiceover Reel (non-selling)",
+   "format": "reel",
+   "publish_at": "2026-12-29T21:30:00+05:30",
+   "published_at": "2026-12-29T16:01:13.122443+00:00",
    "metrics": {
     "views": 0,
     "likes": 0,
