@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 52186,
+      "chars": 52782,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3526,6 +3526,48 @@
           "at": "2026-12-30T11:34:42+05:30",
           "id": "r22-charon-6",
           "voice": "Charon",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:51+05:30",
+          "id": "r22-achird-1",
+          "voice": "Achird",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:52+05:30",
+          "id": "r22-achird-2",
+          "voice": "Achird",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:53+05:30",
+          "id": "r22-achird-3",
+          "voice": "Achird",
+          "chars": 178,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:54+05:30",
+          "id": "r22-achird-4",
+          "voice": "Achird",
+          "chars": 119,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:55+05:30",
+          "id": "r22-achird-5",
+          "voice": "Achird",
+          "chars": 87,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:56+05:30",
+          "id": "r22-achird-6",
+          "voice": "Achird",
           "chars": 104,
           "try": 1
         }
