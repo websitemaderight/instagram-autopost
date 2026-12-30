@@ -19,7 +19,7 @@
    "planned": "2026-12-21T13:00:00+05:30",
    "live_ist": "Mon 2026-12-21 22:13",
    "latest": {
-    "age_h": 207,
+    "age_h": 213,
     "reach": 122,
     "views": 139,
     "likes": 1,
@@ -32,12 +32,25 @@
    }
   },
   "w1-r2": {
-   "checkpoints": {},
+   "checkpoints": {
+    "168h": {
+     "age_h": 173,
+     "reach": 75,
+     "views": 90,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 4613,
+     "reels_skip_rate": 62.5
+    }
+   },
    "type": "Short Reel (interactive, non-selling)",
    "planned": "2026-12-23T13:00:00+05:30",
    "live_ist": "Wed 2026-12-23 13:58",
    "latest": {
-    "age_h": 167,
+    "age_h": 173,
     "reach": 75,
     "views": 90,
     "likes": 0,
@@ -68,7 +81,7 @@
    "planned": "2026-12-24T19:00:00+05:30",
    "live_ist": "Thu 2026-12-24 19:49",
    "latest": {
-    "age_h": 137,
+    "age_h": 143,
     "reach": 11,
     "views": 14,
     "likes": 0,
@@ -99,7 +112,7 @@
    "planned": "2026-12-25T19:00:00+05:30",
    "live_ist": "Fri 2026-12-25 19:44",
    "latest": {
-    "age_h": 113,
+    "age_h": 119,
     "reach": 77,
     "views": 84,
     "likes": 1,
@@ -130,7 +143,7 @@
    "planned": "2026-12-26T08:00:00+05:30",
    "live_ist": "Sat 2026-12-26 08:16",
    "latest": {
-    "age_h": 101,
+    "age_h": 107,
     "reach": 6,
     "views": 8,
     "likes": 1,
@@ -173,7 +186,7 @@
    "planned": "2026-12-27T08:00:00+05:30",
    "live_ist": "Sun 2026-12-27 08:49",
    "latest": {
-    "age_h": 76,
+    "age_h": 82,
     "reach": 45,
     "views": 53,
     "likes": 0,
@@ -204,7 +217,7 @@
    "planned": "2026-12-28T14:00:00+05:30",
    "live_ist": "Mon 2026-12-28 14:15",
    "latest": {
-    "age_h": 47,
+    "age_h": 53,
     "reach": 13,
     "views": 18,
     "likes": 0,
@@ -222,16 +235,16 @@
    "planned": "2026-12-29T21:30:00+05:30",
    "live_ist": "Tue 2026-12-29 21:31",
    "latest": {
-    "age_h": 16,
-    "reach": 13,
-    "views": 16,
+    "age_h": 21,
+    "reach": 25,
+    "views": 30,
     "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 9438,
-    "reels_skip_rate": 73.3
+    "ig_reels_avg_watch_time": 6271,
+    "reels_skip_rate": 78.6
    }
   }
  },
@@ -258,9 +271,9 @@
   "2026-12-30": {
    "followers": 5,
    "reach_24h": {
-    "NON_FOLLOWER": 13
+    "NON_FOLLOWER": 12
    }
   }
  },
- "updated_at": "2026-12-30T07:33:44.989433+00:00"
+ "updated_at": "2026-12-30T13:21:54.037906+00:00"
 }
