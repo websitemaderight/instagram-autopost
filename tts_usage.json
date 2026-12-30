@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 51888,
+      "chars": 54719,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3432,6 +3432,146 @@
           "try": 1
         },
         {
+          "at": "2026-12-30T11:19:14+05:30",
+          "id": "r22-gacrux-1",
+          "voice": "Gacrux",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:19:14+05:30",
+          "id": "r22-gacrux-2",
+          "voice": "Gacrux",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:19:16+05:30",
+          "id": "r22-gacrux-3",
+          "voice": "Gacrux",
+          "chars": 178,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:19:17+05:30",
+          "id": "r22-gacrux-4",
+          "voice": "Gacrux",
+          "chars": 119,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:19:17+05:30",
+          "id": "r22-gacrux-5",
+          "voice": "Gacrux",
+          "chars": 87,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:19:18+05:30",
+          "id": "r22-gacrux-6",
+          "voice": "Gacrux",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:19:19+05:30",
+          "id": "r22-gacrux-2b",
+          "voice": "Gacrux",
+          "chars": 49,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:19:20+05:30",
+          "id": "r22-gacrux-5b",
+          "voice": "Gacrux",
+          "chars": 88,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:38+05:30",
+          "id": "r22-charon-1",
+          "voice": "Charon",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:38+05:30",
+          "id": "r22-charon-2",
+          "voice": "Charon",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:39+05:30",
+          "id": "r22-charon-3",
+          "voice": "Charon",
+          "chars": 178,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:40+05:30",
+          "id": "r22-charon-4",
+          "voice": "Charon",
+          "chars": 119,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:41+05:30",
+          "id": "r22-charon-5",
+          "voice": "Charon",
+          "chars": 87,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:42+05:30",
+          "id": "r22-charon-6",
+          "voice": "Charon",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:51+05:30",
+          "id": "r22-achird-1",
+          "voice": "Achird",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:52+05:30",
+          "id": "r22-achird-2",
+          "voice": "Achird",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:53+05:30",
+          "id": "r22-achird-3",
+          "voice": "Achird",
+          "chars": 178,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:54+05:30",
+          "id": "r22-achird-4",
+          "voice": "Achird",
+          "chars": 119,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:55+05:30",
+          "id": "r22-achird-5",
+          "voice": "Achird",
+          "chars": 87,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:41:56+05:30",
+          "id": "r22-achird-6",
+          "voice": "Achird",
+          "chars": 104,
+          "try": 1
+        },
+        {
           "at": "2026-12-30T20:32:52+05:30",
           "id": "we-achird-1",
           "voice": "Achird",
@@ -3541,6 +3681,48 @@
           "id": "we-despina-2",
           "voice": "Despina",
           "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:35:16+05:30",
+          "id": "r22-open-charon",
+          "voice": "Charon",
+          "chars": 165,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:35:18+05:30",
+          "id": "r22-open-iapetus",
+          "voice": "Iapetus",
+          "chars": 165,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:35:20+05:30",
+          "id": "r22-open-sulafat",
+          "voice": "Sulafat",
+          "chars": 165,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:06:59+05:30",
+          "id": "r22-iapetus-2",
+          "voice": "Iapetus",
+          "chars": 168,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:07:00+05:30",
+          "id": "r22-iapetus-3",
+          "voice": "Iapetus",
+          "chars": 105,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:07:01+05:30",
+          "id": "r22-iapetus-4",
+          "voice": "Iapetus",
+          "chars": 138,
           "try": 1
         },
         {

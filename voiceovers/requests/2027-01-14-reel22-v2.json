@@ -1,0 +1,17 @@
+[
+ {
+  "id": "r22-iapetus-2",
+  "voice": "Iapetus",
+  "markup": "Customer अपनी पसंद का खाना चुने। [pause short] Spicy चाहिए? प्याज़ कम? [pause short] और delivery का time भी चुन ले। [pause short] और order? [pause short] सीधा आपके पास।"
+ },
+ {
+  "id": "r22-iapetus-3",
+  "voice": "Iapetus",
+  "markup": "अपनी website से आए orders पर, कोई marketplace commission नहीं। [pause short] अब ordering website भी आपकी।"
+ },
+ {
+  "id": "r22-iapetus-4",
+  "voice": "Iapetus",
+  "markup": "अपने food business की website का free preview चाहिए? [pause short] Comment कीजिए FOOD। [pause short] Website का link और details भेज देंगे।"
+ }
+]
