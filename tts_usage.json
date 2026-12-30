@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 53688,
+      "chars": 54719,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3572,6 +3572,118 @@
           "try": 1
         },
         {
+          "at": "2026-12-30T20:32:52+05:30",
+          "id": "we-achird-1",
+          "voice": "Achird",
+          "chars": 54,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:53+05:30",
+          "id": "we-achird-2",
+          "voice": "Achird",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:53+05:30",
+          "id": "we-sadaltager-1",
+          "voice": "Sadaltager",
+          "chars": 54,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:54+05:30",
+          "id": "we-sadaltager-2",
+          "voice": "Sadaltager",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:54+05:30",
+          "id": "we-umbriel-1",
+          "voice": "Umbriel",
+          "chars": 54,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:55+05:30",
+          "id": "we-umbriel-2",
+          "voice": "Umbriel",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:55+05:30",
+          "id": "we-autonoe-1",
+          "voice": "Autonoe",
+          "chars": 54,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:56+05:30",
+          "id": "we-autonoe-2",
+          "voice": "Autonoe",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:57+05:30",
+          "id": "we-sulafat-1",
+          "voice": "Sulafat",
+          "chars": 54,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:57+05:30",
+          "id": "we-sulafat-2",
+          "voice": "Sulafat",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:58+05:30",
+          "id": "we-algieba-1",
+          "voice": "Algieba",
+          "chars": 54,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:58+05:30",
+          "id": "we-algieba-2",
+          "voice": "Algieba",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:59+05:30",
+          "id": "we-aoede-1",
+          "voice": "Aoede",
+          "chars": 54,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:32:59+05:30",
+          "id": "we-aoede-2",
+          "voice": "Aoede",
+          "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:33:00+05:30",
+          "id": "we-despina-1",
+          "voice": "Despina",
+          "chars": 54,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:33:01+05:30",
+          "id": "we-despina-2",
+          "voice": "Despina",
+          "chars": 40,
+          "try": 1
+        },
+        {
           "at": "2026-12-30T20:35:16+05:30",
           "id": "r22-open-charon",
           "voice": "Charon",
@@ -3611,6 +3723,69 @@
           "id": "r22-iapetus-4",
           "voice": "Iapetus",
           "chars": 138,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:12:02+05:30",
+          "id": "r8c-umbriel-1",
+          "voice": "Umbriel",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:12:02+05:30",
+          "id": "r8c-umbriel-1b",
+          "voice": "Umbriel",
+          "chars": 34,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:47+05:30",
+          "id": "r4v-umbriel-1",
+          "voice": "Umbriel",
+          "chars": 60,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:48+05:30",
+          "id": "r4v-algieba-owner",
+          "voice": "Algieba",
+          "chars": 22,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:48+05:30",
+          "id": "r4v-autonoe-designer",
+          "voice": "Autonoe",
+          "chars": 19,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:49+05:30",
+          "id": "r4v-alnilam-developer",
+          "voice": "Alnilam",
+          "chars": 22,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:50+05:30",
+          "id": "r4v-despina-hosting",
+          "voice": "Despina",
+          "chars": 17,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:51+05:30",
+          "id": "r4v-rasalgethi-support",
+          "voice": "Rasalgethi",
+          "chars": 18,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:15:06+05:30",
+          "id": "r4v-umbriel-2",
+          "voice": "Umbriel",
+          "chars": 39,
           "try": 1
         }
       ]
