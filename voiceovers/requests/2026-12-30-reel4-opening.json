@@ -1,0 +1,8 @@
+[
+ {"id": "r4v-umbriel-1", "voice": "Umbriel", "markup": "Website बनवा रहे हो, [pause short] और experience कुछ ऐसा है?"},
+ {"id": "r4v-algieba-owner", "voice": "Algieba", "text": "मेरी website कब बनेगी?"},
+ {"id": "r4v-autonoe-designer", "voice": "Autonoe", "text": "Developer से पूछिए।"},
+ {"id": "r4v-alnilam-developer", "voice": "Alnilam", "text": "Hosting वाले से पूछिए।"},
+ {"id": "r4v-despina-hosting", "voice": "Despina", "text": "Support से पूछिए।"},
+ {"id": "r4v-rasalgethi-support", "voice": "Rasalgethi", "text": "Designer से पूछिए।"}
+]
