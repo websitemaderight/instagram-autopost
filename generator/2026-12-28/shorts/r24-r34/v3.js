@@ -1,0 +1,8 @@
+// 27, Anu 30 Dec: the caller's name must grab the eye. "Customer" is now the biggest thing on the phone and blinks with every ring
+{const S=REELS,h=S.call;S.call={...h,ct:2.98,html:h.html.replace(/<div class=abs style="left:440px;top:945px[^>]*>C<\/div>/,'').replace(/<div class=ct style="top:1180px[^>]*>Customer<\/div>/,'<div id=rn class=abs style="left:160px;top:960px;width:760px;height:220px;border-radius:60px;border:10px solid #FFD84D"></div><div id=nm class=abs style="left:160px;top:960px;width:760px;height:220px;border-radius:60px;text-align:center;font:700 138px/214px \'DM Sans\'">Customer</div>'),
+ draw:T=>{h.draw(T);$('av').style.display='none';const t=Math.max(0,T-2.2),ph=t%1.1,on=T>7||ph%.55<.34,n=$('nm').style;n.background=on?'#FFD84D':'#ffffff1c';n.color=on?'#1c1440':'#fff';n.transform=`scale(${1+.07*Math.exp(-(ph%.55)*9)})`;
+ $('rn').style.transform=`scale(${1+.2*ph/1.1},${1+.55*ph/1.1})`;$('rn').style.opacity=.8*(1-ph/1.1);$('ms').style.top='1236px';$('ms').style.fontSize='58px';
+ const d=T<2.2?1:T<5.3?1-.6*cl((T-2.2)*4):.4;document.querySelector('.bx').style.opacity=d}}}
+// 28, Anu 30 Dec: the customer says two lines, one after the other, so his scene is 1.2 s longer
+{const S=REELS,h=S.face;S.face={...h,dur:15.4,end:13,draw:t=>{h.draw(t<3.5?t:t<6.5?Math.min(5.29,3.5+(t-3.5)*.6):t-1.2);
+ if(t>=3.5&&t<6.5){const two=t>=5.05,u=t-(two?5.05:3.75),y=$('y2'),w=two?'जल्दी दिखाओ!':'और दिखाओ!';if(y.textContent!=w)y.textContent=w;y.style.opacity=cl(u*14);y.style.transform=`scale(${(two?1.24:1.12)*(.6+.4*po(u*1.9))}) rotate(${two?2.5*Math.sin(u*30)*Math.exp(-u*5):0}deg)`}}}}
