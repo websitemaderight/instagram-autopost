@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 51590,
+      "chars": 52186,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3485,6 +3485,48 @@
           "id": "r22-gacrux-5b",
           "voice": "Gacrux",
           "chars": 88,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:38+05:30",
+          "id": "r22-charon-1",
+          "voice": "Charon",
+          "chars": 64,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:38+05:30",
+          "id": "r22-charon-2",
+          "voice": "Charon",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:39+05:30",
+          "id": "r22-charon-3",
+          "voice": "Charon",
+          "chars": 178,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:40+05:30",
+          "id": "r22-charon-4",
+          "voice": "Charon",
+          "chars": 119,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:41+05:30",
+          "id": "r22-charon-5",
+          "voice": "Charon",
+          "chars": 87,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:34:42+05:30",
+          "id": "r22-charon-6",
+          "voice": "Charon",
+          "chars": 104,
           "try": 1
         }
       ]
