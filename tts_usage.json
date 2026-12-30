@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 50857,
+      "chars": 53236,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3429,6 +3429,174 @@
           "id": "r3-achird-6c",
           "voice": "Achird",
           "chars": 94,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:28+05:30",
+          "id": "r21-despina-1",
+          "voice": "Despina",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:29+05:30",
+          "id": "r21-despina-2",
+          "voice": "Despina",
+          "chars": 61,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:30+05:30",
+          "id": "r21-despina-3",
+          "voice": "Despina",
+          "chars": 94,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:31+05:30",
+          "id": "r21-despina-4",
+          "voice": "Despina",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:32+05:30",
+          "id": "r21-despina-5",
+          "voice": "Despina",
+          "chars": 135,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:33+05:30",
+          "id": "r21-despina-6",
+          "voice": "Despina",
+          "chars": 127,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:34+05:30",
+          "id": "r21-despina-7",
+          "voice": "Despina",
+          "chars": 129,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:35+05:30",
+          "id": "r21-despina-8",
+          "voice": "Despina",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:36+05:30",
+          "id": "r21-autonoe-1",
+          "voice": "Autonoe",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:36+05:30",
+          "id": "r21-autonoe-2",
+          "voice": "Autonoe",
+          "chars": 61,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:37+05:30",
+          "id": "r21-autonoe-3",
+          "voice": "Autonoe",
+          "chars": 94,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:38+05:30",
+          "id": "r21-autonoe-4",
+          "voice": "Autonoe",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:39+05:30",
+          "id": "r21-autonoe-5",
+          "voice": "Autonoe",
+          "chars": 135,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:41+05:30",
+          "id": "r21-autonoe-6",
+          "voice": "Autonoe",
+          "chars": 127,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:42+05:30",
+          "id": "r21-autonoe-7",
+          "voice": "Autonoe",
+          "chars": 129,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:43+05:30",
+          "id": "r21-autonoe-8",
+          "voice": "Autonoe",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:43+05:30",
+          "id": "r21-callirrhoe-1",
+          "voice": "Callirrhoe",
+          "chars": 44,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:44+05:30",
+          "id": "r21-callirrhoe-2",
+          "voice": "Callirrhoe",
+          "chars": 61,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:45+05:30",
+          "id": "r21-callirrhoe-3",
+          "voice": "Callirrhoe",
+          "chars": 94,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:46+05:30",
+          "id": "r21-callirrhoe-4",
+          "voice": "Callirrhoe",
+          "chars": 99,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:47+05:30",
+          "id": "r21-callirrhoe-5",
+          "voice": "Callirrhoe",
+          "chars": 135,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:48+05:30",
+          "id": "r21-callirrhoe-6",
+          "voice": "Callirrhoe",
+          "chars": 127,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:50+05:30",
+          "id": "r21-callirrhoe-7",
+          "voice": "Callirrhoe",
+          "chars": 129,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T10:42:51+05:30",
+          "id": "r21-callirrhoe-8",
+          "voice": "Callirrhoe",
+          "chars": 104,
           "try": 1
         }
       ]
