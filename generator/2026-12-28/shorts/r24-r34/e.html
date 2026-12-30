@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=fonts/noto.css><link rel=stylesheet href=fonts/local.css>
+<style>*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;position:relative;font-family:"DM Sans","Noto Sans Devanagari",sans-serif;background:#111}
+#s{position:absolute;inset:0;transform-origin:540px 1000px}#s img{position:absolute;inset:0;width:1080px;height:1920px}#sh{position:absolute;inset:0}
+.t{position:absolute;left:70px;width:900px;font-weight:700;line-height:1.24}#a{top:230px;font-size:100px}#b{font-size:84px}
+#w{position:absolute;left:70px;top:1520px;font:600 31px "DM Sans"}
+#e{position:absolute;inset:0;background:linear-gradient(#FFF6E3,#FBE6C4);display:flex;flex-direction:column;align-items:center;padding-top:560px}#e img{width:700px}#e p{font:500 44px "DM Sans";color:#10231F;margin:44px 0 100px}
+#c{background:#006B54;color:#fff;border-radius:60px;padding:36px 54px;font-weight:700;font-size:62px;white-space:nowrap}.abs{position:absolute}</style>
+<div id=s></div><div id=sh></div><div id=o></div><div class=t id=a></div><div class=t id=b></div><div id=w>WebsiteMadeRight</div><div id=e><img src=horizontal.svg><p>We build websites for small businesses.</p><div id=c></div></div>
+<script src=reels.js></script><script src=more.js></script><script src=swap.js></script><script src=pile.js></script><script src=hol.js></script><script src=team.js></script><script src=meme.js></script><script src=v2.js></script><script src=car.js></script><script src=v3.js></script><script>
+const $=x=>document.getElementById(x),cl=x=>Math.max(0,Math.min(1,x)),ea=x=>{x=cl(x);return x*x*(3-2*x)},po=x=>{x=cl(x);return x==1?1:1-Math.pow(2,-9*x)*Math.cos(x*9)},p2=n=>String(n).padStart(2,'0');
+const R=REELS[new URLSearchParams(location.search).get('id')];window.DUR=R.dur;
+$('a').innerHTML=R.a;$('b').innerHTML=R.b;$('c').innerHTML=R.cta;$('b').style.top=(R.bt||384)+'px';$('a').style.color=R.ca||'#fff';$('b').style.color=R.cb||'#ffd98a';$('w').style.color=R.cw||'#fff';
+if(!R.flat)for(const i of['a','b','w'])$(i).style.textShadow='0 4px 24px #000b';if(R.as)$('a').style.fontSize=R.as+'px';if(R.bs)$('b').style.fontSize=R.bs+'px';
+$('sh').style.background=R.shade||'none';$('s').innerHTML=(R.imgs||[]).map((n,i)=>`<img id=m${i} src=r/${n}.png>`).join('')+(R.html||'');$('o').innerHTML=R.top||'';
+window.load=()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{throw i.src})));
+window.setT=t=>{R.draw&&R.draw(t);$('s').style.transform=`${R.move?R.move(t):''} scale(${1.02+(R.zoom??.07)*cl(t/R.end)})`;const u=t-R.tb;$('b').style.opacity=cl(u*7);$('b').style.transform=`translateY(${24*(1-ea(u*4))}px)`;
+$('e').style.opacity=cl((t-R.end)*6);$('c').style.transform=`scale(${.85+.15*ea((t-R.end-.3)*4)})`;$('c').style.opacity=cl((t-R.end-.25)*6)};
+window.cover=()=>{if($('cv')){setT(1);$('cv').style.display='';$('w').style.display='none';$('e').style.opacity=0;return}setT(R.ct||R.end-.1);R.cov&&R.cov();$('w').style.display='none';$('sh').style.background=R.cshade||R.shade||'none';const k=R.ck||1.12;$('a').style.fontSize=(R.cas||(R.as||100)*k)+'px';$('b').style.fontSize=(R.bs||84)*k+'px';$('a').style.top=(R.cat||262)+'px';$('b').style.top=(R.cbt||(R.bt||384)+55)+'px'};
+</script>
