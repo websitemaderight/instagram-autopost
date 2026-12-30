@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 51691,
+      "chars": 51849,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3555,6 +3555,48 @@
           "id": "r8c-umbriel-1b",
           "voice": "Umbriel",
           "chars": 34,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:47+05:30",
+          "id": "r4v-umbriel-1",
+          "voice": "Umbriel",
+          "chars": 60,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:48+05:30",
+          "id": "r4v-algieba-owner",
+          "voice": "Algieba",
+          "chars": 22,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:48+05:30",
+          "id": "r4v-autonoe-designer",
+          "voice": "Autonoe",
+          "chars": 19,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:49+05:30",
+          "id": "r4v-alnilam-developer",
+          "voice": "Alnilam",
+          "chars": 22,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:50+05:30",
+          "id": "r4v-despina-hosting",
+          "voice": "Despina",
+          "chars": 17,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:13:51+05:30",
+          "id": "r4v-rasalgethi-support",
+          "voice": "Rasalgethi",
+          "chars": 18,
           "try": 1
         }
       ]
