@@ -1,0 +1,33 @@
+[
+ {
+  "id": "r22-charon-1",
+  "voice": "Charon",
+  "markup": "खाना आपका। [pause short] Kitchen आपका। [pause short] मेहनत आपकी।"
+ },
+ {
+  "id": "r22-charon-2",
+  "voice": "Charon",
+  "text": "तो अपनी ordering website भी आपकी क्यों नहीं?"
+ },
+ {
+  "id": "r22-charon-3",
+  "voice": "Charon",
+  "markup": "जहाँ आपके customers अपना favourite खाना चुनें। [pause short] अपने taste के हिसाब से customize करें। [pause short] Delivery का time चुनें। [pause short] और order सीधा आपके पास आए।"
+ },
+ {
+  "id": "r22-charon-4",
+  "voice": "Charon",
+  "markup": "अपनी website। [pause short] Customers के direct orders। [pause short] और उन orders पर, कोई marketplace commission नहीं।"
+ },
+ {
+  "id": "r22-charon-5",
+  "voice": "Charon",
+  "markup": "अपने restaurant की ऐसी website का free preview चाहिए? [pause short] Comment कीजिए FOOD।"
+ },
+ {
+  "id": "r22-charon-6",
+  "voice": "Charon",
+  "rate": 0.92,
+  "markup": "Business आपका। [pause] Website बनाने की ज़िम्मेदारी, [pause short] हमारी। [pause long] WebsiteMadeRight."
+ }
+]
