@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=fonts/noto.css><link rel=stylesheet href=fonts/local.css>
+<style>*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#07131b;position:relative;font-family:"Noto Sans Devanagari","DM Sans",sans-serif}
+#s,#s img{position:absolute;inset:0;width:1080px;height:1920px}#s{transform-origin:536px 1040px}
+#sh{position:absolute;inset:0;background:linear-gradient(#04101a99,#04101a66 30%,#04101a00 46%,#04101a00 80%,#04101a99)}
+.t{position:absolute;left:70px;width:860px;color:#fff;font-weight:700;line-height:1.24;text-shadow:0 4px 26px #000a}
+#a{top:230px;font-size:128px}#b{top:392px;font-size:80px;color:#ffd98a}
+#w{position:absolute;left:70px;top:1520px;color:#fff;text-shadow:0 2px 10px #000;font:600 31px "DM Sans"}
+#e{position:absolute;inset:0;background:#F9F8F3;display:flex;flex-direction:column;align-items:center;padding-top:560px}
+#e img{width:700px}#e p{font:500 42px "DM Sans";color:#10231F;margin:44px 0 110px}
+#c{background:#006B54;color:#fff;border-radius:60px;padding:30px 50px;font-weight:700;font-size:50px;display:flex;gap:24px;align-items:center}</style>
+<div id=s><img id=i><img id=j></div><div id=sh></div><div class=t id=a>Shutter बंद।</div><div class=t id=b>Phone पर दुकान<br>अभी भी खुली है।</div><div id=w>WebsiteMadeRight · We build websites</div>
+<div id=e><img src=horizontal.svg><p>We build websites for small businesses.</p><div id=c><svg width=54 viewBox="0 0 24 24" fill=none stroke=#fff stroke-width=2.2 stroke-linejoin=round><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg>दुकानदार दोस्त को भेजो</div></div>
+<script>
+const $=x=>document.getElementById(x),cl=x=>Math.max(0,Math.min(1,x)),ea=x=>{x=cl(x);return x*x*(3-2*x)},p3=n=>String(n).padStart(3,'0');
+const SL=1.0,ON=2.0,M2=3.5,M3=4.6,EN=6.5;window.DUR=8.9;const C={};
+window.load=async()=>{const n=['k0','k1','k2','k3'];for(let i=0;i<30;i++)n.push('a'+p3(i));for(let i=1;i<=14;i++)n.push('b'+p3(i));for(const k of n){const m=new Image;m.src='r/'+k+'.png';await m.decode();C[k]=m.src}};
+async function put(el,k,o){if(el.src!==C[k]){el.src=C[k];await el.decode()}el.style.opacity=o}
+window.setT=async t=>{let a,b='',o=0;
+if(t<SL)a='a'+p3(Math.min(29,Math.floor(t*30)));else if(t<ON)a='k0';else if(t<ON+14/30)a='b'+p3(1+Math.min(13,Math.floor((t-ON)*30+.01)));
+else{a='k1';if(t>=M2){b='k2';o=cl((t-M2)*9)}if(t>=M3){a='k2';b='k3';o=cl((t-M3)*9)}}
+await put($('i'),a,1);await put($('j'),b||a,b?o:0);
+const q=t-SL,sk=q>0&&q<.3?Math.sin(q*75)*9*(1-q/.3):0,bz=[ON,M2,M3].reduce((s,m)=>{const u=t-m;return s+(u>0&&u<.28?Math.sin(u*150)*4:0)},0);
+$('s').style.transform=`translate(${bz}px,${sk+70*ea((t-ON)/2.2)}px) scale(${1.02+.03*cl(t/2)+.24*ea((t-ON)/2.2)})`;
+$('b').style.opacity=cl((t-ON-.15)*6);$('b').style.transform=`translateY(${24*(1-ea((t-ON-.15)*4))}px)`;
+$('e').style.opacity=cl((t-EN)*5);$('c').style.transform=`scale(${.85+.15*ea((t-EN-.35)*4)})`;$('c').style.opacity=cl((t-EN-.3)*6)};
+window.cover=async()=>{await setT(5.5);$('s').style.transform='translateY(190px) scale(1.24)';$('a').style.fontSize='150px';$('a').style.top='268px';$('b').style.top='456px';$('b').style.fontSize='96px';$('w').style.display='none'};
+</script>
