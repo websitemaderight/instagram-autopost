@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 54719,
+      "chars": 56999,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3786,6 +3786,62 @@
           "id": "r4v-umbriel-2",
           "voice": "Umbriel",
           "chars": 39,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T01:02:30+05:30",
+          "id": "voice-check-algenib",
+          "voice": "Algenib",
+          "chars": 285,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T01:02:32+05:30",
+          "id": "voice-check-enceladus",
+          "voice": "Enceladus",
+          "chars": 285,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T01:02:34+05:30",
+          "id": "voice-check-fenrir",
+          "voice": "Fenrir",
+          "chars": 285,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T01:02:37+05:30",
+          "id": "voice-check-alnilam",
+          "voice": "Alnilam",
+          "chars": 285,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T01:02:39+05:30",
+          "id": "voice-check-rasalgethi",
+          "voice": "Rasalgethi",
+          "chars": 285,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T01:02:41+05:30",
+          "id": "voice-check-schedar",
+          "voice": "Schedar",
+          "chars": 285,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T01:02:43+05:30",
+          "id": "voice-check-achird",
+          "voice": "Achird",
+          "chars": 285,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T01:02:46+05:30",
+          "id": "voice-check-umbriel",
+          "voice": "Umbriel",
+          "chars": 285,
           "try": 1
         }
       ]
