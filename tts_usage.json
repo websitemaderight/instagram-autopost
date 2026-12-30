@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 51609,
+      "chars": 51691,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3541,6 +3541,20 @@
           "id": "we-despina-2",
           "voice": "Despina",
           "chars": 40,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:12:02+05:30",
+          "id": "r8c-umbriel-1",
+          "voice": "Umbriel",
+          "chars": 48,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T21:12:02+05:30",
+          "id": "r8c-umbriel-1b",
+          "voice": "Umbriel",
+          "chars": 34,
           "try": 1
         }
       ]
