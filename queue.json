@@ -569,7 +569,7 @@
  },
  {
   "id": "r15-v1",
-  "publish_at": "2027-01-03T18:00:00+05:30",
+  "publish_at": "2027-01-13T18:00:00+05:30",
   "type": "Voiceover Reel (non-selling)",
   "format": "reel",
   "video": "r15-v1.mp4",
@@ -637,6 +637,20 @@
   "audio_name": "WebsiteMadeRight original",
   "caption": "साल बदल जाएगा। दुकान खोलने का time नहीं। 😄\nकल आपकी दुकान कितने बजे खुलेगी?\n\n#WebsiteMadeRight #dukandar #smallbusinessindia #shopowner",
   "caption_fb": "होली, दिवाली, और आज 31 December। साल भर दुकान पर रहने वाले हर दुकानदार को सलाम। आज आप दुकान कितने बजे बंद करेंगे?\n\nWe build websites for small businesses: https://websitemaderight.com\n\n#WebsiteMadeRight #SmallBusinessIndia",
+  "approved": true
+ },
+ {
+  "id": "r25-v1",
+  "publish_at": "2027-01-03T18:00:00+05:30",
+  "type": "Short Reel (relatable, non-selling)",
+  "format": "reel",
+  "video": "r25-v1.mp4",
+  "cover": "r25-v1-cover.jpg",
+  "trial": true,
+  "ai_label": true,
+  "audio_name": "WebsiteMadeRight original",
+  "caption": "दुकान के सामने गाड़ी लगाना मना है। जब तक आप customer न हों। 😄\nकिसी दुकानदार दोस्त को भेजो।\n\n#WebsiteMadeRight #dukandar #smallbusinessindia #shopowner",
+  "caption_fb": "ग़ुस्सा दो second का, मुस्कान पूरे दिन की। आपकी दुकान के सामने भी कोई गाड़ी लगा देता है?\n\nWe build websites for small businesses: https://websitemaderight.com\n\n#WebsiteMadeRight #SmallBusinessIndia",
   "approved": true
  },
  {
