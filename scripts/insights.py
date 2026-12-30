@@ -101,9 +101,6 @@ def update_results(results, posts, now):
     return results
 
 
-ACCOUNT_METRICS = ("views", "accounts_engaged", "total_interactions", "shares", "saves", "profile_links_taps")
-
-
 def account_reading(now):
     """Followers now, and yesterday's reach split by followers and non-followers.
     Each part is optional: Meta hides some numbers below 100 followers."""
@@ -120,14 +117,6 @@ def account_reading(now):
             out["reach_24h"] = {x["dimension_values"][0]: x["value"] for x in b.get("results", [])}
     except (RuntimeError, KeyError, IndexError) as ex:
         out["reach_error"] = str(ex)[:200]
-    for metric in ACCOUNT_METRICS:  # one call each, so one Meta refuses doesn't lose the rest
-        try:
-            data = P.call("GET", f"{ig}/insights", _token=INSIGHTS_TOKEN, metric=metric, period="day",
-                          metric_type="total_value", since=int((now - timedelta(days=1)).timestamp()),
-                          until=int(now.timestamp()))["data"]
-            out.setdefault("last_24h", {})[metric] = data[0]["total_value"]["value"]
-        except (RuntimeError, KeyError, IndexError) as ex:
-            print(f"Account metric {metric} not available:", str(ex)[:200])
     return out
 
 
