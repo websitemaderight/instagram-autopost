@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 52782,
+      "chars": 53277,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3569,6 +3569,27 @@
           "id": "r22-achird-6",
           "voice": "Achird",
           "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:35:16+05:30",
+          "id": "r22-open-charon",
+          "voice": "Charon",
+          "chars": 165,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:35:18+05:30",
+          "id": "r22-open-iapetus",
+          "voice": "Iapetus",
+          "chars": 165,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T20:35:20+05:30",
+          "id": "r22-open-sulafat",
+          "voice": "Sulafat",
+          "chars": 165,
           "try": 1
         }
       ]
