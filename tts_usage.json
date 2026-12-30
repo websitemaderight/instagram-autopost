@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 53236,
+      "chars": 53914,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3597,6 +3597,55 @@
           "id": "r21-callirrhoe-8",
           "voice": "Callirrhoe",
           "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:32:43+05:30",
+          "id": "r21-despina-3a",
+          "voice": "Despina",
+          "chars": 80,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:32:43+05:30",
+          "id": "r21-despina-3b",
+          "voice": "Despina",
+          "chars": 79,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:32:44+05:30",
+          "id": "r21-despina-3c",
+          "voice": "Despina",
+          "chars": 84,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:32:45+05:30",
+          "id": "r21-despina-4a",
+          "voice": "Despina",
+          "chars": 72,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:32:46+05:30",
+          "id": "r21-despina-4b",
+          "voice": "Despina",
+          "chars": 94,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:32:47+05:30",
+          "id": "r21-despina-5a",
+          "voice": "Despina",
+          "chars": 147,
+          "try": 1
+        },
+        {
+          "at": "2026-12-30T11:32:48+05:30",
+          "id": "r21-despina-5b",
+          "voice": "Despina",
+          "chars": 122,
           "try": 1
         }
       ]
