@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 54719,
+      "chars": 55794,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3786,6 +3786,69 @@
           "id": "r4v-umbriel-2",
           "voice": "Umbriel",
           "chars": 39,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:55:56+05:30",
+          "id": "explain-s01",
+          "voice": "Iapetus",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:55:58+05:30",
+          "id": "explain-s02",
+          "voice": "Iapetus",
+          "chars": 131,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:55:59+05:30",
+          "id": "explain-s03",
+          "voice": "Iapetus",
+          "chars": 184,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:56:00+05:30",
+          "id": "explain-s04",
+          "voice": "Iapetus",
+          "chars": 87,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:56:02+05:30",
+          "id": "explain-s05",
+          "voice": "Iapetus",
+          "chars": 137,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:56:03+05:30",
+          "id": "explain-s06",
+          "voice": "Iapetus",
+          "chars": 109,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:56:04+05:30",
+          "id": "explain-s07",
+          "voice": "Iapetus",
+          "chars": 106,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:56:05+05:30",
+          "id": "explain-s08",
+          "voice": "Iapetus",
+          "chars": 135,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T10:56:06+05:30",
+          "id": "explain-s09",
+          "voice": "Iapetus",
+          "chars": 60,
           "try": 1
         }
       ]
