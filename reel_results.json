@@ -19,7 +19,7 @@
    "planned": "2026-12-21T13:00:00+05:30",
    "live_ist": "Mon 2026-12-21 22:13",
    "latest": {
-    "age_h": 225,
+    "age_h": 231,
     "reach": 122,
     "views": 139,
     "likes": 1,
@@ -50,7 +50,7 @@
    "planned": "2026-12-23T13:00:00+05:30",
    "live_ist": "Wed 2026-12-23 13:58",
    "latest": {
-    "age_h": 185,
+    "age_h": 191,
     "reach": 75,
     "views": 90,
     "likes": 0,
@@ -81,7 +81,7 @@
    "planned": "2026-12-24T19:00:00+05:30",
    "live_ist": "Thu 2026-12-24 19:49",
    "latest": {
-    "age_h": 155,
+    "age_h": 161,
     "reach": 11,
     "views": 14,
     "likes": 0,
@@ -89,7 +89,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7359,
+    "ig_reels_avg_watch_time": 7282,
     "reels_skip_rate": 72.7
    }
   },
@@ -112,7 +112,7 @@
    "planned": "2026-12-25T19:00:00+05:30",
    "live_ist": "Fri 2026-12-25 19:44",
    "latest": {
-    "age_h": 131,
+    "age_h": 137,
     "reach": 77,
     "views": 84,
     "likes": 1,
@@ -120,7 +120,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3746,
+    "ig_reels_avg_watch_time": 3791,
     "reels_skip_rate": 70.4
    }
   },
@@ -143,7 +143,7 @@
    "planned": "2026-12-26T08:00:00+05:30",
    "live_ist": "Sat 2026-12-26 08:16",
    "latest": {
-    "age_h": 119,
+    "age_h": 125,
     "reach": 6,
     "views": 8,
     "likes": 1,
@@ -151,7 +151,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 12104,
+    "ig_reels_avg_watch_time": 11707,
     "reels_skip_rate": 75
    }
   },
@@ -186,7 +186,7 @@
    "planned": "2026-12-27T08:00:00+05:30",
    "live_ist": "Sun 2026-12-27 08:49",
    "latest": {
-    "age_h": 94,
+    "age_h": 100,
     "reach": 45,
     "views": 53,
     "likes": 0,
@@ -194,7 +194,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3714,
+    "ig_reels_avg_watch_time": 3895,
     "reels_skip_rate": 90
    }
   },
@@ -217,7 +217,7 @@
    "planned": "2026-12-28T14:00:00+05:30",
    "live_ist": "Mon 2026-12-28 14:15",
    "latest": {
-    "age_h": 65,
+    "age_h": 71,
     "reach": 13,
     "views": 18,
     "likes": 0,
@@ -225,7 +225,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6473,
+    "ig_reels_avg_watch_time": 6345,
     "reels_skip_rate": 73.3
    }
   },
@@ -248,7 +248,7 @@
    "planned": "2026-12-29T21:30:00+05:30",
    "live_ist": "Tue 2026-12-29 21:31",
    "latest": {
-    "age_h": 33,
+    "age_h": 40,
     "reach": 25,
     "views": 30,
     "likes": 1,
@@ -256,7 +256,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6271,
+    "ig_reels_avg_watch_time": 6270,
     "reels_skip_rate": 78.6
    }
   },
@@ -266,16 +266,16 @@
    "planned": "2026-12-30T21:30:00+05:30",
    "live_ist": "Wed 2026-12-30 21:31",
    "latest": {
-    "age_h": 9,
-    "reach": 18,
-    "views": 16,
+    "age_h": 16,
+    "reach": 23,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4447,
-    "reels_skip_rate": 100
+    "ig_reels_avg_watch_time": 4951,
+    "reels_skip_rate": 95
    }
   }
  },
@@ -308,9 +308,10 @@
   "2026-12-31": {
    "followers": 5,
    "reach_24h": {
-    "NON_FOLLOWER": 30
+    "NON_FOLLOWER": 34,
+    "FOLLOWER": 1
    }
   }
  },
- "updated_at": "2026-12-31T01:25:30.247898+00:00"
+ "updated_at": "2026-12-31T07:36:58.997742+00:00"
 }
