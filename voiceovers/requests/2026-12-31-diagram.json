@@ -1,0 +1,117 @@
+[
+ {
+  "id": "diag-b01",
+  "voice": "Iapetus",
+  "markup": "आज आपकी online shop का पूरा setup समझते हैं। [pause] वही tools, जो सच में इस्तेमाल होते हैं।"
+ },
+ {
+  "id": "diag-b02",
+  "voice": "Iapetus",
+  "markup": "Website का code, यानी उसकी सारी instructions, GitHub पर रहता है। [pause] हर बदलाव की पूरी history वहाँ संभली रहती है।"
+ },
+ {
+  "id": "diag-b03",
+  "voice": "Iapetus",
+  "markup": "कुछ बदलना हो, तो आप या Claude, code में बदलाव लिखते हैं। [pause] GitHub पर उसे pull request कहते हैं। [pause short] आपकी हाँ के बाद ही वो जुड़ता है।"
+ },
+ {
+  "id": "diag-b04",
+  "voice": "Iapetus",
+  "markup": "फिर GitHub Actions, एक automatic helper, पहले tests चलाता है। [pause] सब पास हो, तो नया code Cloudflare पर भेज देता है।"
+ },
+ {
+  "id": "diag-b05",
+  "voice": "Iapetus",
+  "markup": "अब Cloudflare। [pause] आपकी shop यहीं चलती है, और उसका सारा सामान भी यहीं रहता है।"
+ },
+ {
+  "id": "diag-b06",
+  "voice": "Iapetus",
+  "markup": "पहला है Worker। [pause] ये आपका code है, चलता हुआ। [pause short] कोई भी page माँगे, तो Worker उसे बनाकर भेजता है।"
+ },
+ {
+  "id": "diag-b07",
+  "voice": "Iapetus",
+  "markup": "D1 है database। [pause] Excel जैसी tables, जिनमें products, orders और customers रहते हैं।"
+ },
+ {
+  "id": "diag-b08",
+  "voice": "Iapetus",
+  "markup": "R2 है files की अलमारी। [pause] lehenga की हर photo यहाँ रखी है।"
+ },
+ {
+  "id": "diag-b09",
+  "voice": "Iapetus",
+  "markup": "Secrets में private keys रहती हैं, जैसे email भेजने की key। [pause] ये code में कभी नहीं लिखी जातीं।"
+ },
+ {
+  "id": "diag-b10",
+  "voice": "Iapetus",
+  "markup": "और DNS, internet की phone book। [pause] ये बताती है कि आपका domain, किस Worker का है।"
+ },
+ {
+  "id": "diag-b11",
+  "voice": "Iapetus",
+  "markup": "अब एक request का सफ़र देखते हैं। [pause] मीना जी phone पर shop का address खोलती हैं। [pause short] DNS उस request को Cloudflare तक पहुँचाता है।"
+ },
+ {
+  "id": "diag-b12",
+  "voice": "Iapetus",
+  "markup": "Cloudflare वो request, इस shop के Worker को देता है।"
+ },
+ {
+  "id": "diag-b13",
+  "voice": "Iapetus",
+  "markup": "Worker, D1 से दाम और stock पूछता है, और R2 से photo लेता है। [pause] फिर पूरा page, मीना जी के phone पर।"
+ },
+ {
+  "id": "diag-b14",
+  "voice": "Iapetus",
+  "markup": "मीना जी ने lehenga bag में डाला, और पता भरा। [pause] Worker ने D1 में order लिख दिया। [pause short] ORD 1001."
+ },
+ {
+  "id": "diag-b15",
+  "voice": "Iapetus",
+  "markup": "Payment के लिए Worker, Razorpay से बात करेगा। [pause] पैसा मिलने की ख़बर आते ही, order paid हो जाएगा। [pause short] अभी ये हिस्सा बना नहीं है, सिर्फ़ practice payment है।"
+ },
+ {
+  "id": "diag-b16",
+  "voice": "Iapetus",
+  "markup": "फिर Worker, Resend से कहता है, email भेजो। [pause] मीना जी को और आपको, order की ख़बर मिल जाती है।"
+ },
+ {
+  "id": "diag-b17",
+  "voice": "Iapetus",
+  "markup": "आप slash admin खोलते हैं। [pause] वही रास्ता, वही Worker, और D1 से नया order आपके सामने।"
+ },
+ {
+  "id": "diag-b18",
+  "voice": "Iapetus",
+  "markup": "अब कई clients। [pause] code एक ही रहता है। [pause short] हर client के लिए सिर्फ़ एक settings file अलग होती है।"
+ },
+ {
+  "id": "diag-b19",
+  "voice": "Iapetus",
+  "markup": "उस file में लिखा है, नाम, domain, database और photo storage। [pause] हर client का अपना Worker, अपना D1, अपना R2, और अपनी keys।"
+ },
+ {
+  "id": "diag-b20",
+  "voice": "Iapetus",
+  "markup": "Client B का address खोलो, तो request सिर्फ़ Client B के Worker पर जाती है। [pause] उसे सिर्फ़ अपना database दिया गया है। [pause short] किसी और का data वो छू भी नहीं सकता।"
+ },
+ {
+  "id": "diag-b21",
+  "voice": "Iapetus",
+  "markup": "और कोई सुधार करना हो? [pause] एक बार merge कीजिए। [pause short] tests एक बार चलते हैं, और हर shop update हो जाती है। [pause] data सबका अपना ही रहता है।"
+ },
+ {
+  "id": "diag-b22",
+  "voice": "Iapetus",
+  "markup": "तो याद रखिए। [pause] code GitHub पर, shop Cloudflare पर, payment Razorpay से, और email Resend से।"
+ },
+ {
+  "id": "diag-b23",
+  "voice": "Iapetus",
+  "markup": "WebsiteMadeRight. [pause short] हम websites बनाते हैं।"
+ }
+]
