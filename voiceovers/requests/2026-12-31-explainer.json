@@ -1,0 +1,47 @@
+[
+ {
+  "id": "explain-s01",
+  "voice": "Iapetus",
+  "markup": "सोचिए, आपकी एक दुकान, जो रात को भी खुली रहती है। [pause] ये चलती कैसे है? [pause short] चलिए, बिल्कुल आसान भाषा में देखते हैं।"
+ },
+ {
+  "id": "explain-s02",
+  "voice": "Iapetus",
+  "markup": "सबसे पहले, हमारे पास दुकान का एक नक्शा है। [pause] हर नई दुकान इसी नक्शे से बनती है। [pause short] बस नाम, रंग और सामान, आपका अपना।"
+ },
+ {
+  "id": "explain-s03",
+  "voice": "Iapetus",
+  "markup": "आपकी दुकान को अपनी अलग जगह मिलती है। [pause] काम करने के लिए एक counter। [pause short] हिसाब के लिए एक register। [pause short] और photos के लिए एक अलमारी। [pause] ये सब सिर्फ़ आपका है।"
+ },
+ {
+  "id": "explain-s04",
+  "voice": "Iapetus",
+  "markup": "और दुकान का अपना पता होता है, जैसे आपका नाम dot com। [pause] वो पता भी आपका ही रहता है।"
+ },
+ {
+  "id": "explain-s05",
+  "voice": "Iapetus",
+  "markup": "अब रात के ग्यारह बजे हैं। [pause] मीना जी ने phone पर एक suit पसंद किया, और order कर दिया। [pause short] Register में order लिख लिया गया।"
+ },
+ {
+  "id": "explain-s06",
+  "voice": "Iapetus",
+  "markup": "पैसे एक भरोसेमंद cashier लेता है, जिसका नाम है Razorpay. [pause] और पैसा आपके bank account में पहुँच जाता है।"
+ },
+ {
+  "id": "explain-s07",
+  "voice": "Iapetus",
+  "markup": "फिर एक डाकिया, मीना जी को और आपको, email दे आता है। [pause] सुबह आप उठें, तो order आपका इंतज़ार कर रहा है।"
+ },
+ {
+  "id": "explain-s08",
+  "voice": "Iapetus",
+  "markup": "कुछ नया जोड़ना हो? [pause] हम नक्शे में एक बार बदलाव करते हैं। [pause short] हमारा helper उसे जाँचता है, और हर दुकान तक पहुँचा देता है।"
+ },
+ {
+  "id": "explain-s09",
+  "voice": "Iapetus",
+  "markup": "आप अपना business सँभालिए। [pause] Technology हम सँभाल लेंगे।"
+ }
+]
