@@ -19,7 +19,7 @@
    "planned": "2026-12-21T13:00:00+05:30",
    "live_ist": "Mon 2026-12-21 22:13",
    "latest": {
-    "age_h": 231,
+    "age_h": 237,
     "reach": 122,
     "views": 139,
     "likes": 1,
@@ -50,7 +50,7 @@
    "planned": "2026-12-23T13:00:00+05:30",
    "live_ist": "Wed 2026-12-23 13:58",
    "latest": {
-    "age_h": 191,
+    "age_h": 197,
     "reach": 75,
     "views": 90,
     "likes": 0,
@@ -81,7 +81,7 @@
    "planned": "2026-12-24T19:00:00+05:30",
    "live_ist": "Thu 2026-12-24 19:49",
    "latest": {
-    "age_h": 161,
+    "age_h": 167,
     "reach": 11,
     "views": 14,
     "likes": 0,
@@ -112,7 +112,7 @@
    "planned": "2026-12-25T19:00:00+05:30",
    "live_ist": "Fri 2026-12-25 19:44",
    "latest": {
-    "age_h": 137,
+    "age_h": 143,
     "reach": 77,
     "views": 84,
     "likes": 1,
@@ -143,7 +143,7 @@
    "planned": "2026-12-26T08:00:00+05:30",
    "live_ist": "Sat 2026-12-26 08:16",
    "latest": {
-    "age_h": 125,
+    "age_h": 131,
     "reach": 6,
     "views": 8,
     "likes": 1,
@@ -186,7 +186,7 @@
    "planned": "2026-12-27T08:00:00+05:30",
    "live_ist": "Sun 2026-12-27 08:49",
    "latest": {
-    "age_h": 100,
+    "age_h": 106,
     "reach": 45,
     "views": 53,
     "likes": 0,
@@ -211,13 +211,25 @@
      "total_interactions": 0,
      "ig_reels_avg_watch_time": 6601,
      "reels_skip_rate": 73.3
+    },
+    "72h": {
+     "age_h": 77,
+     "reach": 13,
+     "views": 18,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 6345,
+     "reels_skip_rate": 73.3
     }
    },
    "type": "Voiceover Reel (selling)",
    "planned": "2026-12-28T14:00:00+05:30",
    "live_ist": "Mon 2026-12-28 14:15",
    "latest": {
-    "age_h": 71,
+    "age_h": 77,
     "reach": 13,
     "views": 18,
     "likes": 0,
@@ -248,7 +260,7 @@
    "planned": "2026-12-29T21:30:00+05:30",
    "live_ist": "Tue 2026-12-29 21:31",
    "latest": {
-    "age_h": 40,
+    "age_h": 45,
     "reach": 25,
     "views": 30,
     "likes": 1,
@@ -266,16 +278,34 @@
    "planned": "2026-12-30T21:30:00+05:30",
    "live_ist": "Wed 2026-12-30 21:31",
    "latest": {
-    "age_h": 16,
-    "reach": 23,
-    "views": 22,
+    "age_h": 21,
+    "reach": 24,
+    "views": 23,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4951,
-    "reels_skip_rate": 95
+    "ig_reels_avg_watch_time": 4776,
+    "reels_skip_rate": 95.2
+   }
+  },
+  "r10-v1": {
+   "checkpoints": {},
+   "type": "Voiceover Reel (non-selling)",
+   "planned": "2026-12-31T14:00:00+05:30",
+   "live_ist": "Thu 2026-12-31 14:00",
+   "latest": {
+    "age_h": 5,
+    "reach": 24,
+    "views": 25,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2890,
+    "reels_skip_rate": 78.3
    }
   }
  },
@@ -308,10 +338,9 @@
   "2026-12-31": {
    "followers": 5,
    "reach_24h": {
-    "NON_FOLLOWER": 34,
-    "FOLLOWER": 1
+    "NON_FOLLOWER": 25
    }
   }
  },
- "updated_at": "2026-12-31T07:36:58.997742+00:00"
+ "updated_at": "2026-12-31T13:20:23.978941+00:00"
 }
