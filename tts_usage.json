@@ -4,7 +4,7 @@
   "stop_at": 0.8,
   "months": {
     "2026-12": {
-      "chars": 55794,
+      "chars": 58273,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3849,6 +3849,167 @@
           "id": "explain-s09",
           "voice": "Iapetus",
           "chars": 60,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:38+05:30",
+          "id": "diag-b01",
+          "voice": "Iapetus",
+          "chars": 92,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:40+05:30",
+          "id": "diag-b02",
+          "voice": "Iapetus",
+          "chars": 117,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:41+05:30",
+          "id": "diag-b03",
+          "voice": "Iapetus",
+          "chars": 148,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:42+05:30",
+          "id": "diag-b04",
+          "voice": "Iapetus",
+          "chars": 119,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:43+05:30",
+          "id": "diag-b05",
+          "voice": "Iapetus",
+          "chars": 82,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:44+05:30",
+          "id": "diag-b06",
+          "voice": "Iapetus",
+          "chars": 113,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:45+05:30",
+          "id": "diag-b07",
+          "voice": "Iapetus",
+          "chars": 89,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:46+05:30",
+          "id": "diag-b08",
+          "voice": "Iapetus",
+          "chars": 63,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:47+05:30",
+          "id": "diag-b09",
+          "voice": "Iapetus",
+          "chars": 100,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:47+05:30",
+          "id": "diag-b10",
+          "voice": "Iapetus",
+          "chars": 85,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:49+05:30",
+          "id": "diag-b11",
+          "voice": "Iapetus",
+          "chars": 143,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:49+05:30",
+          "id": "diag-b12",
+          "voice": "Iapetus",
+          "chars": 52,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:50+05:30",
+          "id": "diag-b13",
+          "voice": "Iapetus",
+          "chars": 104,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:52+05:30",
+          "id": "diag-b14",
+          "voice": "Iapetus",
+          "chars": 109,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:53+05:30",
+          "id": "diag-b15",
+          "voice": "Iapetus",
+          "chars": 170,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:54+05:30",
+          "id": "diag-b16",
+          "voice": "Iapetus",
+          "chars": 97,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:55+05:30",
+          "id": "diag-b17",
+          "voice": "Iapetus",
+          "chars": 88,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:56+05:30",
+          "id": "diag-b18",
+          "voice": "Iapetus",
+          "chars": 110,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:58+05:30",
+          "id": "diag-b19",
+          "voice": "Iapetus",
+          "chars": 126,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:07:59+05:30",
+          "id": "diag-b20",
+          "voice": "Iapetus",
+          "chars": 170,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:08:00+05:30",
+          "id": "diag-b21",
+          "voice": "Iapetus",
+          "chars": 151,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:08:01+05:30",
+          "id": "diag-b22",
+          "voice": "Iapetus",
+          "chars": 97,
+          "try": 1
+        },
+        {
+          "at": "2026-12-31T11:08:02+05:30",
+          "id": "diag-b23",
+          "voice": "Iapetus",
+          "chars": 54,
           "try": 1
         }
       ]
