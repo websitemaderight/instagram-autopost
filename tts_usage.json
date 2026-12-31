@@ -3791,7 +3791,7 @@
       ]
     },
     "2027-01": {
-      "chars": 1081,
+      "chars": 1333,
       "warned": false,
       "stopped": false,
       "calls": [
@@ -3856,6 +3856,20 @@
           "id": "r35-sulafat-2b",
           "voice": "Sulafat",
           "chars": 238,
+          "try": 1
+        },
+        {
+          "at": "2027-01-01T03:15:37+05:30",
+          "id": "r35-sulafat-3b",
+          "voice": "Sulafat",
+          "chars": 154,
+          "try": 1
+        },
+        {
+          "at": "2027-01-01T03:15:38+05:30",
+          "id": "r35-sulafat-7b",
+          "voice": "Sulafat",
+          "chars": 98,
           "try": 1
         }
       ]
