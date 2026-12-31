@@ -181,6 +181,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** owners who keep putting a website off. Don't copy the extra orders, the "loss" in rupees or the lost customer line, because we can't promise sales. Count time spent answering the same question instead.
 - **Used in:** r12-v1, queued for Thu 7 Jan 2027
 
+### 13. "If it were my hotel..." what a missing website costs
+
+- **Link:** https://www.instagram.com/p/DfuA4PBxtVS/ (@beyondmarketing.si, posted 14 Nov 2026)
+- **Sent by Anu:** 31 Dec 2026, to build on: first say clearly what having no website could cost, then show the site we built. For a clothing store.
+- **What it is:** 52 second Reel in Hinglish made of moving text and simple drawings, with a voice, for a website agency. Aimed at hotels and cafés.
+- **Hook:** if it were my hotel, I wouldn't let one customer go to a competitor. Two drawn buildings, the competitor's gets a red cross (0 to 5.5 s).
+- **Structure:** someone searches on Google and likes the hotel's photos and location (6 to 13 s); they want rooms, facilities, price and booking (14 to 19 s); each card turns red, no information (20 s); they press back and book next door (21 to 25 s); if I were the owner I'd get a professional website (26 to 29 s); a made-up hotel site scrolls on a phone while the same needs are ticked (29 to 37 s); hotel or café, free website demo (38 to 43 s); comment HOTEL or CAFE, then follow (44 to 49 s); contact card (50 to 52 s).
+- **Look:** near-black background, lime green accent, thin moving line, one short headline on top, word-by-word captions below.
+- **Audio:** Hinglish voice over a well-known licensed song, which we can't use.
+- **Why it could work:** one owner type, a story of one customer walking away, and the website answers exactly the questions that lost them.
+- **Results seen (31 Dec 2026):** 6 weeks old, 1,896 likes, 154 comments, 81 reposts, 1,777 shares. Strong, especially the shares.
+- **Fits us for:** one Reel per business type. Say what "can" be lost, never promise sales.
+- **Used in:** Reel 35 (clothing store), video in review
+
 ## Sample posts
 
 # 2. Our own ideas
