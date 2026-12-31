@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-31T13:20:23.978295+00:00",
+ "collected_at": "2026-12-31T19:07:20.669480+00:00",
  "days": 28,
  "posts": [
   {
@@ -640,7 +640,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6345,
+    "ig_reels_avg_watch_time": 6289,
     "reels_skip_rate": 73.3
    }
   },
@@ -674,7 +674,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6270,
+    "ig_reels_avg_watch_time": 6262,
     "reels_skip_rate": 78.6
    }
   },
@@ -708,7 +708,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4776,
+    "ig_reels_avg_watch_time": 4787,
     "reels_skip_rate": 95.2
    }
   },
@@ -735,15 +735,15 @@
    "publish_at": "2026-12-31T14:00:00+05:30",
    "published_at": "2026-12-31T08:30:52.727202+00:00",
    "metrics": {
-    "reach": 24,
-    "views": 25,
+    "reach": 31,
+    "views": 33,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2890,
-    "reels_skip_rate": 78.3
+    "ig_reels_avg_watch_time": 2947,
+    "reels_skip_rate": 76.7
    }
   },
   {
@@ -754,6 +754,40 @@
    "format": "reel",
    "publish_at": "2026-12-31T14:00:00+05:30",
    "published_at": "2026-12-31T08:30:56.474997+00:00",
+   "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "id": "r24-v1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Short Reel (relatable, non-selling)",
+   "format": "reel",
+   "publish_at": "2026-12-31T21:30:00+05:30",
+   "published_at": "2026-12-31T16:01:38.876500+00:00",
+   "metrics": {
+    "reach": 5,
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4784,
+    "reels_skip_rate": 33.3
+   }
+  },
+  {
+   "id": "r24-v1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Short Reel (relatable, non-selling)",
+   "format": "reel",
+   "publish_at": "2026-12-31T21:30:00+05:30",
+   "published_at": "2026-12-31T16:01:42.957048+00:00",
    "metrics": {
     "views": 0,
     "likes": 0,
