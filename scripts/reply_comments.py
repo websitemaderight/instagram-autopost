@@ -6,10 +6,18 @@ published.json), so a rule never touches comments on any other post. For every
 new comment on that Reel that contains one of the rule's answers, the job posts
 a visible reply under the comment. It never sends a private message.
 
+A rule may also nudge wrong guesses ("look again"). Only a comment that clearly names
+something else on the board gets one, at most one per person on each Reel, and never
+somebody who has also given the right answer. Anything unclear is left alone.
+
 replies.json:  {"<queue id>": {"answers": ["february", ...],
                                "replies": ["...", "..."],      rotated, so replies don't all read the same
+                               "wrong": ["spelling", ...],     optional: things people wrongly point at
+                               "unsure": ["30", ...],          no nudge if the comment has one of these (it may be right)
+                               "nudges": ["...", "..."],       rotated lines for wrong guesses
                                "days": 14}}                    stop this many days after posting (default 14)
 replied.json:  {"<queue id>": ["<comment id>", ...]}           what has been answered, so nobody gets two replies
+               {"<queue id>:nudged": ["<comment id>", ...]}    wrong guesses that got a nudge (no names: this repo is public)
 
 Instagram needs instagram_manage_comments on the token. Set IG_COMMENTS_TOKEN to use
 a separate token for this job; otherwise IG_ACCESS_TOKEN is used.
@@ -44,6 +52,22 @@ def is_right(text, answers):
         if a and re.search(rf"(?<!\d){a}(?!\d)" if a.isdigit() else rf"(?<![^\W\d_]){re.escape(a)}", t):
             return True
     return False
+
+
+# Words that make a comment read as a guess, and words that make it read as praise or a question.
+FAULT = ["galat", "galti", "wrong", "mistake", "error", "गलत", "गलती"]
+CHAT = ["nice", "love", "mast", "best", "super", "wow", "accha", "acha", "achha", "badhiya", "tasty", "yummy", "kab", "next",
+        "kahan", "kaha", "chahiye", "order", "अच्छ", "मस्त", "बढ़िया", "कब", "कहाँ", "कहां", "चाहिए"]
+
+
+def is_wrong_guess(text, rule):
+    """True only for a clear wrong guess: it names something from the rule's "wrong" list, holds no
+    right answer and no "unsure" word, and reads like a guess (three words or fewer, a number, or a
+    word such as "galat"), so "chai peene ka man ho gaya" gets no nudge."""
+    if is_right(text, rule["answers"]) or is_right(text, rule.get("unsure", []) + CHAT):
+        return False
+    return is_right(text, rule.get("wrong", [])) and (
+        len(text.split()) <= 3 or any(c.isdigit() for c in text) or is_right(text, FAULT))
 
 
 def comments(media_id):
@@ -106,11 +130,13 @@ def main():
     sent, failed = 0, False
     for qid, rule, media_id in live:
         done = state.setdefault(qid, [])
+        nudged = state.get(qid + ":nudged", [])
         try:
-            for c in comments(media_id):
+            found = list(comments(media_id))
+            for c in found:
                 if sent >= MAX_REPLIES:
                     break
-                if c["id"] in done or c.get("username") == me:
+                if c["id"] in done or c["id"] in nudged or c.get("username") == me:
                     continue
                 if any(r.get("username") == me for r in c.get("replies", {}).get("data", [])):
                     done.append(c["id"])  # answered already (by hand, or the state file was lost)
@@ -124,6 +150,24 @@ def main():
                     P.call("POST", f"{c['id']}/replies", _token=TOKEN, message=msg)
                     print(f"{qid}: replied to comment {c['id']}")
                     done.append(c["id"])
+                sent += 1
+            # Right answers come first, so nudges never use up their share of the cap.
+            skip = {c.get("username") for c in found if c["id"] in nudged or is_right(c.get("text", ""), rule["answers"])}
+            for c in found:
+                who = c.get("username")
+                if sent >= MAX_REPLIES or not rule.get("nudges"):
+                    break
+                if not who or who == me or who in skip or c["id"] in done or not is_wrong_guess(c.get("text", ""), rule):
+                    continue
+                msg = rule["nudges"][len(nudged) % len(rule["nudges"])]
+                if P.DRY:
+                    print(f"[dry run] {qid}: would nudge @{who} ({c.get('text')!r}): {msg}")
+                else:
+                    P.call("POST", f"{c['id']}/replies", _token=TOKEN, message=msg)
+                    print(f"{qid}: nudged comment {c['id']}")
+                nudged.append(c["id"])
+                state[qid + ":nudged"] = nudged
+                skip.add(who)
                 sent += 1
         except RuntimeError as e:
             failed = True
