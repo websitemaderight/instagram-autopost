@@ -14,7 +14,8 @@ Scheduled posting for the @websitemaderight Instagram account and Facebook Page.
 - `demo-kit/`: builds the longer voiceover demo films of our websites, widescreen and vertical. See `demo-kit/README.md`.
 - `generator/`: source that rebuilds every post and Reel, one folder per week named by its Monday. See `generator/README.md`.
 
-- `scripts/voiceover.py` + `.github/workflows/voiceover.yml`: Hinglish Reel voiceovers with Google Text-to-Speech (Chirp 3 HD, any hi-IN voice; pick the one that fits the Reel, and run the "Make voiceovers" workflow with "list_voices" to see the names). Add a request file in `voiceovers/requests/` (list of `{id, voice, text}`, plus an optional `rate` for speed: 1.0 is normal, 0.85 is slower) and push; MP3s land in `voiceovers/audio/`. Every call, retries included, is logged in `tts_usage.json`. Opens a GitHub issue at 50% of the 1M free characters a month and stops at 90%.
+- **Voiceovers are always made with ElevenLabs** (Anu, 1 Jan 2027), on the ElevenLabs website, with our paid plan. Don't add new requests for the Google workflow below.
+- `scripts/voiceover.py` + `.github/workflows/voiceover.yml`: not used for new audio any more, kept for the Reels made with it. Hinglish Reel voiceovers with Google Text-to-Speech (Chirp 3 HD, any hi-IN voice; pick the one that fits the Reel, and run the "Make voiceovers" workflow with "list_voices" to see the names). Add a request file in `voiceovers/requests/` (list of `{id, voice, text}`, plus an optional `rate` for speed: 1.0 is normal, 0.85 is slower) and push; MP3s land in `voiceovers/audio/`. Every call, retries included, is logged in `tts_usage.json`. Opens a GitHub issue at 50% of the 1M free characters a month and stops at 90%.
 
 ## Secrets (Settings → Secrets and variables → Actions)
 Instagram and Facebook use separate tokens; the accounts do not need to be linked.
@@ -25,7 +26,7 @@ Instagram and Facebook use separate tokens; the accounts do not need to be linke
 - `FB_PAGE_ID` and `FB_PAGE_TOKEN`: the Facebook Page id and a long-lived Page access token (permissions pages_show_list, pages_read_engagement, pages_manage_posts, read_insights). Page tokens made from a long-lived user token do not expire.
 - `GH_SECRETS_TOKEN` (optional, Instagram Login tokens only): fine-grained GitHub token with "Secrets: read and write" so the refresh job can save a new token.
 
-- `GOOGLE_TTS_API_KEY`: Google Cloud API key (websitemaderight Google account, key `instagram-autopost-tts`) restricted to the Cloud Text-to-Speech API.
+- `GOOGLE_TTS_API_KEY` (only for the old Google voiceovers): Google Cloud API key (websitemaderight Google account, key `instagram-autopost-tts`) restricted to the Cloud Text-to-Speech API.
 
 ## GitHub Pages
 Settings → Pages → Deploy from a branch → `main` / `/docs`.

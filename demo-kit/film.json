@@ -7,7 +7,7 @@
   "colours": ["#5B1A2B", "#F9F1E7"],
   "customer": "Your customer",
   "start_sound": "door",
-  "voice": "Iapetus",
+  "voice": "ElevenLabs voice name",
   "takes": "demo-aurelle",
   "photos": ["photos/1.jpg", "photos/2.jpg", "photos/3.jpg"],
   "stops": [],

@@ -6,7 +6,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 **Rule for this part:** a Reel or post Anu sends is saved here as soon as it arrives. Anything we make from it still goes through the usual approvals.
 
-- Stay as close to the sample as we can (Anu, 21 Dec 2026). For a Reel, match its scene order, pacing, length, layout, caption style, type of hook and type of ending. For a post, match its slide order and count, layout, text style, type of headline and type of ending. Recreate similar scenes with our own visuals and branding, reword the script and title for our business, and use our own Google voiceover in Reels. Where this differs from our usual style, the sample wins.
+- Stay as close to the sample as we can (Anu, 21 Dec 2026). For a Reel, match its scene order, pacing, length, layout, caption style, type of hook and type of ending. For a post, match its slide order and count, layout, text style, type of headline and type of ending. Recreate similar scenes with our own visuals and branding, reword the script and title for our business, and use our own ElevenLabs voiceover in Reels. Where this differs from our usual style, the sample wins.
 - Never reuse the original's clips, images, audio, logo or exact lines, and only claim what the sites we built really do.
 - Write notes in words because links can die. Don't store the videos here.
 - Each entry has: link and creator, date sent, what it is, hook, structure, look, why it could work, results seen (what was publicly visible that day), what it fits us for, used in.
@@ -72,7 +72,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 ### 5. "Need a website for your business?" explained by voice
 
 - **Link:** https://www.instagram.com/p/DRrvORbAUkO/ (@jayrai.web, posted 30 Nov 2025)
-- **Sent by Anu:** 23 Dec 2026. Use our Google voiceover and our own script.
+- **Sent by Anu:** 23 Dec 2026. Use our ElevenLabs voiceover and our own script.
 - **What it is:** 50 second talking Reel in Hinglish. One person speaks to the camera outdoors, with cutaways and big caption words.
 - **Hook:** blurred start snapping into focus, with "WEBSITE" and "BUSINESS" in yellow: you want a website for your business.
 - **Structure:** the usual costs add up line by line on a plain background (content, design, code, hosting and domain, email) to a total over a shot of banknotes (2 to 12 s); the worst part is explaining it to everyone and following up, two months pass and the website is average (13 to 19 s); "all in one solution" with quick shots of a writer, designer and coder (20 to 28 s); a real website scrolls full screen (29 to 36 s); what is included, then the price (37 to 45 s); phone number card with "Contact Now" (46 to 50 s).
@@ -100,7 +100,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 ### 7. One e-commerce website on a laptop, explained by voice
 
 - **Link:** https://www.instagram.com/p/DUqb9IxEhBB/ (@robushtagency, posted 12 Feb 2026)
-- **Sent by Anu:** 23 Dec 2026. Use our Google voiceover and change the script as needed.
+- **Sent by Anu:** 23 Dec 2026. Use our ElevenLabs voiceover and change the script as needed.
 - **What it is:** 39 second Reel for a Shopify design agency. One handheld shot of a laptop in a dark room, scrolling through a bridal jewellery store, while a voice explains the project in Hinglish.
 - **Hook:** the first frame is already the store's bridal hero on the glowing laptop, with one line fixed at the top: "PoV : it's time to launch a new website!". The voice opens with a question about wanting a website that also sells.
 - **Structure:** hero slider (0 to 3 s); categories and featured products (3 to 12 s); banners and more product rows down to the footer (12 to 26 s); back up, then a product page opens (26 to 36 s); more products (36 to 39 s). The voice runs the whole time: the question, "we recently delivered this e-commerce website", clean and modern design and a smooth experience, who it suits (jewellery, clothing, skincare), then in English: DM us, live in 7 days. No end card.
