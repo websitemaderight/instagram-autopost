@@ -1,5 +1,5 @@
 {
- "collected_at": "2027-01-01T07:38:47.018548+00:00",
+ "collected_at": "2027-01-01T13:20:17.869912+00:00",
  "days": 28,
  "posts": [
   {
@@ -735,15 +735,15 @@
    "publish_at": "2026-12-31T14:00:00+05:30",
    "published_at": "2026-12-31T08:30:52.727202+00:00",
    "metrics": {
-    "reach": 40,
-    "views": 45,
+    "reach": 43,
+    "views": 48,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2998,
-    "reels_skip_rate": 75.6
+    "ig_reels_avg_watch_time": 2970,
+    "reels_skip_rate": 75
    }
   },
   {
@@ -769,15 +769,15 @@
    "publish_at": "2026-12-31T21:30:00+05:30",
    "published_at": "2026-12-31T16:01:38.876500+00:00",
    "metrics": {
-    "reach": 12,
-    "views": 17,
+    "reach": 14,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3892,
-    "reels_skip_rate": 66.7
+    "ig_reels_avg_watch_time": 3569,
+    "reels_skip_rate": 71.4
    }
   },
   {
@@ -803,15 +803,15 @@
    "publish_at": "2027-01-01T11:00:00+05:30",
    "published_at": "2027-01-01T05:30:52.220371+00:00",
    "metrics": {
-    "reach": 167,
-    "views": 206,
+    "reach": 177,
+    "views": 217,
     "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 9557,
-    "reels_skip_rate": 44
+    "ig_reels_avg_watch_time": 9588,
+    "reels_skip_rate": 43.8
    }
   },
   {
@@ -822,6 +822,40 @@
    "format": "reel",
    "publish_at": "2027-01-01T11:00:00+05:30",
    "published_at": "2027-01-01T05:30:57.436087+00:00",
+   "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "id": "r16-v1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Voiceover Reel (non-selling)",
+   "format": "reel",
+   "publish_at": "2027-01-01T18:00:00+05:30",
+   "published_at": "2027-01-01T12:30:58.260131+00:00",
+   "metrics": {
+    "reach": 38,
+    "views": 110,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4680,
+    "reels_skip_rate": 22.3
+   }
+  },
+  {
+   "id": "r16-v1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Voiceover Reel (non-selling)",
+   "format": "reel",
+   "publish_at": "2027-01-01T18:00:00+05:30",
+   "published_at": "2027-01-01T12:31:02.565272+00:00",
    "metrics": {
     "views": 0,
     "likes": 0,
