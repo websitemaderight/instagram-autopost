@@ -44,6 +44,25 @@ class Rules(unittest.TestCase):
                 self.assertFalse(R.is_right(t, rules[qid]["answers"]), (qid, t))
 
 
+    NUDGE = {
+        "r16-v1": (["Spelling galat hai", "Grand opening", "Naya Fashion Point", "free gift galat hai", "10 बजे", "Sab sahi hai"],
+                   ["30 tarikh ko grand opening?", "opening me 30 din", "nice colour", "naya board kab aayega", "mil gayi!", "feb me gift",
+                    "30 din nahi hote", "mere shop ki grand opening bhi aane wali hai"]),
+        "r19-v1": (["Vada pav 20 galat", "chai ₹10?", "samosa", "garam spelling", "koi galti nahi"],
+                   ["samosa chai 15+10", "chai peene ka man ho gaya", "chai mast hai", "samosa aur chai dono sasta", "combo me chai", "₹30 samosa chai"]),
+        "r36-v1": (["20% galat hai", "price galat", "suit 1,500", "साड़ी 800", "शनि रवि", "spelling?"],
+                   ["sale kab hai", "के के suit", "sabhi prakar me galti", "kapde ke rate", "nice saree", "mujhe ye saree bahut pasand aayi"]),
+    }
+
+    def test_nudges(self):
+        rules = json.load(open(os.path.join(P.ROOT, "replies.json")))
+        for qid, (nudge, quiet) in self.NUDGE.items():
+            for t in nudge:
+                self.assertTrue(R.is_wrong_guess(t, rules[qid]), (qid, t))
+            for t in quiet:
+                self.assertFalse(R.is_wrong_guess(t, rules[qid]), (qid, t))
+
+
 class Run(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.mkdtemp()
@@ -84,6 +103,25 @@ class Run(unittest.TestCase):
         self.sent.clear()
         self.assertEqual(R.main(), 0)
         self.assertEqual(self.sent, [])  # second run: nobody gets a second reply
+
+    def test_one_nudge_per_person_and_none_after_a_right_answer(self):
+        rules = json.load(open(R.RULES))
+        rules["b1"].update(wrong=["spelling", "gift"], nudges=["N1", "N2"])
+        json.dump(rules, open(R.RULES, "w"))
+        data = [dict(id="w1", text="spelling", username="a"), dict(id="w2", text="gift?", username="a"),
+                dict(id="w3", text="gift", username="b"), dict(id="r1", text="feb", username="b"),
+                dict(id="w4", text="spelling", username="c"), dict(id="w5", text="spelling"),
+                dict(id="w6", text="nice", username="d"), dict(id="w7", text="gift", username="websitemaderight")]
+        self.pages = {None: dict(data=data)}
+        self.assertEqual(R.main(), 0)
+        self.assertEqual(self.sent, [("r1/replies", "A"), ("w1/replies", "N1"), ("w4/replies", "N2")])
+        self.sent.clear()
+        for c in data:  # our replies now show up under the nudged comments
+            if c["id"] in ("w1", "w4"):
+                c["replies"] = dict(data=[dict(username="websitemaderight")])
+        data += [dict(id="w8", text="gift", username="a"), dict(id="r2", text="february", username="c")]
+        self.assertEqual(R.main(), 0)
+        self.assertEqual(self.sent, [("r2/replies", "B")])  # no second nudge, but a right answer still gets its reply
 
     def test_dry_run_sends_nothing(self):
         P.DRY = True

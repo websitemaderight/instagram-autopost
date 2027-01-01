@@ -6,6 +6,13 @@
    "पकड़ लिया! 🔍",
    "सही जवाब! Board 2 के लिए तैयार?"
   ],
+  "wrong": ["spelling", "स्पेलिंग", "grand", "opening", "fashion", "फैशन", "ओपनिंग", "gift", "गिफ्ट", "50 customer", "first 50", "pehle 50", "पहले 50", "10 baje", "10 bje", "10 बजे", "subah", "सुबह", "colour", "color", "koi galti nahi", "koi galti nhi", "kuch galat nahi", "kuch galat nhi", "sab sahi", "sab theek", "sab thik", "no mistake", "कोई गलती नहीं", "कुछ गलत नहीं", "सब सही", "सब ठीक"],
+  "unsure": ["30", "28", "29", "31", "din", "दिन", "month", "mahina", "mahine", "महीन", "calendar", "calender", "leap"],
+  "nudges": [
+   "फिर से देखो! 👀",
+   "अच्छी कोशिश! एक बार और देखो 🔍",
+   "ये नहीं, पर कुछ तो गड़बड़ है! 😄"
+  ],
   "days": 14
  },
  "r19-v1": {
@@ -15,6 +22,13 @@
    "पकड़ लिया! 🔍",
    "सही जवाब! Board 3 के लिए तैयार?"
   ],
+  "wrong": ["spelling", "स्पेलिंग", "samosa", "समोसा", "chai", "चाय", "vada", "wada", "वड़ा", "pav", "पाव", "garam", "गरम", "koi galti nahi", "koi galti nhi", "kuch galat nahi", "kuch galat nhi", "sab sahi", "sab theek", "sab thik", "no mistake", "कोई गलती नहीं", "कुछ गलत नहीं", "सब सही", "सब ठीक"],
+  "unsure": ["30", "sasta", "saste", "mehnga", "mehenga", "mahanga", "महंगा", "सस्ता", "total", "jod", "plus", "+", "dono", "दोनों", "saath", "sath", "साथ", "offer", "bachta", "saving", "loss", "nuksan", "15 10", "10 15"],
+  "nudges": [
+   "फिर से देखो! 👀",
+   "अच्छी कोशिश! एक बार और देखो 🔍",
+   "ये नहीं, पर कुछ तो गड़बड़ है! 😄"
+  ],
   "days": 14
  },
  "r36-v1": {
@@ -23,6 +37,13 @@
    "बिल्कुल सही! 👏",
    "पकड़ लिया! 🔍",
    "सही जवाब! Board 4 के लिए तैयार?"
+  ],
+  "wrong": ["spelling", "स्पेलिंग", "chamak", "fashion", "maha", "महा", "sale", "saree", "sari", "साड़ी", "suit", "सूट", "price", "rate", "20%", "20 %", "20 percent", "800", "1000", "1,000", "1200", "1,200", "1500", "1,500", "shukra", "shani", "ravi", "शुक्र", "शनि", "रवि", "3 din", "3 दिन", "friday", "saturday", "sunday", "koi galti nahi", "koi galti nhi", "kuch galat nahi", "kuch galat nhi", "sab sahi", "sab theek", "sab thik", "no mistake", "कोई गलती नहीं", "कुछ गलत नहीं", "सब सही", "सब ठीक"],
+  "unsure": ["sabhi", "सभी", "prakar", "प्रकार", "kapd", "कपड़", "word", "shabd", "शब्द", "extra", "grammar", "sentence", "line", "likha", "लिखा"],
+  "nudges": [
+   "फिर से देखो! 👀",
+   "अच्छी कोशिश! एक बार और देखो 🔍",
+   "ये नहीं, पर कुछ तो गड़बड़ है! 😄"
   ],
   "days": 14
  }
