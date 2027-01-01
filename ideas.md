@@ -6,7 +6,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 
 **Rule for this part:** a Reel or post Anu sends is saved here as soon as it arrives. Anything we make from it still goes through the usual approvals.
 
-- Stay as close to the sample as we can (Anu, 21 Dec 2026). For a Reel, match its scene order, pacing, length, layout, caption style, type of hook and type of ending. For a post, match its slide order and count, layout, text style, type of headline and type of ending. Recreate similar scenes with our own visuals and branding, reword the script and title for our business, and use our own Google voiceover in Reels. Where this differs from our usual style, the sample wins.
+- Stay as close to the sample as we can (Anu, 21 Dec 2026). For a Reel, match its scene order, pacing, length, layout, caption style, type of hook and type of ending. For a post, match its slide order and count, layout, text style, type of headline and type of ending. Recreate similar scenes with our own visuals and branding, reword the script and title for our business, and use our own ElevenLabs voiceover in Reels. Where this differs from our usual style, the sample wins.
 - Never reuse the original's clips, images, audio, logo or exact lines, and only claim what the sites we built really do.
 - Write notes in words because links can die. Don't store the videos here.
 - Each entry has: link and creator, date sent, what it is, hook, structure, look, why it could work, results seen (what was publicly visible that day), what it fits us for, used in.
@@ -72,7 +72,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 ### 5. "Need a website for your business?" explained by voice
 
 - **Link:** https://www.instagram.com/p/DRrvORbAUkO/ (@jayrai.web, posted 30 Nov 2025)
-- **Sent by Anu:** 23 Dec 2026. Use our Google voiceover and our own script.
+- **Sent by Anu:** 23 Dec 2026. Use our ElevenLabs voiceover and our own script.
 - **What it is:** 50 second talking Reel in Hinglish. One person speaks to the camera outdoors, with cutaways and big caption words.
 - **Hook:** blurred start snapping into focus, with "WEBSITE" and "BUSINESS" in yellow: you want a website for your business.
 - **Structure:** the usual costs add up line by line on a plain background (content, design, code, hosting and domain, email) to a total over a shot of banknotes (2 to 12 s); the worst part is explaining it to everyone and following up, two months pass and the website is average (13 to 19 s); "all in one solution" with quick shots of a writer, designer and coder (20 to 28 s); a real website scrolls full screen (29 to 36 s); what is included, then the price (37 to 45 s); phone number card with "Contact Now" (46 to 50 s).
@@ -100,7 +100,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 ### 7. One e-commerce website on a laptop, explained by voice
 
 - **Link:** https://www.instagram.com/p/DUqb9IxEhBB/ (@robushtagency, posted 12 Feb 2026)
-- **Sent by Anu:** 23 Dec 2026. Use our Google voiceover and change the script as needed.
+- **Sent by Anu:** 23 Dec 2026. Use our ElevenLabs voiceover and change the script as needed.
 - **What it is:** 39 second Reel for a Shopify design agency. One handheld shot of a laptop in a dark room, scrolling through a bridal jewellery store, while a voice explains the project in Hinglish.
 - **Hook:** the first frame is already the store's bridal hero on the glowing laptop, with one line fixed at the top: "PoV : it's time to launch a new website!". The voice opens with a question about wanting a website that also sells.
 - **Structure:** hero slider (0 to 3 s); categories and featured products (3 to 12 s); banners and more product rows down to the footer (12 to 26 s); back up, then a product page opens (26 to 36 s); more products (36 to 39 s). The voice runs the whole time: the question, "we recently delivered this e-commerce website", clean and modern design and a smooth experience, who it suits (jewellery, clothing, skincare), then in English: DM us, live in 7 days. No end card.
@@ -180,6 +180,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Results seen (25 Dec 2026):** 8,803 views, 331 likes and 53 comments, on an account with 2K followers and 15 posts. Healthy for its size, not viral.
 - **Fits us for:** owners who keep putting a website off. Don't copy the extra orders, the "loss" in rupees or the lost customer line, because we can't promise sales. Count time spent answering the same question instead.
 - **Used in:** r12-v1, queued for Thu 7 Jan 2027
+
+### 13. "If it were my hotel..." what a missing website costs
+
+- **Link:** https://www.instagram.com/p/DfuA4PBxtVS/ (@beyondmarketing.si, posted 14 Nov 2026)
+- **Sent by Anu:** 31 Dec 2026, to build on: first say clearly what having no website could cost, then show the site we built. For a clothing store.
+- **What it is:** 52 second Reel in Hinglish made of moving text and simple drawings, with a voice, for a website agency. Aimed at hotels and cafés.
+- **Hook:** if it were my hotel, I wouldn't let one customer go to a competitor. Two drawn buildings, the competitor's gets a red cross (0 to 5.5 s).
+- **Structure:** someone searches on Google and likes the hotel's photos and location (6 to 13 s); they want rooms, facilities, price and booking (14 to 19 s); each card turns red, no information (20 s); they press back and book next door (21 to 25 s); if I were the owner I'd get a professional website (26 to 29 s); a made-up hotel site scrolls on a phone while the same needs are ticked (29 to 37 s); hotel or café, free website demo (38 to 43 s); comment HOTEL or CAFE, then follow (44 to 49 s); contact card (50 to 52 s).
+- **Look:** near-black background, lime green accent, thin moving line, one short headline on top, word-by-word captions below.
+- **Audio:** Hinglish voice over a well-known licensed song, which we can't use.
+- **Why it could work:** one owner type, a story of one customer walking away, and the website answers exactly the questions that lost them.
+- **Results seen (31 Dec 2026):** 6 weeks old, 1,896 likes, 154 comments, 81 reposts, 1,777 shares. Strong, especially the shares.
+- **Fits us for:** one Reel per business type. Say what "can" be lost, never promise sales.
+- **Used in:** r35-v1 (Reel 35, clothing store), queued for Fri 15 Jan 2027, 9:30 PM IST
 
 ## Sample posts
 

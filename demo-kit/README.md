@@ -19,14 +19,14 @@ The idea: the approved voice sets every time in the film. Screens are sharp stil
 | `look.js`, `sheet.py`, `board.js` | Test frames, a contact sheet, the storyboard page |
 | `page.js` | Opens the film page; used by the four scripts below |
 | `build.sh` | Renders and joins the film |
-| `brand/tagline-iapetus.flac` | The approved tagline reading in the voice Iapetus |
+| `brand/tagline-iapetus.flac` | The tagline reading from the first film, in the old Google voice Iapetus. New films use ElevenLabs voices, so record the tagline again in the film's own voice |
 | `examples/drape-room/` | The finished clothing store film: its script and all its scenes, to borrow shots from. It was written before the kit, so its scene 0 sits at negative times and it carries its own copy of the layout; its stills are not kept. It has no scene 2: the store's introduction moved into the opening |
 
 ## Making a film
 
     demo-kit/start.sh /tmp/film && cd /tmp/film          # needs Node, Playwright, Python 3 and ffmpeg
     # 1. fill in film.json and script.json
-    python3 voice/request.py > <this repo>/voiceovers/requests/<film>.json    # push it, run "Make voiceovers" on that branch
+    python3 voice/request.py > lines.json                 # each scene's words; record them on the ElevenLabs website (always ElevenLabs, never the Google workflow)
     # 2. put the recordings in voice/raw/ (<takes>-s01.mp3 and so on)
     pip install faster-whisper && HF_HUB_DISABLE_XET=1 python3 voice/transcribe.py
     python3 voice/join.py                                 # voice/voice.flac and voice/cues.json

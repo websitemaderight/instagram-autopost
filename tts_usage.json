@@ -3791,10 +3791,31 @@
       ]
     },
     "2027-01": {
-      "chars": 2031,
+      "chars": 2263,
       "warned": false,
       "stopped": false,
       "calls": [
+        {
+          "at": "2027-01-01T10:39:31+05:30",
+          "id": "r36-1",
+          "voice": "Laomedeia",
+          "chars": 77,
+          "try": 1
+        },
+        {
+          "at": "2027-01-01T10:39:33+05:30",
+          "id": "r36-2",
+          "voice": "Laomedeia",
+          "chars": 96,
+          "try": 1
+        },
+        {
+          "at": "2027-01-01T10:39:33+05:30",
+          "id": "r36-5",
+          "voice": "Laomedeia",
+          "chars": 59,
+          "try": 1
+        },
         {
           "at": "2027-01-01T02:51:53+05:30",
           "id": "r35-sulafat-1",
