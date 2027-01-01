@@ -193,7 +193,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Why it could work:** one owner type, a story of one customer walking away, and the website answers exactly the questions that lost them.
 - **Results seen (31 Dec 2026):** 6 weeks old, 1,896 likes, 154 comments, 81 reposts, 1,777 shares. Strong, especially the shares.
 - **Fits us for:** one Reel per business type. Say what "can" be lost, never promise sales.
-- **Used in:** Reel 35 (clothing store), video in review
+- **Used in:** r35-v1 (Reel 35, clothing store), queued for Fri 15 Jan 2027, 9:30 PM IST
 
 ## Sample posts
 
