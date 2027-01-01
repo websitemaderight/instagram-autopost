@@ -29,6 +29,8 @@ class Rules(unittest.TestCase):
     CASES = {
         "r16-v1": (["30 Feb hota hi nahi", "30feb", "Febuary me 30 din nahi hote", "Date galat hai", "tarikh 😂", "तारीख गलत है", "फ़रवरी", "फेब्रुवारी"],
                    ["mil gayi!", "Naya Fashion Point", "spelling?", "50 customers", "10 बजे", "5 sec me mil gaya", "nice update bro"]),
+        "r36-v1": (["के के", "ke ke likha hai", "K K", "“के” दो बार", "ke 2 baar hai", "ke do bar likha", "ke is repeated", "double ke", "Twice ke"],
+                   ["20% galat hai", "price galat", "Suit mehnga", "kya baat hai", "saree 800", "kapde ke rate", "koi galti nahi"]),
         "r19-v1": (["Combo mehnga hai", "कॉम्बो", "कोम्बो का price", "15+10 = 25", "Rs25", "25 rs hona chahiye", "₹30 galat", "special wala", "पच्चीस", "samosa chai alag lo to sasta"],
                    ["mil gayi!", "Vada pav 20", "chai ₹10?", "samosa 15 ka", "spelling?", "5 seconds me mil gaya", "250 likes"]),
     }
