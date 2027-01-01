@@ -1,5 +1,5 @@
-"""Writes the recording request for the "Make voiceovers" workflow in websitemaderight/instagram-autopost: one take per scene.
-python3 voice/request.py > <repo>/voiceovers/requests/<film>.json
+"""Writes the words to record, one take per scene. Record them on the ElevenLabs website (always ElevenLabs, never Google voices).
+python3 voice/request.py > lines.json
 Rows with "take" are left out (they use a ready recording). Give a scene "markup" in script.json to shape its pauses."""
 import json, sys
 from common import FILM, SCRIPT, own_rows, take_id
