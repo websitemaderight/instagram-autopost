@@ -206,7 +206,7 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Audio:** Hinglish voice.
 - **Why it could work:** one familiar problem, four numbered fixes, and a free guide for one word.
 - **Results seen (2 Jan 2027):** 1,077 likes and 2,863 comments. The comments we could see all say "AI", asking for the guide, so they are not parlour owners.
-- **Fits us for:** our salon bookings website, speaking to the owner. Show only what it does now: self booking, no double bookings, one dashboard. It sends no WhatsApp messages or reminders.
+- **Fits us for:** our WhatsApp booking system (not the salon website, which sends no messages), speaking to the parlour owner. Show only what works now: booking in WhatsApp, the owner's messages, an add-on offer and the dashboard. Leave out reminders, offers and win-back messages until Meta approves them and one has really been sent.
 - **Used in:** not yet
 
 ## Sample posts
