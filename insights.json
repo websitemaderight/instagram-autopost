@@ -1,5 +1,5 @@
 {
- "collected_at": "2027-01-01T19:11:22.280595+00:00",
+ "collected_at": "2027-01-02T01:25:54.323525+00:00",
  "days": 28,
  "posts": [
   {
@@ -803,15 +803,15 @@
    "publish_at": "2027-01-01T11:00:00+05:30",
    "published_at": "2027-01-01T05:30:52.220371+00:00",
    "metrics": {
-    "reach": 185,
-    "views": 223,
+    "reach": 186,
+    "views": 224,
     "likes": 3,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 9550,
-    "reels_skip_rate": 44.4
+    "ig_reels_avg_watch_time": 9514,
+    "reels_skip_rate": 44.7
    }
   },
   {
@@ -844,7 +844,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 7581,
+    "ig_reels_avg_watch_time": 8240,
     "reels_skip_rate": 52
    }
   },
