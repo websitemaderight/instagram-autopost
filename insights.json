@@ -1,5 +1,5 @@
 {
- "collected_at": "2027-01-02T13:12:18.083158+00:00",
+ "collected_at": "2027-01-02T19:06:06.076151+00:00",
  "days": 28,
  "posts": [
   {
@@ -742,7 +742,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3526,
+    "ig_reels_avg_watch_time": 3542,
     "reels_skip_rate": 77.3
    }
   },
@@ -803,14 +803,14 @@
    "publish_at": "2027-01-01T11:00:00+05:30",
    "published_at": "2027-01-01T05:30:52.220371+00:00",
    "metrics": {
-    "reach": 186,
+    "reach": 187,
     "views": 225,
     "likes": 3,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 9522,
+    "ig_reels_avg_watch_time": 9523,
     "reels_skip_rate": 44.5
    }
   },
@@ -844,7 +844,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8222,
+    "ig_reels_avg_watch_time": 8214,
     "reels_skip_rate": 52
    }
   },
@@ -878,7 +878,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 14618,
+    "ig_reels_avg_watch_time": 12164,
     "reels_skip_rate": 50
    }
   },
@@ -890,6 +890,40 @@
    "format": "reel",
    "publish_at": "2027-01-02T08:00:00+05:30",
    "published_at": "2027-01-02T02:31:48.340572+00:00",
+   "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "id": "r23-v1",
+   "platform": "instagram",
+   "title": null,
+   "type": "Short Reel (relatable, non-selling)",
+   "format": "reel",
+   "publish_at": "2027-01-02T21:30:00+05:30",
+   "published_at": "2027-01-02T16:00:46.129996+00:00",
+   "metrics": {
+    "reach": 3,
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 11759,
+    "reels_skip_rate": 25
+   }
+  },
+  {
+   "id": "r23-v1",
+   "platform": "facebook",
+   "title": null,
+   "type": "Short Reel (relatable, non-selling)",
+   "format": "reel",
+   "publish_at": "2027-01-02T21:30:00+05:30",
+   "published_at": "2027-01-02T16:00:49.648513+00:00",
    "metrics": {
     "views": 0,
     "likes": 0,
