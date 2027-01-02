@@ -195,6 +195,20 @@ Everything the weekly content run plans from, in one place. It uses unused sampl
 - **Fits us for:** one Reel per business type. Say what "can" be lost, never promise sales.
 - **Used in:** r35-v1 (Reel 35, clothing store), queued for Fri 15 Jan 2027, 9:30 PM IST
 
+### 14. "Sell this automation to parlours" in moving text
+
+- **Link:** https://www.instagram.com/p/Dgunxy4THzy/ (@smartrevenue.ai, posted 9 Dec 2026)
+- **Sent by Anu:** 2 Jan 2027, to make a similar Reel for our bookings system that makes an impact and brings comments as possible leads.
+- **What it is:** 66 second Hinglish Reel made of moving text, cards and a mock WhatsApp chat, with a voice. Aimed at freelancers who could sell the automation, not at parlour owners.
+- **Hook:** sell this automation to a parlour, with a counter running up to ₹18,000 per parlour (0 to 7 s).
+- **Structure:** the owner is busy threading while missed calls pile up, and each call is given a rupee value (8 to 17 s); "4 things automatic" grid (18 to 20 s); 1 missed call becomes a WhatsApp booking (21 to 30 s); 2 reminder and waitlist (31 to 40 s); 3 repeat and win-back messages (42 to 50 s); 4 festival, birthday and review messages (52 to 59 s); comment AI for the guide, then follow (61 to 66 s).
+- **Look:** cream background with faint flowers and falling petals, green and pink, torn pink paper wipes between parts, numbered headings, dark caption box near the bottom.
+- **Audio:** Hinglish voice.
+- **Why it could work:** one familiar problem, four numbered fixes, and a free guide for one word.
+- **Results seen (2 Jan 2027):** 1,077 likes and 2,863 comments. The comments we could see all say "AI", asking for the guide, so they are not parlour owners.
+- **Fits us for:** our salon bookings website, speaking to the owner. Show only what it does now: self booking, no double bookings, one dashboard. It sends no WhatsApp messages or reminders.
+- **Used in:** not yet
+
 ## Sample posts
 
 # 2. Our own ideas
